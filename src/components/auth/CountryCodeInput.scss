@@ -3,6 +3,14 @@
     cursor: var(--custom-cursor, pointer);
     z-index: var(--z-country-code-input-group);
 
+    &[dir="rtl"] {
+      .Spinner,
+      .css-icon-down {
+        right: auto;
+        left: 1rem;
+      }
+    }
+
     .Spinner {
       --spinner-size: 1.5rem;
 

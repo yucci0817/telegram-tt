@@ -110,13 +110,14 @@ const CountryCodeInput: FC<OwnProps & StateProps> = ({
     const inputValue = filter ?? [emoji, name].filter(Boolean).join(' ');
 
     return (
-      <div className={buildClassName('input-group', value && 'touched')}>
+      <div className={buildClassName('input-group', value && 'touched')} dir={lang.isRtl ? 'rtl' : undefined}>
         <input
           ref={inputRef}
           className={buildClassName('form-control', isOpen && 'focus')}
           type="text"
           id={id}
           value={inputValue}
+          dir="auto"
           autoComplete="off"
           spellCheck={IS_TAURI ? false : undefined}
           onClick={handleTrigger}
@@ -149,7 +150,7 @@ const CountryCodeInput: FC<OwnProps & StateProps> = ({
           >
             <span className="country-flag">{renderText(isoToEmoji(country.iso2), ['hq_emoji'])}</span>
             <span className="country-name">{country.name || country.defaultName}</span>
-            <span className="country-code">
+            <span className="country-code" dir="auto">
               +
               {country.countryCode}
             </span>

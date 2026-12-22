@@ -32,7 +32,6 @@ import { getBasicListFormat } from '../browser/intlListFormat';
 import { notifyLangpackUpdate } from '../browser/multitab';
 import { createCallbackManager } from '../callbacks';
 import readFallbackStrings from '../data/readFallbackStrings';
-import { isBcgramLanguage, loadBcgramLangData } from '../../assets/localization/bcgram';
 import { initialEstablishmentPromise, isCurrentTabMaster } from '../establishMultitabRole';
 import { omit, unique } from '../iteratees';
 import { replaceInStringsWithTeact } from '../replaceWithTeact';
@@ -42,11 +41,19 @@ import { resetDateFormatCache } from './dateFormat';
 import Deferred from '../Deferred';
 import LimitedMap from '../primitives/LimitedMap';
 
+import { isBcgramLanguage, loadBcgramLangData } from '../../assets/localization/bcgram';
+import { loadBcgramFillData } from '../../assets/localization/bcgram-fill';
 import initialStrings from '../../assets/localization/initialStrings';
 
 const FALLBACK_LANG_CODE = 'en';
 const LANGPACK_STORE_PREFIX = 'langpack-';
 const FORMATTERS_FALLBACK_LANG = FALLBACK_LANG_CODE;
+
+// BCGram: BridgeCore says `zh-hans`, the server's pack may only be known as `zh-hans-raw`. Tried in order.
+const SERVER_LANG_CODES: Record<string, string[]> = {
+  'zh-hans': ['zh-hans-raw', 'zh-hans'],
+  'zh-hant': ['zh-hant-raw', 'zh-hant'],
+};
 
 const STRING_CACHE_LIMIT = 400;
 const TRANSLATION_CACHE = new LimitedMap<string, string>(STRING_CACHE_LIMIT);
@@ -56,6 +63,8 @@ let formatters: LangFormatters | undefined;
 
 let langPack: LangPack | undefined;
 let fallbackLangPack: LangPack | undefined;
+// BCGram: our strings for the holes of the current official pack
+let fillLangPack: LangPack | undefined;
 let currentTimeFormat: TimeFormat = '24h';
 
 let translationFn = createTranslationFn();
@@ -152,6 +161,16 @@ export function applyLangPackDifference(
   scheduleCallbacks();
 }
 
+async function loadFillPack(langCode: string) {
+  // A pack picked from the server's list may carry the `-raw` suffix; our file does not
+  return (await loadBcgramFillData(langCode.replace(/-raw$/, '')))?.langPack;
+}
+
+function updateFillPack(newFillPack: LangPack | undefined) {
+  fillLangPack = newFillPack;
+  TRANSLATION_CACHE.clear();
+}
+
 function updateLanguage(newLang: ApiLanguage) {
   language = newLang;
 
@@ -160,6 +179,10 @@ function updateLanguage(newLang: ApiLanguage) {
   translationFn = createTranslationFn();
 
   scheduleCallbacks();
+}
+
+function updateDocumentLanguage(newLang: ApiLanguage) {
+  document.documentElement.lang = newLang.baseLangCode || newLang.langCode;
 }
 
 function createFormatters() {
@@ -210,7 +233,18 @@ function updateLangPack(newLangPack: LangPack) {
   scheduleCallbacks();
 }
 
+// BCGram: resolved once the words that need no server are in place, so the first screen is not drawn in English
+export const bootStringsReady = new Deferred();
+
 export async function initLocalization(langCode: string, canLoadFromServer?: boolean) {
+  try {
+    await initBootLocalization(langCode, canLoadFromServer);
+  } finally {
+    bootStringsReady.resolve();
+  }
+}
+
+async function initBootLocalization(langCode: string, canLoadFromServer?: boolean) {
   if (language) return;
 
   // BCGram: same reason as in `changeLanguage` - read our own packs from the build, not the cache.
@@ -228,9 +262,15 @@ export async function initLocalization(langCode: string, canLoadFromServer?: boo
     langPack = cachedData.langPack;
     language = cachedData.language;
     createFormatters();
+    updateFillPack(await loadFillPack(langCode));
 
     fetchDifference();
   } else if (canLoadFromServer) {
+    // The official pack takes seconds to arrive, or never does: our file speaks until then
+    updateFillPack(await loadFillPack(langCode));
+    translationFn = createTranslationFn();
+    scheduleCallbacks();
+    bootStringsReady.resolve();
     await loadAndChangeLanguage(langCode);
   }
 
@@ -247,6 +287,7 @@ export async function refreshFromCache(langCode: string) {
 
   const cachedData = await loadCachedLangData(langCode);
   if (cachedData) {
+    updateFillPack(await loadFillPack(langCode));
     updateLangPack(cachedData.langPack);
     updateLanguage(cachedData.language);
   }
@@ -264,8 +305,10 @@ export async function loadAndChangeLanguage(langCode: string, shouldCheckCache?:
   // This is the boot path - `initLocalization` lands here when nothing is cached yet.
   const localData = await loadBcgramLangData(langCode);
   if (localData) {
+    updateFillPack(undefined);
     updateLangPack(localData.langPack);
     updateLanguage(localData.language);
+    updateDocumentLanguage(localData.language);
     await cacheLangData(localData);
     return undefined;
   }
@@ -273,10 +316,14 @@ export async function loadAndChangeLanguage(langCode: string, shouldCheckCache?:
   await initialEstablishmentPromise;
   if (!isCurrentTabMaster()) return undefined;
 
-  const remoteLanguage = await callApi('fetchLanguage', {
-    langPack: LANG_PACK,
-    langCode,
-  });
+  let remoteLanguage: ApiLanguage | undefined;
+  for (const serverCode of SERVER_LANG_CODES[langCode] || [langCode]) {
+    remoteLanguage = await callApi('fetchLanguage', {
+      langPack: LANG_PACK,
+      langCode: serverCode,
+    });
+    if (remoteLanguage) break;
+  }
 
   if (!remoteLanguage) {
     if (DEBUG) {
@@ -286,11 +333,16 @@ export async function loadAndChangeLanguage(langCode: string, shouldCheckCache?:
     return undefined;
   }
 
+  // Keep our code as the identity (settings, cache), remember the server's one for requests
+  if (remoteLanguage.langCode !== langCode) {
+    remoteLanguage = { ...remoteLanguage, langCode, serverLangCode: remoteLanguage.langCode };
+  }
+
   return changeLanguage(remoteLanguage);
 }
 
 export function requestLangPackDifference(langCode: string) {
-  if (language?.langCode !== langCode) return;
+  if (language?.langCode !== langCode && langPack?.langCode !== langCode) return;
   fetchDifference();
 }
 
@@ -306,14 +358,18 @@ export async function changeLanguage(newLanguage: ApiLanguage) {
   if (isBcgramLanguage(newLanguage.langCode)) {
     const localData = await loadBcgramLangData(newLanguage.langCode);
     if (!localData) return;
+    updateFillPack(undefined);
     updateLangPack(localData.langPack);
     updateLanguage(localData.language);
-    await cacheLangData(localData);   // written for other tabs to read; never read back here
+    updateDocumentLanguage(localData.language);
+    await cacheLangData(localData); // written for other tabs to read; never read back here
     return;
   }
 
+  const newFillPack = await loadFillPack(newLanguage.langCode);
   const cachedData = await loadCachedLangData(newLanguage.langCode);
   if (cachedData) {
+    updateFillPack(newFillPack);
     updateLangPack(cachedData.langPack);
     updateLanguage(cachedData.language);
 
@@ -321,9 +377,10 @@ export async function changeLanguage(newLanguage: ApiLanguage) {
   } else {
     await initialEstablishmentPromise;
     if (!isCurrentTabMaster()) return;
+    const serverCode = newLanguage.serverLangCode || newLanguage.langCode;
     const remoteLangPack = await callApi('fetchLangPack', {
       langPack: LANG_PACK,
-      langCode: newLanguage.langCode,
+      langCode: serverCode,
     });
     if (!remoteLangPack) {
       // eslint-disable-next-line no-console
@@ -331,8 +388,9 @@ export async function changeLanguage(newLanguage: ApiLanguage) {
       return;
     }
 
+    updateFillPack(newFillPack);
     updateLangPack({
-      langCode: newLanguage.langCode,
+      langCode: serverCode,
       version: remoteLangPack.version,
       strings: remoteLangPack.strings,
     });
@@ -344,7 +402,7 @@ export async function changeLanguage(newLanguage: ApiLanguage) {
     });
   }
 
-  document.documentElement.lang = newLanguage.baseLangCode || newLanguage.langCode;
+  updateDocumentLanguage(newLanguage);
 
   scheduleCallbacks();
 }
@@ -413,7 +471,10 @@ function getString(langKey: LangKey, count: number) {
     loadFallbackPack();
   }
 
-  langPackStringValue ||= fallbackLangPack?.strings[langKey];
+  // BCGram: official pack, then our holes file, then English
+  if (!langPackStringValue || isDeletedLangString(langPackStringValue)) {
+    langPackStringValue = fillLangPack?.strings[langKey] || fallbackLangPack?.strings[langKey];
+  }
   langPackStringValue ||= initialStrings[langKey];
 
   if (!langPackStringValue || isDeletedLangString(langPackStringValue)) return undefined;
@@ -514,6 +575,16 @@ function processTranslationAdvanced(
     const preparedValue = Number.isFinite(value) ? formatters!.number.format(value as number) : value;
     return replaceInStringsWithTeact(result, `{${key}}`, renderText(preparedValue));
   }, tempResult);
+}
+
+/** BCGram: the English text of a string, to tell an untranslated server string apart */
+export function getEnglishString(key: LangKey, variables?: object) {
+  const value = fallbackLangPack?.strings[key];
+  if (typeof value !== 'string') return undefined;
+
+  return Object.entries(variables || {}).reduce((result, [name, variable]) => (
+    result.replaceAll(`{${name}}`, String(variable))
+  ), value);
 }
 
 export const localizationReadyPromise = localizationReady.promise;

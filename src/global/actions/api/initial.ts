@@ -16,6 +16,7 @@ import {
 } from '../../../util/browser/windowEnvironment';
 import * as cacheApi from '../../../util/cacheApi';
 import { getCurrentTabId } from '../../../util/establishMultitabRole';
+import { resolveResetLanguage } from '../../../util/init';
 import {
   ACCOUNT_SLOT, getAccountsInfo, getAccountSlotUrl, getFirstLoggedInAccountSlot,
 } from '../../../util/multiaccount';
@@ -44,7 +45,7 @@ import {
 } from '../../reducers';
 import { updateAuth } from '../../reducers/auth';
 import { selectSharedSettings } from '../../selectors/sharedState';
-import { destroySharedStatePort } from '../../shared/sharedStateConnector';
+import { destroySharedStatePort, sendSettingsToWorker } from '../../shared/sharedStateConnector';
 
 let resetStoragePromise: Promise<boolean> | undefined;
 
@@ -242,6 +243,8 @@ addActionHandler('reset', async (global, actions): Promise<void> => {
   void cacheApi.clear(MEDIA_PROGRESSIVE_CACHE_NAME);
 
   const hasAccounts = await resetStorage();
+  // BCGram: the language settings after this reset (`initShared` below). The worker would answer with the old ones.
+  if (!hasAccounts) sendSettingsToWorker(resolveResetLanguage(global));
   destroySharedStatePort();
 
   if (!hasAccounts) {

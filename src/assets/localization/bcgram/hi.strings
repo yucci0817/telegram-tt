@@ -605,7 +605,7 @@
 "SetRecoveryEmail" = "रिकवरी ईमेल सेट करें";
 "YourEmailSkip" = "छोड़ें";
 "YourEmailSkipWarning" = "चेतावनी";
-"YourEmailSkipWarningText" = "नहीं, सच में।\\n\\nयदि आप अपना पासवर्ड भूल जाते हैं, तो आप अपने Telegram खाते का एक्सेस खो देंगे। इसे पुनर्प्राप्त करने का कोई तरीका नहीं होगा।";
+"YourEmailSkipWarningText" = "नहीं, सच में।\n\nयदि आप अपना पासवर्ड भूल जाते हैं, तो आप अपने Telegram खाते का एक्सेस खो देंगे। इसे पुनर्प्राप्त करने का कोई तरीका नहीं होगा।";
 "SetAdditionalPasswordInfo" = "आप एक पासवर्ड सेट कर सकते हैं जो SMS द्वारा मिलने वाले कोड के अलावा किसी नए डिवाइस पर लॉग इन करते समय आवश्यक होगा।";
 "EditAdminTransferSetPassword" = "पासवर्ड सेट करें";
 "WebAppAddToAttachmentText" = "{bot} आपके अटैचमेंट मेनू में एक विकल्प के रूप में जोड़े जाने की अनुमति मांगता है, ताकि आप किसी भी चैट से इसे एक्सेस कर सकें।";
@@ -655,6 +655,7 @@
 "AboutPremiumDescription2" = "**Telegram Premium** एक सशुल्क विकल्प है, क्योंकि अधिकांश प्रीमियम फ़ीचर्स के लिए Telegram को डेटा सेंटर प्रदाताओं और सर्वर निर्माताओं जैसे तीसरे पक्षों को अतिरिक्त खर्च का भुगतान करना पड़ता है। **Telegram Premium** यूज़र्स के योगदान से हमें ऐसे खर्चों को पूरा करने में मदद मिलती है और Telegram को सभी के लिए मुफ़्त बनाए रखने में भी सहायता मिलती है।";
 "OpenUrlTitle" = "लिंक खोलें";
 "OpenUrlText" = "क्या आप **{url}** खोलना चाहते हैं?";
+"OpenUrlWarning" = "इस लिंक में भ्रामक अक्षर हैं या इसका असली गंतव्य छिपा हुआ है। इसे खोलते समय सावधानी बरतें।";
 "OpenUrlConfirm" = "खोलें";
 "BotAuthTitle" = "{url} में लॉग इन करें";
 "BotAuthAppSubtitle" = "यह ऐप आपका **नाम**, **यूज़रनेम** और **प्रोफ़ाइल फ़ोटो** प्राप्त करेगा।";
@@ -3213,3 +3214,19 @@
 "SettingsSessionsDesc" = "सत्र, अपने आप समाप्त करें";
 "AuthConnectionHelpTitle" = "यदि आप कनेक्ट नहीं कर पा रहे हैं";
 "AuthConnectionHelpText" = "ब्राउज़र की गोपनीयता सुविधा (जैसे Brave की Shields) कभी-कभी इस स्क्रीन को कनेक्ट होने से रोक सकती है। एड्रेस बार में शील्ड आइकन से इस साइट के लिए Shields बंद करें, फिर पेज को पुनः लोड करें।";
+"MediaAccessCameraText" = "**{name}** ने आपके **कैमरा** के एक्सेस का अनुरोध किया है। आप **{name}** की प्रोफ़ाइल से इसका एक्सेस प्रबंधित कर सकते हैं।";
+"MediaAccessMicrophoneText" = "**{name}** ने आपके **माइक्रोफ़ोन** के एक्सेस का अनुरोध किया है। आप **{name}** की प्रोफ़ाइल से इसका एक्सेस प्रबंधित कर सकते हैं।";
+"MediaAccessCameraMicrophoneText" = "**{name}** ने आपके **कैमरा** और **माइक्रोफ़ोन** के एक्सेस का अनुरोध किया है। आप **{name}** की प्रोफ़ाइल से इसका एक्सेस प्रबंधित कर सकते हैं।";
+"MediaAccessReloadNote" = "इस अनुमति को लागू करने के लिए मिनी ऐप को रीलोड करना होगा।";
+"BotProfilePermissionCamera" = "कैमरा";
+"BotProfilePermissionMicrophone" = "माइक्रोफ़ोन";
+"BotAllowWriteTitle" = "संदेश की अनुमति";
+"BotAllowWriteDescription" = "अनुमति देने पर Bot **{bot}** आपको Telegram पर संदेश भेज सकेगा।";
+"BotCloseWarningTitle" = "चेतावनी";
+"BotCloseWarning" = "आपके द्वारा किए गए बदलाव शायद सेव न हों।";
+"BotCloseWarningSure" = "फिर भी बंद करें";
+"BotRemoveFromMenuTitle" = "Bot हटाएं";
+"BotRemoveFromMenu" = "इससे सभी मेनू से **{user}** के शॉर्टकट हट जाएंगे।";
+"PermissionNoLocationPosition" = "Telegram को आपकी लोकेशन की अनुमति चाहिए।";
+"LaunchSvgWarning" = "इस फ़ाइल को खोलने से इसके बनाने वाले को आपका IP पता चल सकता है। क्या आगे बढ़ें?";
+"LaunchExeDontAsk" = "दोबारा न पूछें";

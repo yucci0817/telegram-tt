@@ -612,7 +612,7 @@
 "BotOpenPageTitle" = "Mở trang";
 "WebAppShareMessageInfo" = "Ứng dụng nhỏ {user} đề xuất bạn gửi tin nhắn này đến cuộc trò chuyện mà bạn chọn.";
 "BotPermissionGameAlert" = "Cho phép {bot} chuyển tên và ID Telegram của bạn (không phải số điện thoại) tới các trang bạn mở bằng bot này không?";
-"BotOpenPageMessage" = "**{bot}** muốn mở ứng dụng web của mình để tiếp tục.\\n\\nỨng dụng sẽ có thể truy cập **địa chỉ IP** và thông tin thiết bị cơ bản của bạn.";
+"BotOpenPageMessage" = "**{bot}** muốn mở ứng dụng web của mình để tiếp tục.\n\nỨng dụng sẽ có thể truy cập **địa chỉ IP** và thông tin thiết bị cơ bản của bạn.";
 "BotSharedToOne" = "Đã gửi tin nhắn đến {peer}";
 "FilterDeleteAlert" = "Bạn có chắc chắn muốn xóa thư mục này không? Các cuộc trò chuyện của bạn sẽ không bị xóa.";
 "RequestToJoinChannelSentDescription" = "Bạn sẽ được thêm vào kênh sau khi quản trị viên phê duyệt yêu cầu của bạn.";
@@ -655,6 +655,7 @@
 "AboutPremiumDescription2" = "**Telegram Premium** là tùy chọn trả phí, vì hầu hết các Tính năng Premium đòi hỏi Telegram phải chi trả thêm cho các bên thứ ba như nhà cung cấp trung tâm dữ liệu và nhà sản xuất máy chủ. Đóng góp từ những người dùng **Telegram Premium** cho phép chúng tôi trang trải các chi phí đó và cũng giúp Telegram duy trì miễn phí cho mọi người.";
 "OpenUrlTitle" = "Mở liên kết";
 "OpenUrlText" = "Bạn có muốn mở **{url}** không?";
+"OpenUrlWarning" = "Liên kết này chứa các ký tự dễ gây nhầm lẫn hoặc đang che giấu địa chỉ đích thực sự. Hãy cẩn thận khi mở.";
 "OpenUrlConfirm" = "Mở";
 "BotAuthTitle" = "Đăng nhập vào {url}";
 "BotAuthAppSubtitle" = "Ứng dụng này sẽ nhận được **tên**, **tên người dùng** và **ảnh đại diện** của bạn.";
@@ -1963,7 +1964,7 @@
 "GiftMakeUniqueDescriptionChannel" = "Bật tùy chọn này để cho phép quản trị viên của {peer} biến quà tặng của bạn thành vật phẩm sưu tầm độc nhất. {link}";
 "GiftMakeUniqueLink" = "Tìm hiểu thêm >";
 "GiftWithdrawTitle" = "Quản lý bằng Fragment";
-"GiftWithdrawDescription" = "Bạn có thể sử dụng Fragment, dịch vụ của bên thứ ba, để chuyển **{gift}** lên blockchain TON. Sau đó, bạn có thể quản lý vật phẩm dưới dạng NFT bằng bất kỳ ứng dụng ví TON nào.\\n\\nBạn cũng có thể chuyển lại các NFT này về tài khoản Telegram của mình qua Fragment.";
+"GiftWithdrawDescription" = "Bạn có thể sử dụng Fragment, dịch vụ của bên thứ ba, để chuyển **{gift}** lên blockchain TON. Sau đó, bạn có thể quản lý vật phẩm dưới dạng NFT bằng bất kỳ ứng dụng ví TON nào.\n\nBạn cũng có thể chuyển lại các NFT này về tài khoản Telegram của mình qua Fragment.";
 "GiftWithdrawSubmit" = "Mở Fragment";
 "GiftWithdrawWait_one" = "Sau {days} ngày nữa, bạn sẽ có thể gửi vật phẩm sưu tầm này đến bất kỳ địa chỉ ví TON nào ngoài Telegram để bán hoặc đấu giá.";
 "GiftWithdrawWait_other" = "Sau {days} ngày nữa, bạn sẽ có thể gửi vật phẩm sưu tầm này đến bất kỳ địa chỉ ví TON nào ngoài Telegram để bán hoặc đấu giá.";
@@ -3213,3 +3214,19 @@
 "SettingsSessionsDesc" = "Phiên đăng nhập, Tự động kết thúc";
 "AuthConnectionHelpTitle" = "Nếu bạn không thể kết nối";
 "AuthConnectionHelpText" = "Tính năng bảo mật của trình duyệt (như Shields của Brave) đôi khi có thể chặn màn hình này kết nối. Hãy tắt Shields cho trang web này từ biểu tượng chiếc khiên trên thanh địa chỉ, sau đó tải lại trang.";
+"MediaAccessCameraText" = "**{name}** yêu cầu quyền truy cập **camera**. Bạn có thể quản lý quyền truy cập trong trang cá nhân của **{name}**.";
+"MediaAccessMicrophoneText" = "**{name}** yêu cầu quyền truy cập **micrô**. Bạn có thể quản lý quyền truy cập trong trang cá nhân của **{name}**.";
+"MediaAccessCameraMicrophoneText" = "**{name}** yêu cầu quyền truy cập **camera** và **micrô**. Bạn có thể quản lý quyền truy cập trong trang cá nhân của **{name}**.";
+"MediaAccessReloadNote" = "Cần tải lại mini app để áp dụng quyền này.";
+"BotProfilePermissionCamera" = "Camera";
+"BotProfilePermissionMicrophone" = "Micrô";
+"BotAllowWriteTitle" = "Cho phép gửi tin nhắn";
+"BotAllowWriteDescription" = "Khi cho phép, bot **{bot}** sẽ có thể gửi tin nhắn cho bạn trên Telegram.";
+"BotCloseWarningTitle" = "Cảnh báo";
+"BotCloseWarning" = "Các thay đổi bạn đã thực hiện có thể không được lưu.";
+"BotCloseWarningSure" = "Vẫn đóng";
+"BotRemoveFromMenuTitle" = "Xóa bot";
+"BotRemoveFromMenu" = "Thao tác này sẽ xóa lối tắt của **{user}** khỏi tất cả các menu.";
+"PermissionNoLocationPosition" = "Telegram cần quyền truy cập vị trí của bạn.";
+"LaunchSvgWarning" = "Mở tệp này có thể khiến người tạo tệp biết địa chỉ IP của bạn. Tiếp tục?";
+"LaunchExeDontAsk" = "Không hỏi lại";

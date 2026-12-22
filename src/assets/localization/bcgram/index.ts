@@ -3,16 +3,16 @@ import type { CachedLangData } from '../../../api/types';
 import { buildStringsPack, type LocalLangMeta } from '../../../util/data/readFallbackStrings';
 
 /**
- * BCGram: languages that Telegram's servers do not carry.
+ * BCGram: languages whose translation BridgeCore ships with the build.
  *
- * Telegram has no language pack of its own for these, so BridgeCore ships one with the build.
- * The list is merged into the language list *behind* whatever the server returns, so if Telegram
- * ever publishes one of these, the server's pack wins and ours quietly stops being used.
+ * A language is switched on by the presence of `<code>.strings` in this folder; this table only says
+ * what each one is called. A string that a file does not have shows in English.
+ * The list is merged into the language list *behind* whatever the server returns.
  *
  * `pluralCode` picks the plural rules. Where a language has no distinct plural forms in the
  * source strings, 'en' rules are correct enough - the translated values read the same either way.
  */
-export const BCGRAM_LANGUAGES: Record<string, LocalLangMeta> = {
+const LANGUAGE_META: Record<string, LocalLangMeta> = {
   bn: { langCode: 'bn', name: 'Bengali', nativeName: 'বাংলা', pluralCode: 'bn' },
   hi: { langCode: 'hi', name: 'Hindi', nativeName: 'हिन्दी', pluralCode: 'hi' },
   my: { langCode: 'my', name: 'Burmese', nativeName: 'မြန်မာ', pluralCode: 'my' },
@@ -27,31 +27,22 @@ export const BCGRAM_LANGUAGES: Record<string, LocalLangMeta> = {
   mn: { langCode: 'mn', name: 'Mongolian', nativeName: 'Монгол', pluralCode: 'mn' },
   si: { langCode: 'si', name: 'Sinhala', nativeName: 'සිංහල', pluralCode: 'si' },
   ta: { langCode: 'ta', name: 'Tamil', nativeName: 'தமிழ்', pluralCode: 'ta' },
-  ur: { langCode: 'ur', name: 'Urdu', nativeName: 'اردو', pluralCode: 'ur' },
+  ur: {
+    langCode: 'ur', name: 'Urdu', nativeName: 'اردو', pluralCode: 'ur', isRtl: true,
+  },
   uz: { langCode: 'uz', name: 'Uzbek', nativeName: 'Oʻzbekcha', pluralCode: 'uz' },
+  pt: { langCode: 'pt', name: 'Portuguese', nativeName: 'Português', pluralCode: 'pt' },
+  tet: { langCode: 'tet', name: 'Tetum', nativeName: 'Tetun', pluralCode: 'en' },
 };
 
-const LOADERS: Record<string, () => Promise<{ default: string }>> = {
-  bn: () => import('./bn.strings?raw'),
-  hi: () => import('./hi.strings?raw'),
-  my: () => import('./my.strings?raw'),
-  ne: () => import('./ne.strings?raw'),
-  tl: () => import('./tl.strings?raw'),
-  th: () => import('./th.strings?raw'),
-  ja: () => import('./ja.strings?raw'),
-  vi: () => import('./vi.strings?raw'),
-  km: () => import('./km.strings?raw'),
-  ky: () => import('./ky.strings?raw'),
-  lo: () => import('./lo.strings?raw'),
-  mn: () => import('./mn.strings?raw'),
-  si: () => import('./si.strings?raw'),
-  ta: () => import('./ta.strings?raw'),
-  ur: () => import('./ur.strings?raw'),
-  uz: () => import('./uz.strings?raw'),
-};
+const LOADERS = import.meta.glob<string>('./*.strings', { query: '?raw', import: 'default' });
+
+export const BCGRAM_LANGUAGES: Record<string, LocalLangMeta> = Object.fromEntries(
+  Object.entries(LANGUAGE_META).filter(([langCode]) => `./${langCode}.strings` in LOADERS),
+);
 
 export function isBcgramLanguage(langCode: string): boolean {
-  return langCode in BCGRAM_LANGUAGES;
+  return Object.hasOwn(BCGRAM_LANGUAGES, langCode);
 }
 
 export function getBcgramLanguages(): LocalLangMeta[] {
@@ -60,10 +51,8 @@ export function getBcgramLanguages(): LocalLangMeta[] {
 
 /** Reads the bundled .strings for one of our languages. Returns undefined for anything else. */
 export async function loadBcgramLangData(langCode: string): Promise<CachedLangData | undefined> {
-  const meta = BCGRAM_LANGUAGES[langCode];
-  const loader = LOADERS[langCode];
-  if (!meta || !loader) return undefined;
+  if (!isBcgramLanguage(langCode)) return undefined;
 
-  const file = await loader();
-  return buildStringsPack(file.default, meta);
+  const file = await LOADERS[`./${langCode}.strings`]();
+  return buildStringsPack(file, BCGRAM_LANGUAGES[langCode]);
 }

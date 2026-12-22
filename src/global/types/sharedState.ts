@@ -16,6 +16,8 @@ export interface SharedSettings {
   language: string;
   // BCGram: marks that the user picked this on purpose, so `?hl=` and the boot default never override it.
   wasLanguageSetManually?: boolean;
+  // BCGram: the `?hl=` of the last opening that had one. A different one means the language changed in BridgeCore.
+  lastBootHl?: string;
   languages?: ApiLanguage[];
   performance: PerformanceType;
   messageTextSize: number;

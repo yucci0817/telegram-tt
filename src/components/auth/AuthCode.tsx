@@ -88,7 +88,7 @@ const AuthCode = ({
 
   return (
     <div id="auth-code-form" className="custom-scroll">
-      <div className="auth-form">
+      <div className="auth-form" dir={lang.isRtl ? 'rtl' : undefined}>
         <TrackingMonkey
           code={code}
           codeLength={CODE_LENGTH}
@@ -96,7 +96,7 @@ const AuthCode = ({
           trackingDirection={trackingDirection}
         />
         <h1>
-          {phoneNumber}
+          <span dir="auto">{phoneNumber}</span>
           <div
             className="auth-number-edit div-button"
             onClick={handleReturnToAuthPhoneNumber}

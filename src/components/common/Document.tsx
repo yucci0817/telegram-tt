@@ -13,12 +13,14 @@ import {
   getMediaTransferState,
   isDocumentVideo,
 } from '../../global/helpers';
+import translateOfficialFirst from '../../util/localization/translateOfficialFirst';
 import { isIpRevealingMedia } from '../../util/media/ipRevealingMedia';
 import { getDocumentExtension, getDocumentHasPreview } from './helpers/documentInfo';
 import { preloadDocumentMedia } from './helpers/preloadDocumentMedia';
 
 import useFlag from '../../hooks/useFlag';
 import { useIsIntersecting } from '../../hooks/useIntersectionObserver';
+import useLang from '../../hooks/useLang';
 import useLastCallback from '../../hooks/useLastCallback';
 import useMediaWithLoadProgress from '../../hooks/useMediaWithLoadProgress';
 import useOldLang from '../../hooks/useOldLang';
@@ -82,6 +84,7 @@ const Document = ({
   const ref = useRef<HTMLDivElement>();
 
   const oldLang = useOldLang();
+  const lang = useLang();
   const [isFileIpDialogOpen, openFileIpDialog, closeFileIpDialog] = useFlag();
   const [shouldNotWarnAboutFiles, setShouldNotWarnAboutFiles] = useState(false);
 
@@ -105,7 +108,7 @@ const Document = ({
 
   const documentHash = getDocumentMediaHash(document, 'download');
   const { loadProgress: downloadProgress, mediaData } = useMediaWithLoadProgress(
-    documentHash, !shouldDownload, getMediaFormat(document, 'download'), undefined, true,
+    documentHash, !shouldDownload, getMediaFormat(document, 'download'),
   );
   const isLoaded = Boolean(mediaData);
 
@@ -221,11 +224,11 @@ const Document = ({
         onClose={closeFileIpDialog}
         confirmHandler={handleFileIpConfirm}
       >
-        {oldLang('lng_launch_svg_warning')}
+        {translateOfficialFirst(lang, oldLang, 'lng_launch_svg_warning', { key: 'LaunchSvgWarning' })}
         <Checkbox
           className="dialog-checkbox"
           checked={shouldNotWarnAboutFiles}
-          label={oldLang('lng_launch_exe_dont_ask')}
+          label={translateOfficialFirst(lang, oldLang, 'lng_launch_exe_dont_ask', { key: 'LaunchExeDontAsk' })}
           onCheck={setShouldNotWarnAboutFiles}
         />
       </ConfirmDialog>

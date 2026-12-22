@@ -13,12 +13,17 @@ import { createCallbackManager } from './callbacks';
 import { loadAndChangeLanguage } from './localization';
 import { formatInteger } from './textFormat';
 
+import { BCGRAM_LANGUAGES } from '../assets/localization/bcgram';
+import { loadBcgramOldPack } from '../assets/localization/bcgram-old';
+
 const FALLBACK_LANG_CODE = 'en';
 
 export interface LangFn {
   (key: string, value?: any, format?: 'i', pluralValue?: number): string;
 
   isRtl?: boolean;
+  // BCGram: the server has no pack for this language, these are its English strings
+  isEnglishSubstitute?: boolean;
   code?: LangCode;
   langName?: string;
   timeFormat?: TimeFormat;
@@ -57,6 +62,7 @@ const PLURAL_RULES = {
   fi: (n: number) => (n !== 1 ? 6 : 2),
   fr: (n: number) => (n > 1 ? 6 : 2),
   id: () => 0,
+  kk: (n: number) => (n !== 1 ? 6 : 2),
   it: (n: number) => (n !== 1 ? 6 : 2),
   hr: (n: number) => {
     const s = String(n).split('.');
@@ -101,6 +107,8 @@ const PLURAL_RULES = {
   tr: (n: number) => (n > 1 ? 6 : 2),
   uk: (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 2 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20) ? 4 : 5),
   uz: (n: number) => (n > 1 ? 6 : 2),
+  'zh-hans': () => 6,
+  'zh-hant': () => 6,
   /* eslint-enable @stylistic/max-len */
 };
 
@@ -117,6 +125,13 @@ const {
 export { addCallback, removeCallback };
 
 let currentLangCode: string | undefined;
+let requestedLangCode: string | undefined;
+// Counts the calls that came with a callback: those are a person's choice, and the callback stores it
+let lastChoice = 0;
+// The server had no pack for the current language, so strings that are not ours are English
+let isUsingEnglishSubstitute = false;
+// Plural strings that came from our own files, see `processTranslation`
+const bundledPlurals = new WeakSet<object>();
 let currentTimeFormat: TimeFormat | undefined;
 
 function createLangFn() {
@@ -163,6 +178,12 @@ function isUsableOldLangPack(pack: unknown): pack is ApiOldLangPack {
  */
 export async function oldSetLanguage(langCode: LangCode, callback?: NoneToVoidFunction) {
   loadAndChangeLanguage(langCode, true);
+  requestedLangCode = langCode;
+  const choice = callback ? ++lastChoice : undefined;
+  // An older choice must not be stored over a newer one, which reports back itself
+  const reportBack = () => {
+    if (choice === lastChoice) callback?.();
+  };
   if (langPack && langCode === currentLangCode) {
     if (callback) {
       callback();
@@ -173,6 +194,7 @@ export async function oldSetLanguage(langCode: LangCode, callback?: NoneToVoidFu
 
   const cachedLangPack = await cacheApi.fetch(LANG_CACHE_NAME, langCode, cacheApi.Type.Json);
   let newLangPack = isUsableOldLangPack(cachedLangPack) ? cachedLangPack : undefined;
+  let isEnglishSubstitute = false;
   if (!newLangPack) {
     if (cachedLangPack) {
       // Cached pack exists but has no usable strings (e.g. a stale empty `{}`). Remove it so
@@ -188,30 +210,43 @@ export async function oldSetLanguage(langCode: LangCode, callback?: NoneToVoidFu
       // the originally requested `langCode`, so this substitution can't shadow a real pack for
       // this language if the server adds one later.
       newLangPack = langCode !== FALLBACK_LANG_CODE ? await fetchRemote(FALLBACK_LANG_CODE) : undefined;
+      isEnglishSubstitute = true;
       if (!newLangPack) {
         // Even English is unavailable. `loadAndChangeLanguage` above has already switched the
         // app to the bundled one, so report back - the caller clears its loading state in the
-        // callback.
-        if (callback) {
-          callback();
-        }
+        // callback. Nothing is set here, so a later call asks the server again.
+        reportBack();
 
         return;
       }
     }
   }
 
+  const bundledPack = await loadBcgramOldPack(langCode);
+  if (bundledPack) {
+    newLangPack = addBundledStrings(newLangPack, bundledPack, isEnglishSubstitute);
+  }
+
+  // Another language was asked for while this one was loading
+  if (requestedLangCode !== langCode) {
+    reportBack();
+
+    return;
+  }
+
   cache.clear();
 
   currentLangCode = langCode;
   langPack = newLangPack;
+  isUsingEnglishSubstitute = isEnglishSubstitute;
   document.documentElement.lang = langCode;
 
   const global = getGlobal();
   const { languages, timeFormat } = selectSharedSettings(global);
   const langInfo = languages?.find((lang) => lang.langCode === langCode);
   translationFn = createLangFn();
-  translationFn.isRtl = Boolean(langInfo?.isRtl);
+  translationFn.isEnglishSubstitute = isEnglishSubstitute;
+  translationFn.isRtl = Boolean(langInfo?.isRtl || BCGRAM_LANGUAGES[langCode]?.isRtl);
   translationFn.code = langCode.replace('-raw', '') as LangCode;
   translationFn.langName = langInfo?.nativeName;
   translationFn.timeFormat = timeFormat;
@@ -234,6 +269,28 @@ export function setTimeFormat(timeFormat: TimeFormat) {
   runCallbacks();
 }
 
+/**
+ * BCGram: adds our translations where the language's own pack has no string. An English substitute
+ * is not the language's own pack, so ours replace its strings. The result is never cached: the cache
+ * holds server packs only, so a changed file takes effect on the next load.
+ */
+function addBundledStrings(
+  pack: ApiOldLangPack, bundledPack: ApiOldLangPack, isEnglishSubstitute: boolean,
+) {
+  const result: ApiOldLangPack = { ...pack };
+
+  Object.entries(bundledPack).forEach(([key, value]) => {
+    if (!isEnglishSubstitute && result[key]) return;
+
+    result[key] = value;
+    if (typeof value === 'object') {
+      bundledPlurals.add(value);
+    }
+  });
+
+  return result;
+}
+
 async function fetchRemote(langCode: string): Promise<ApiOldLangPack | undefined> {
   const remote = await callApi('oldFetchLangPack', { sourceLangPacks: LANG_PACKS, langCode });
   if (remote && isUsableOldLangPack(remote.langPack)) {
@@ -244,13 +301,28 @@ async function fetchRemote(langCode: string): Promise<ApiOldLangPack | undefined
   return undefined;
 }
 
+function getCurrentPluralLangCode() {
+  return currentLangCode?.replace('-raw', '') || FALLBACK_LANG_CODE;
+}
+
 function getPluralOption(amount: number) {
-  const langCode = currentLangCode?.replace('-raw', '') || FALLBACK_LANG_CODE;
+  const langCode = getCurrentPluralLangCode();
   const optionIndex = PLURAL_RULES[langCode as keyof typeof PLURAL_RULES]
     ? PLURAL_RULES[langCode as keyof typeof PLURAL_RULES](amount)
     : 0;
 
   return PLURAL_OPTIONS[optionIndex];
+}
+
+// BCGram: for strings that `PLURAL_RULES` can't read
+function getIntlPluralOption(langCode: string, amount: number) {
+  try {
+    const rules = new Intl.PluralRules(BCGRAM_LANGUAGES[langCode]?.pluralCode || langCode);
+    return `${rules.select(amount)}Value` as const;
+  } catch (err) {
+    // A custom pack's code may not be a valid locale
+    return 'otherValue';
+  }
 }
 
 function processTemplate(template: string, value: any) {
@@ -266,17 +338,30 @@ function processTemplate(template: string, value: any) {
 function processTranslation(
   langString: ApiOldLangString | undefined, key: string, value?: any, format?: 'i', pluralValue?: number,
 ) {
-  const preferredPluralOption = typeof value === 'number' || pluralValue !== undefined
-    ? getPluralOption(pluralValue ?? value)
-    : 'value';
-  const template = typeof langString === 'string'
-    ? langString
-    : preferredPluralOption === 'value'
+  const isBundled = typeof langString === 'object' && bundledPlurals.has(langString);
+  const isEnglish = isUsingEnglishSubstitute && !isBundled;
+  const langCode = isEnglish ? FALLBACK_LANG_CODE : getCurrentPluralLangCode();
+  // BCGram: our strings, the English substitute and languages without a rule use `Intl.PluralRules`
+  const shouldUseIntl = isBundled || isEnglish || !Object.hasOwn(PLURAL_RULES, langCode);
+  const amount: number | undefined = pluralValue ?? (typeof value === 'number' ? value : undefined);
+
+  let template: string | undefined;
+  if (typeof langString === 'string') {
+    template = langString;
+  } else if (shouldUseIntl) {
+    const option = amount !== undefined ? getIntlPluralOption(langCode, amount) : 'otherValue';
+    // `value` is the form of older cached strings
+    template = langString && (langString[option] || langString.otherValue || (langString as any).value);
+  } else {
+    const option = amount !== undefined ? getPluralOption(amount) : 'value';
+    template = option === 'value'
       // Support cached older `langString` interface
-      ? (typeof langString === 'object' ? (langString as any).value : langString)
+      // BCGram: server plural strings have no `value`, only the plural forms
+      ? (typeof langString === 'object' ? (langString as any).value || langString.otherValue : langString)
       : typeof langString === 'object'
-        ? langString[preferredPluralOption] || langString.otherValue
+        ? langString[option] || langString.otherValue
         : undefined;
+  }
 
   if (!template?.trim()) {
     const parts = key.split('.');

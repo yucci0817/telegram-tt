@@ -144,7 +144,7 @@ const AuthCode = ({
           onClick={handleBackNavigation}
         />
       )}
-      <div className="auth-form qr">
+      <div className="auth-form qr" dir={lang.isRtl ? 'rtl' : undefined}>
         <div className="qr-outer">
           <div
             className={buildClassName('qr-inner', transitionClassNames)}

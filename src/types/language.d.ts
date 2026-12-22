@@ -570,6 +570,7 @@ export interface LangPair {
   'AboutPremiumDescription': undefined;
   'AboutPremiumDescription2': undefined;
   'OpenUrlTitle': undefined;
+  'OpenUrlWarning': undefined;
   'OpenUrlConfirm': undefined;
   'BotAuthAppSubtitle': undefined;
   'BotAuthSiteSubtitle': undefined;
@@ -2354,6 +2355,17 @@ export interface LangPair {
   'SettingsSessionsDesc': undefined;
   'AuthConnectionHelpTitle': undefined;
   'AuthConnectionHelpText': undefined;
+  'MediaAccessReloadNote': undefined;
+  'BotProfilePermissionCamera': undefined;
+  'BotProfilePermissionMicrophone': undefined;
+  'BotAllowWriteTitle': undefined;
+  'BotCloseWarningTitle': undefined;
+  'BotCloseWarning': undefined;
+  'BotCloseWarningSure': undefined;
+  'BotRemoveFromMenuTitle': undefined;
+  'PermissionNoLocationPosition': undefined;
+  'LaunchSvgWarning': undefined;
+  'LaunchExeDontAsk': undefined;
 }
 
 export interface LangPairWithVariables<V = LangVariable> {
@@ -4104,6 +4116,21 @@ export interface LangPairWithVariables<V = LangVariable> {
   };
   'SettingsLanguageDesc': {
     'language': V;
+  };
+  'MediaAccessCameraText': {
+    'name': V;
+  };
+  'MediaAccessMicrophoneText': {
+    'name': V;
+  };
+  'MediaAccessCameraMicrophoneText': {
+    'name': V;
+  };
+  'BotAllowWriteDescription': {
+    'bot': V;
+  };
+  'BotRemoveFromMenu': {
+    'user': V;
   };
 }
 

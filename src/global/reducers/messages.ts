@@ -73,7 +73,7 @@ export function updateCurrentMessageList<T extends GlobalState>(
   shouldReplaceLast?: boolean,
   ...[tabId = getCurrentTabId()]: TabArgs<T>
 ): T {
-  const { messageLists } = selectTabState(global, tabId);
+  const { messageLists, pendingBotStart } = selectTabState(global, tabId);
   let newMessageLists: MessageList[];
   if (shouldReplaceHistory || (IS_TEST && !IS_MOCKED_CLIENT)) {
     newMessageLists = chatId ? [{ chatId, threadId, type }] : [];
@@ -98,8 +98,11 @@ export function updateCurrentMessageList<T extends GlobalState>(
     newMessageLists = messageLists.slice(0, -1);
   }
 
+  const nextList = newMessageLists[newMessageLists.length - 1];
+
   return updateTabState(global, {
     messageLists: newMessageLists,
+    pendingBotStart: nextList?.chatId === pendingBotStart?.botId ? pendingBotStart : undefined,
   }, tabId);
 }
 

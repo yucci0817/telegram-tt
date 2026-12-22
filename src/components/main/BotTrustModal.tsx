@@ -9,6 +9,7 @@ import type { ApiUser } from '../../api/types';
 import { getUserFullName } from '../../global/helpers';
 import renderText from '../common/helpers/renderText';
 
+import useLang from '../../hooks/useLang';
 import useOldLang from '../../hooks/useOldLang';
 
 import Checkbox from '../ui/Checkbox';
@@ -25,7 +26,8 @@ const BotTrustModal: FC<OwnProps> = ({ bot, type, shouldRequestWriteAccess }) =>
 
   const [isWriteAllowed, setIsWriteAllowed] = useState(shouldRequestWriteAccess || false);
 
-  const lang = useOldLang();
+  const lang = useLang();
+  const oldLang = useOldLang();
 
   const handleBotTrustAccept = useCallback(() => {
     markBotTrusted({ botId: bot!.id, isWriteAllowed });
@@ -35,18 +37,18 @@ const BotTrustModal: FC<OwnProps> = ({ bot, type, shouldRequestWriteAccess }) =>
     cancelBotTrustRequest();
   }, []);
 
-  const title = type === 'game' ? lang('AppName') : lang('BotOpenPageTitle');
+  const title = type === 'game' ? oldLang('AppName') : lang('BotOpenPageTitle');
   const text = useMemo(() => {
     switch (type) {
       case 'game':
-        return lang('BotPermissionGameAlert', getUserFullName(bot));
+        return oldLang('BotPermissionGameAlert', getUserFullName(bot));
       case 'webApp':
-        return lang('BotOpenPageMessage', getUserFullName(bot));
+        return lang('BotOpenPageMessage', { bot: getUserFullName(bot) || '' });
       case 'botApp':
       default:
-        return lang('BotWebViewStartPermission');
+        return oldLang('BotWebViewStartPermission');
     }
-  }, [bot, type, lang]);
+  }, [bot, type, lang, oldLang]);
 
   return (
     <ConfirmDialog
@@ -55,13 +57,13 @@ const BotTrustModal: FC<OwnProps> = ({ bot, type, shouldRequestWriteAccess }) =>
       title={title}
       confirmHandler={handleBotTrustAccept}
     >
-      {renderText(text, ['simple_markdown'])}
+      {renderText(text, type === 'webApp' ? ['br', 'simple_markdown'] : ['simple_markdown'])}
       {shouldRequestWriteAccess && (
         <Checkbox
           className="dialog-checkbox"
           checked={isWriteAllowed}
           label={renderText(
-            lang('WebApp.AddToAttachmentAllowMessages', bot?.firstName),
+            oldLang('WebApp.AddToAttachmentAllowMessages', bot?.firstName),
             ['simple_markdown'],
           )}
           onCheck={setIsWriteAllowed}

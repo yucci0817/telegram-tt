@@ -31,6 +31,8 @@ export interface ApiInputPrivacyRules {
 export interface ApiLanguage {
   isOfficial?: true;
   isRtl?: true;
+  // BCGram: set when the server knows this language under another code (see util/localization)
+  serverLangCode?: string;
   isBeta?: true;
   name: string;
   nativeName: string;

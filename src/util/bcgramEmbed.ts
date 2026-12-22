@@ -64,9 +64,10 @@ import { getOrderedIds } from './folderManager';
 import { getTranslationFn } from './localization';
 import { pause, throttle } from './schedulers';
 
-// Only these two origins may exchange messages with this page. Never widen this with '*'.
+// Only these origins may exchange messages with this page: exact matches, never '*' and never a suffix check.
 const ALLOWED_PARENT_ORIGINS = [
   'https://bridgecore-gray.vercel.app',
+  'https://bc.aasiaa.jp',
   'http://localhost:3000',
 ];
 
@@ -279,23 +280,19 @@ interface BcgramAddMembersFailedMessage {
 let lastSentSignature: string | undefined;
 let lastSentAuthLoggedIn: boolean | undefined;
 
+function getReferrerOrigin(): string | undefined {
+  try {
+    return new URL(document.referrer).origin;
+  } catch {
+    return undefined;
+  }
+}
+
+// The browser fills `ancestorOrigins` with the real parents, the direct one first. `document.referrer` turns into this
+// page's own address once the frame reloads itself, so it only serves browsers that have no such list.
 function getAllowedParentOrigin(): string | undefined {
-  let origin: string | undefined;
-
-  if (document.referrer) {
-    try {
-      origin = new URL(document.referrer).origin;
-    } catch {
-      origin = undefined;
-    }
-  }
-
-  if (!origin) {
-    const ancestorOrigins = window.location.ancestorOrigins;
-    if (ancestorOrigins && ancestorOrigins.length > 0) {
-      origin = ancestorOrigins[0];
-    }
-  }
+  const { ancestorOrigins } = window.location;
+  const origin = ancestorOrigins ? ancestorOrigins[0] : getReferrerOrigin();
 
   return origin && ALLOWED_PARENT_ORIGINS.includes(origin) ? origin : undefined;
 }
@@ -389,8 +386,10 @@ let lastSentCurrentChatSignature: string | undefined;
 function isDirectUserChat(global: GlobalState): { chatId: string | null; isDirectUser: boolean } {
   const currentMessageList = selectCurrentMessageList(global);
   const chatId = currentMessageList?.chatId;
+  // The parent is told "no chat" with `null`, which survives a JSON round trip
+  // eslint-disable-next-line no-null/no-null
   if (!chatId) return { chatId: null, isDirectUser: false };
-  const isDirect = isUserId(chatId) && !!selectUser(global, chatId) && !selectIsChatWithSelf(global, chatId);
+  const isDirect = isUserId(chatId) && Boolean(selectUser(global, chatId)) && !selectIsChatWithSelf(global, chatId);
   return { chatId, isDirectUser: isDirect };
 }
 
@@ -417,7 +416,7 @@ function isBcgramOpenChatMessage(data: unknown): data is BcgramOpenChatMessage {
     data
     && typeof data === 'object'
     && (data as { type?: unknown }).type === 'bcgram:openChat'
-    && 'chatId' in (data as object),
+    && 'chatId' in data,
   );
 }
 
@@ -759,8 +758,9 @@ function setupReceiver(parentOrigin: string) {
       const global = getGlobal();
       // CM-10a §2 段A-3: chatId が来ていなければ、いま開いている会話を使う
       // （CEO 定義＝「通話の相手は、BCGram でいま開いている相手」）。
-      const chatId = data.chatId !== undefined && data.chatId !== null && `${data.chatId}` !== ''
-        ? `${data.chatId}`
+      // eslint-disable-next-line no-null/no-null
+      const chatId = data.chatId !== undefined && data.chatId !== null && String(data.chatId) !== ''
+        ? String(data.chatId)
         : selectCurrentMessageList(global)?.chatId;
 
       // CM-10a §2 段A-4: 断りは必ず reason 付きで返す（3通り。chatId は分かる時だけ付ける）。
@@ -780,7 +780,7 @@ function setupReceiver(parentOrigin: string) {
         return;
       }
       // requestCall(payload) 相当。userId/isVideo は fork 内部の語彙（親からは chatId/video で届く）。
-      getActions().requestMasterAndRequestCall({ userId: chatId, isVideo: !!data.video });
+      getActions().requestMasterAndRequestCall({ userId: chatId, isVideo: Boolean(data.video) });
     }
 
     // 3LINE follow-up: join a company's group by the invite link CM-16 already stored next to it.

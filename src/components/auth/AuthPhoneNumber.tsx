@@ -253,7 +253,7 @@ const AuthPhoneNumber = ({
           onClick={handleBackNavigation}
         />
       )}
-      <div className="auth-form">
+      <div className="auth-form" dir={lang.isRtl ? 'rtl' : undefined}>
         <div id="logo" />
         <h1>{lang('AuthTitle')}</h1>
         <p className="note">{lang('StartText')}</p>

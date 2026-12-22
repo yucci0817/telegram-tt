@@ -905,8 +905,12 @@ const Composer = ({
   }, [chatId, threadId, discardRecordingVideo]);
 
   const isEditingRef = useStateRef(Boolean(editingMessage));
+  // Text put in by a link must not tell the other side that the user is typing
+  const isRequestedDraftRef = useRef(false);
   useEffect(() => {
-    if (!isForCurrentMessageList || isInStoryViewer) return;
+    const isRequestedDraft = isRequestedDraftRef.current;
+    isRequestedDraftRef.current = false;
+    if (!isForCurrentMessageList || isInStoryViewer || isRequestedDraft) return;
     if (hasInputContent && !isEditingRef.current) {
       sendMessageAction({ type: 'typing' });
     }
@@ -1713,6 +1717,7 @@ const Composer = ({
   useEffect(() => {
     if (requestedDraft) {
       updateRichMessage(undefined);
+      isRequestedDraftRef.current = true;
       insertFormattedTextAndUpdateCursor(requestedDraft, true);
       resetOpenChatWithDraft();
 

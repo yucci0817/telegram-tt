@@ -19,6 +19,7 @@ import {
 import { selectSharedSettings } from '../../global/selectors/sharedState';
 import buildClassName from '../../util/buildClassName';
 import captureKeyboardListeners from '../../util/captureKeyboardListeners';
+import translateOfficialFirst from '../../util/localization/translateOfficialFirst';
 
 import useFlag from '../../hooks/useFlag';
 import useFrozenProps from '../../hooks/useFrozenProps';
@@ -276,11 +277,11 @@ const MessageSelectToolbar = ({
         onClose={closeFileIpDialog}
         confirmHandler={handleFileIpConfirm}
       >
-        {oldLang('lng_launch_svg_warning')}
+        {translateOfficialFirst(lang, oldLang, 'lng_launch_svg_warning', { key: 'LaunchSvgWarning' })}
         <Checkbox
           className="dialog-checkbox"
           checked={shouldNotWarnAboutFiles}
-          label={oldLang('lng_launch_exe_dont_ask')}
+          label={translateOfficialFirst(lang, oldLang, 'lng_launch_exe_dont_ask', { key: 'LaunchExeDontAsk' })}
           onCheck={setShouldNotWarnAboutFiles}
         />
       </ConfirmDialog>

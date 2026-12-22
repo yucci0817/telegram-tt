@@ -655,6 +655,7 @@
 "AboutPremiumDescription2" = "**Telegram Premium** ایک معاوضہ آپشن ہے، کیونکہ زیادہ تر Premium خصوصیات کے لیے ڈیٹا سینٹر فراہم کنندگان اور سرور بنانے والوں جیسے فریق ثالث کو Telegram کی جانب سے اضافی اخراجات درکار ہوتے ہیں۔ **Telegram Premium** کے صارفین کے تعاون سے ہم ایسے اخراجات پورے کرتے ہیں اور یہ Telegram کو ہر کسی کے لیے مفت رکھنے میں بھی مدد دیتا ہے۔";
 "OpenUrlTitle" = "لنک کھولیں";
 "OpenUrlText" = "کیا آپ **{url}** کھولنا چاہتے ہیں؟";
+"OpenUrlWarning" = "اس لنک میں گمراہ کن حروف شامل ہیں یا اس کی اصل منزل چھپائی گئی ہے۔ اسے کھولتے وقت احتیاط کریں۔";
 "OpenUrlConfirm" = "کھولیں";
 "BotAuthTitle" = "{url} پر لاگ ان کریں";
 "BotAuthAppSubtitle" = "یہ ایپ آپ کا **نام**، **صارف نام** اور **پروفائل فوٹو** حاصل کرے گی۔";
@@ -3213,3 +3214,19 @@
 "SettingsSessionsDesc" = "سیشنز، خودکار طور پر ختم کریں";
 "AuthConnectionHelpTitle" = "اگر آپ رابطہ قائم نہیں کر پا رہے ہیں";
 "AuthConnectionHelpText" = "براؤزر کی رازداری کی خصوصیات (جیسے Brave کا Shields) بعض اوقات اس صفحے کے رابطے کو روک سکتی ہیں۔ ایڈریس بار میں شیلڈ آئیکن سے اس سائٹ کے لیے Shields کو غیر فعال کرنے کی کوشش کریں، پھر صفحہ دوبارہ لوڈ کریں۔";
+"MediaAccessCameraText" = "**{name}** آپ کے **کیمرے** تک رسائی کی درخواست کر رہا ہے۔ آپ **{name}** کے پروفائل سے اس کی رسائی کا انتظام کر سکتے ہیں۔";
+"MediaAccessMicrophoneText" = "**{name}** آپ کے **مائیکروفون** تک رسائی کی درخواست کر رہا ہے۔ آپ **{name}** کے پروفائل سے اس کی رسائی کا انتظام کر سکتے ہیں۔";
+"MediaAccessCameraMicrophoneText" = "**{name}** آپ کے **کیمرے** اور **مائیکروفون** تک رسائی کی درخواست کر رہا ہے۔ آپ **{name}** کے پروفائل سے اس کی رسائی کا انتظام کر سکتے ہیں۔";
+"MediaAccessReloadNote" = "اس اجازت کو لاگو کرنے کے لیے منی ایپ کو دوبارہ لوڈ کرنا ضروری ہے۔";
+"BotProfilePermissionCamera" = "کیمرا";
+"BotProfilePermissionMicrophone" = "مائیکروفون";
+"BotAllowWriteTitle" = "پیغام بھیجنے کی اجازت";
+"BotAllowWriteDescription" = "اجازت دینے سے بوٹ **{bot}** آپ کو Telegram پر پیغامات بھیج سکے گا۔";
+"BotCloseWarningTitle" = "انتباہ";
+"BotCloseWarning" = "آپ کی کی گئی تبدیلیاں شاید محفوظ نہ ہوں۔";
+"BotCloseWarningSure" = "بہرحال بند کریں";
+"BotRemoveFromMenuTitle" = "بوٹ ہٹائیں";
+"BotRemoveFromMenu" = "یہ تمام مینوز سے **{user}** کے شارٹ کٹس ہٹا دے گا۔";
+"PermissionNoLocationPosition" = "Telegram کو آپ کے مقام تک رسائی درکار ہے۔";
+"LaunchSvgWarning" = "یہ فائل کھولنے سے اس کے تخلیق کار کو آپ کا IP پتہ معلوم ہو سکتا ہے۔ کیا آپ جاری رکھنا چاہتے ہیں؟";
+"LaunchExeDontAsk" = "مجھ سے دوبارہ نہ پوچھیں";

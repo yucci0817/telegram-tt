@@ -1,0 +1,3206 @@
+{
+ "VoipGroupVoiceChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "Participants": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "AccExitFullscreen": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccSwitchToFullscreen": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccDescrExpandPanel": {
+  "plural": false,
+  "tokens": []
+ },
+ "Close": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccDescrCollapsePanel": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupInviteMember": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupEndAlertTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupLeaveAlertTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupEndAlertText": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupLeaveAlertText": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupEndChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupEnd": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupLeave": {
+  "plural": false,
+  "tokens": []
+ },
+ "Cancel": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupMutedForMe": {
+  "plural": false,
+  "tokens": []
+ },
+ "WantsToSpeak": {
+  "plural": false,
+  "tokens": []
+ },
+ "Speaking": {
+  "plural": false,
+  "tokens": []
+ },
+ "ThisIsYou": {
+  "plural": false,
+  "tokens": []
+ },
+ "Listening": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupCancelRaiseHand": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupOpenProfile": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupAllowToSpeak": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipMute": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupUnmuteForMe": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupMuteForMe": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupUserRemove": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipChatJoin": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipUnmute": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipFlip": {
+  "plural": false,
+  "tokens": []
+ },
+ "Send": {
+  "plural": false,
+  "tokens": []
+ },
+ "LearnMore": {
+  "plural": false,
+  "tokens": []
+ },
+ "UnlockPremiumEmojiHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumMore": {
+  "plural": false,
+  "tokens": []
+ },
+ "UnlockPremiumEmojiHint2": {
+  "plural": false,
+  "tokens": []
+ },
+ "Open": {
+  "plural": false,
+  "tokens": []
+ },
+ "SendMessageAsTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccDescrLike": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumPreviewTags": {
+  "plural": false,
+  "tokens": []
+ },
+ "Reactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "PopularReactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "RecentStickers": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoStickers": {
+  "plural": false,
+  "tokens": []
+ },
+ "ClearHistoryMyNotesMessage": {
+  "plural": false,
+  "tokens": []
+ },
+ "ClearHistoryMessageSingle": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "ChannelLeaveAlertWithName": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "DeleteForAll": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReportSpamTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteAllFromUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteAllFrom": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "DeleteRestrictUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteBanUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "KickFromSupergroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteBan": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "UserRestrictionsCanDoUsers": {
+  "plural": true,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "DeleteAdditionalActions": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteToggleBanUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteToggleRestrictUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteMessagesOptionAlso": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "DeleteProceedBtn": {
+  "plural": false,
+  "tokens": []
+ },
+ "AreYouSure": {
+  "plural": false,
+  "tokens": []
+ },
+ "MyNotes": {
+  "plural": false,
+  "tokens": []
+ },
+ "SavedMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "AnonymousForward": {
+  "plural": false,
+  "tokens": []
+ },
+ "RepliesTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "VerifyCodesNotifications": {
+  "plural": false,
+  "tokens": []
+ },
+ "SendWithoutSound": {
+  "plural": false,
+  "tokens": []
+ },
+ "SetReminder": {
+  "plural": false,
+  "tokens": []
+ },
+ "ScheduleMessage": {
+  "plural": false,
+  "tokens": []
+ },
+ "Delete": {
+  "plural": false,
+  "tokens": []
+ },
+ "Copy": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevokeButton": {
+  "plural": false,
+  "tokens": []
+ },
+ "UsernameCopied": {
+  "plural": false,
+  "tokens": []
+ },
+ "PinMessageAlertChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "PinMessageAlert": {
+  "plural": false,
+  "tokens": []
+ },
+ "PinMessageAlertChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "PinMessageAlertTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "DialogPin": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumReadSet": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumLastSeenSet": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumReadHeader1": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumLastSeenHeader1": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumReadText1": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "PremiumLastSeenText1Locked": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "PremiumReadButton1": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumLastSeenButton1": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumOr": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumReadHeader2": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumReadText2": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "PremiumLastSeenText2": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "PremiumLastSeenButton2": {
+  "plural": false,
+  "tokens": []
+ },
+ "ViewPackPreview": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteFromRecent": {
+  "plural": false,
+  "tokens": []
+ },
+ "Unlock": {
+  "plural": false,
+  "tokens": []
+ },
+ "Add": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupEmoji": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupStickers": {
+  "plural": false,
+  "tokens": []
+ },
+ "EmojiCount": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "ClearRecentReactionsAlertMessage": {
+  "plural": false,
+  "tokens": []
+ },
+ "ClearRecentStickersAlertMessage": {
+  "plural": false,
+  "tokens": []
+ },
+ "LinkCopied": {
+  "plural": false,
+  "tokens": []
+ },
+ "Loading": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccDescrStickerSet": {
+  "plural": false,
+  "tokens": []
+ },
+ "DialogUnpin": {
+  "plural": false,
+  "tokens": []
+ },
+ "SetUrlPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "Username": {
+  "plural": false,
+  "tokens": []
+ },
+ "Checking": {
+  "plural": false,
+  "tokens": []
+ },
+ "TextCopied": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryNotFound": {
+  "plural": false,
+  "tokens": []
+ },
+ "SavedMessagesInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "Search": {
+  "plural": false,
+  "tokens": []
+ },
+ "SearchEmptyViewTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "SelectChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterChats": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessHoursDayClosed": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessHoursDayFullOpened": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessHoursProfile": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessHoursProfileNowOpen": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessHoursProfileNowClosed": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessHoursProfileSwitchMy": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessHoursProfileSwitchLocal": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessLocationCopied": {
+  "plural": false,
+  "tokens": []
+ },
+ "Phone": {
+  "plural": false,
+  "tokens": []
+ },
+ "UsernameAlso": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "ProfileChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "Subscribers": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "UserBio": {
+  "plural": false,
+  "tokens": []
+ },
+ "Info": {
+  "plural": false,
+  "tokens": []
+ },
+ "BusinessProfileLocation": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotProfilePermissionEmojiStatus": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotProfilePermissionLocation": {
+  "plural": false,
+  "tokens": []
+ },
+ "StatusHiddenShow": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccDescrPrevious": {
+  "plural": false,
+  "tokens": []
+ },
+ "Next": {
+  "plural": false,
+  "tokens": []
+ },
+ "ArchivedChats": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterAddTo": {
+  "plural": false,
+  "tokens": []
+ },
+ "Notifications": {
+  "plural": false,
+  "tokens": []
+ },
+ "NewChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "NewGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "NewMessageTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "CreateNewContact": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterNoChatsToDisplay": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupAddMembers": {
+  "plural": false,
+  "tokens": []
+ },
+ "AddPhoto": {
+  "plural": false,
+  "tokens": []
+ },
+ "EnterChannelName": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupName": {
+  "plural": false,
+  "tokens": []
+ },
+ "DescriptionOptionalPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "DescriptionInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "SearchAppsMine": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyLastSeenPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "OptionPremiumRequiredMessage": {
+  "plural": false,
+  "tokens": []
+ },
+ "P2PEverybody": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyMessagesContactsAndPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "Users": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "PrivacyMessagesTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "WebSessionsTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "ClearOtherWebSessionsHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "AreYouSureWebSessions": {
+  "plural": false,
+  "tokens": []
+ },
+ "SuggestAnimatedEmoji": {
+  "plural": false,
+  "tokens": []
+ },
+ "EmojiBotInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "FirstName": {
+  "plural": false,
+  "tokens": []
+ },
+ "Save": {
+  "plural": false,
+  "tokens": []
+ },
+ "DebugMenuEnableLogs": {
+  "plural": false,
+  "tokens": []
+ },
+ "UploadImage": {
+  "plural": false,
+  "tokens": []
+ },
+ "SetColor": {
+  "plural": false,
+  "tokens": []
+ },
+ "ThemeResetToDefaults": {
+  "plural": false,
+  "tokens": []
+ },
+ "BackgroundBlurred": {
+  "plural": false,
+  "tokens": []
+ },
+ "General": {
+  "plural": false,
+  "tokens": []
+ },
+ "DoubleTapSetting": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji": {
+  "plural": false,
+  "tokens": []
+ },
+ "DataSettings": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacySettings": {
+  "plural": false,
+  "tokens": []
+ },
+ "Language": {
+  "plural": false,
+  "tokens": []
+ },
+ "DoNotTranslate": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatBackground": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyPhone": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyLastSeen": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyBio": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyForwards": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyVoiceMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "AutodownloadGroupChats": {
+  "plural": false,
+  "tokens": []
+ },
+ "Calls": {
+  "plural": false,
+  "tokens": []
+ },
+ "AlwaysShareWith": {
+  "plural": false,
+  "tokens": []
+ },
+ "NeverShareWith": {
+  "plural": false,
+  "tokens": []
+ },
+ "AlwaysAllow": {
+  "plural": false,
+  "tokens": []
+ },
+ "NeverAllow": {
+  "plural": false,
+  "tokens": []
+ },
+ "BlockedUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "TwoStepVerification": {
+  "plural": false,
+  "tokens": []
+ },
+ "PleaseEnterCurrentPassword": {
+  "plural": false,
+  "tokens": []
+ },
+ "PleaseReEnterPassword": {
+  "plural": false,
+  "tokens": []
+ },
+ "PasswordHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "RecoveryEmailTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "TwoStepVerificationPasswordSet": {
+  "plural": false,
+  "tokens": []
+ },
+ "Passcode": {
+  "plural": false,
+  "tokens": []
+ },
+ "Filters": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterNew": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterInclude": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterExclude": {
+  "plural": false,
+  "tokens": []
+ },
+ "LogOutTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccDescrGoBack": {
+  "plural": false,
+  "tokens": []
+ },
+ "Languages": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "ShowTranslateButton": {
+  "plural": false,
+  "tokens": []
+ },
+ "ContactsAndPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "P2PContacts": {
+  "plural": false,
+  "tokens": []
+ },
+ "P2PNobody": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyPhoneTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyProfilePhotoTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyForwardsTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyVoiceMessagesTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "NewChatsFromNonContacts": {
+  "plural": false,
+  "tokens": []
+ },
+ "ArchiveAndMute": {
+  "plural": false,
+  "tokens": []
+ },
+ "ArchiveAndMuteInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoBlocked": {
+  "plural": false,
+  "tokens": []
+ },
+ "HideReadTime": {
+  "plural": false,
+  "tokens": []
+ },
+ "HideReadTimeInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyLastSeenPremiumForPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyLastSeenPremiumInfoForPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyLastSeenPremiumInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyPhoneInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyPhoneInfo3": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyVoiceMessagesInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyPhoneTitle2": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyBioTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyBirthdayTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyP2P": {
+  "plural": false,
+  "tokens": []
+ },
+ "EditAdminAddUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyExceptions": {
+  "plural": false,
+  "tokens": []
+ },
+ "AlwaysAllowPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "NeverAllowPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChooseStickerMyStickerSets": {
+  "plural": false,
+  "tokens": []
+ },
+ "StickersBotInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "EnterNewPasscode": {
+  "plural": false,
+  "tokens": []
+ },
+ "Continue": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReEnterYourPasscode": {
+  "plural": false,
+  "tokens": []
+ },
+ "PleaseEnterNewFirstPassword": {
+  "plural": false,
+  "tokens": []
+ },
+ "Back": {
+  "plural": false,
+  "tokens": []
+ },
+ "PleaseEnterPassword": {
+  "plural": false,
+  "tokens": []
+ },
+ "PasswordHintPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "TwoStepVerificationPasswordSetInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "TwoStepVerificationPasswordReturnSettings": {
+  "plural": false,
+  "tokens": []
+ },
+ "YourEmailCode": {
+  "plural": false,
+  "tokens": []
+ },
+ "EnabledPasswordText": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChangePassword": {
+  "plural": false,
+  "tokens": []
+ },
+ "TurnPasswordOff": {
+  "plural": false,
+  "tokens": []
+ },
+ "SetRecoveryEmail": {
+  "plural": false,
+  "tokens": []
+ },
+ "RecoveryEmailSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "YourEmailSkip": {
+  "plural": false,
+  "tokens": []
+ },
+ "YourEmailSkipWarning": {
+  "plural": false,
+  "tokens": []
+ },
+ "YourEmailSkipWarningText": {
+  "plural": false,
+  "tokens": []
+ },
+ "SetAdditionalPasswordInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "EditAdminTransferSetPassword": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotPermissionGameAlert": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "FilterDeleteAlert": {
+  "plural": false,
+  "tokens": []
+ },
+ "StorySharedTo": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "AttachGame": {
+  "plural": false,
+  "tokens": []
+ },
+ "JumpToDate": {
+  "plural": false,
+  "tokens": []
+ },
+ "FloodWait": {
+  "plural": false,
+  "tokens": []
+ },
+ "MobileHidden": {
+  "plural": false,
+  "tokens": []
+ },
+ "NewContact": {
+  "plural": false,
+  "tokens": []
+ },
+ "Done": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingSelectUpToWarningChannelsPlural": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingGiveawayPrivateChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayPrivateChannelWarning": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingAllSubscribers": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingAllMembers": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingFromAllCountries": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingNewSubscribers": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingNewMembers": {
+  "plural": false,
+  "tokens": []
+ },
+ "Months": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingChannelsGroupsIncludedGiveaway": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingChannelWillReceiveBoost": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "BoostingGroupWillReceiveBoost": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "BoostingAddChannelOrGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingEligibleUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayAdditionalPrizes": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayEnterYourPrize": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayAdditionPrizeCountNameHint": {
+  "plural": true,
+  "tokens": [
+   "%1$d",
+   "%2$s",
+   "%3$s"
+  ]
+ },
+ "BoostingGiveawayAdditionPrizeCountHint": {
+  "plural": true,
+  "tokens": [
+   "%1$d",
+   "%2$s"
+  ]
+ },
+ "BoostingGiveawayAdditionPrizeHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayShowWinners": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayShowWinnersHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingDateWhenGiveawayEnds": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingBoostsViaGifts": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGetMoreBoost": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingTelegramPremiumCountPlural": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "PrepaidGiveawayMonths": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingQuantityPrizes": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingChooseHowMany": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingStarsOptions": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingStarsQuantityPrizes": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingStarsQuantityPrizesInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingDurationOfPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingStartGiveaway": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingSelectCountry": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingStartGiveawayConfirmTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingStartGiveawayConfirmText": {
+  "plural": false,
+  "tokens": []
+ },
+ "Start": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingAwardSpecificUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramPremiumUserDialogTitle": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "TelegramPremiumSubscribedTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramPremiumUserGiftedPremiumOutboundDialogSubtitle": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "TelegramPremiumUserGiftedPremiumDialogSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramPremiumUserDialogSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramPremiumSubscribedSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramPremiumSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "AboutPremiumDescription": {
+  "plural": false,
+  "tokens": []
+ },
+ "AboutPremiumDescription2": {
+  "plural": false,
+  "tokens": []
+ },
+ "SubscribeToPremium": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "PricePerMonth": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "GiftStarsTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "LimitFree": {
+  "plural": false,
+  "tokens": []
+ },
+ "LimitPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "UpgradedStories": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccActionDownload": {
+  "plural": false,
+  "tokens": []
+ },
+ "Forward": {
+  "plural": false,
+  "tokens": []
+ },
+ "Edit": {
+  "plural": false,
+  "tokens": []
+ },
+ "MediaZoomOut": {
+  "plural": false,
+  "tokens": []
+ },
+ "MediaZoomIn": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccActionPlay": {
+  "plural": false,
+  "tokens": []
+ },
+ "ShowOriginalButton": {
+  "plural": false,
+  "tokens": []
+ },
+ "Hide": {
+  "plural": false,
+  "tokens": []
+ },
+ "SubscribeRequests": {
+  "plural": false,
+  "tokens": []
+ },
+ "MemberRequests": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotDefaultPrivacyPolicy": {
+  "plural": false,
+  "tokens": []
+ },
+ "ProfileJoinChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "ProfileJoinGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingBoostChannelMenu": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingBoostGroupMenu": {
+  "plural": false,
+  "tokens": []
+ },
+ "Call": {
+  "plural": false,
+  "tokens": []
+ },
+ "VideoCall": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatsUnmute": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatsMute": {
+  "plural": false,
+  "tokens": []
+ },
+ "StartVoipChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupJoinCall": {
+  "plural": false,
+  "tokens": []
+ },
+ "ViewDiscussion": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReportSelectMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "Boosts": {
+  "plural": false,
+  "tokens": []
+ },
+ "Statistics": {
+  "plural": false,
+  "tokens": []
+ },
+ "ProfileSendAGift": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotRestart": {
+  "plural": false,
+  "tokens": []
+ },
+ "BlockUser": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotInfoTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "UnreadMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoComments": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoReplies": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussionStarted": {
+  "plural": false,
+  "tokens": []
+ },
+ "MessageScheduledUntilOnline": {
+  "plural": false,
+  "tokens": []
+ },
+ "MessageScheduledOn": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "EditAdminGroupDeleteMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "MessageLockedPremium": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "MessagePremiumUnlock": {
+  "plural": false,
+  "tokens": []
+ },
+ "AttachDocument": {
+  "plural": false,
+  "tokens": []
+ },
+ "DebugSendLogs": {
+  "plural": false,
+  "tokens": []
+ },
+ "HiddenSendersNameDescription": {
+  "plural": false,
+  "tokens": []
+ },
+ "ShowSenderNames": {
+  "plural": false,
+  "tokens": []
+ },
+ "ShowSendersName": {
+  "plural": false,
+  "tokens": []
+ },
+ "HideSenderNames": {
+  "plural": false,
+  "tokens": []
+ },
+ "HideSendersName": {
+  "plural": false,
+  "tokens": []
+ },
+ "ShowCaption": {
+  "plural": false,
+  "tokens": []
+ },
+ "HideCaption": {
+  "plural": false,
+  "tokens": []
+ },
+ "RemoveQuote": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReplyToAnotherChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "DoNotReply": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryRepliesLockedButton": {
+  "plural": false,
+  "tokens": []
+ },
+ "SelectSendAsPeerPremiumHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipGroupPersonalAccount": {
+  "plural": false,
+  "tokens": []
+ },
+ "StickerEffects": {
+  "plural": false,
+  "tokens": []
+ },
+ "FavoriteStickers": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryExpiredSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "CommentsCount": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "LeaveAComment": {
+  "plural": false,
+  "tokens": []
+ },
+ "PhoneCopied": {
+  "plural": false,
+  "tokens": []
+ },
+ "FactCheck": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayEnd": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveAwayAbout": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayPrizes": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayMsgPrizes": {
+  "plural": true,
+  "tokens": [
+   "%1$d",
+   "%2$s"
+  ]
+ },
+ "BoostingGiveawayMsgWithDivider": {
+  "plural": false,
+  "tokens": []
+ },
+ "AmongWinners": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "BoostingGiveawayMsgParticipants": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayMsgAllSubsPlural": {
+  "plural": true,
+  "tokens": []
+ },
+ "BoostingWinnersDate": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayResultsMsgWinnersSelected": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayResultsMsgWinnersTitle": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingGiveawayResultsMsgAllWinnersReceivedLinks": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayUsedLinksPlural": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingGiveawayYouWon": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayYouNotWon": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentTestInvoice": {
+  "plural": false,
+  "tokens": []
+ },
+ "AttachLiveLocation": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoWordsRecognized": {
+  "plural": false,
+  "tokens": []
+ },
+ "ForwardedFrom": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "SendAnotherGift": {
+  "plural": false,
+  "tokens": []
+ },
+ "MessageScheduleSend": {
+  "plural": false,
+  "tokens": []
+ },
+ "MessageScheduleEditTime": {
+  "plural": false,
+  "tokens": []
+ },
+ "Reply": {
+  "plural": false,
+  "tokens": []
+ },
+ "AddToFavorites": {
+  "plural": false,
+  "tokens": []
+ },
+ "MessageContainsEmojiPack": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "MessageContainsEmojiPacks": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "CallAgain": {
+  "plural": false,
+  "tokens": []
+ },
+ "CallBack": {
+  "plural": false,
+  "tokens": []
+ },
+ "CallMessageWithDuration": {
+  "plural": false,
+  "tokens": [
+   "%1$s",
+   "%2$s"
+  ]
+ },
+ "UnlockPaidContent": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "PmReadShowWhen": {
+  "plural": false,
+  "tokens": []
+ },
+ "MoreSimilar": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageSponsor": {
+  "plural": false,
+  "tokens": []
+ },
+ "AboutRevenueSharingAds": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReportAd": {
+  "plural": false,
+  "tokens": []
+ },
+ "HideAd": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessage": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageAdWhatIsThis": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumStickerTooltip": {
+  "plural": false,
+  "tokens": []
+ },
+ "ViewAction": {
+  "plural": false,
+  "tokens": []
+ },
+ "ExpiredStoryMentioned": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "ExpiredStoryMention": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryMentionedTitle": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "SavedTagReactionsHint2": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryReactionsHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "AddEffectMessageHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSentTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSentText": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "SavedTagRenameTag": {
+  "plural": false,
+  "tokens": []
+ },
+ "SavedTagLabelTag": {
+  "plural": false,
+  "tokens": []
+ },
+ "SavedTagLabelTagText": {
+  "plural": false,
+  "tokens": []
+ },
+ "SavedTagFilterByTag": {
+  "plural": false,
+  "tokens": []
+ },
+ "SavedTagRemoveTag": {
+  "plural": false,
+  "tokens": []
+ },
+ "AudioRemoveFromProfile": {
+  "plural": false,
+  "tokens": []
+ },
+ "AudioAddToProfile": {
+  "plural": false,
+  "tokens": []
+ },
+ "BlockUserTitle": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "Block": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteThisChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "SearchThisChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "SearchMyMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoResultFoundFor": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "SearchHashtagsHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "SearchAsChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "SearchAsList": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageInfoDescription1": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageInfoDescription2": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageInfoDescription3": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageAlertLearnMoreUrl": {
+  "plural": false,
+  "tokens": []
+ },
+ "SponsoredMessageInfoDescription4": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsAlertSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsInfo1Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsInfo2Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsInfo2Subtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsInfo3Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsInfo3Subtitle": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "RevenueSharingAdsInfo4Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "PromoteUrl": {
+  "plural": false,
+  "tokens": []
+ },
+ "LearnMoreArrow": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostsLevel": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "BoostChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostsMaxLevelReached": {
+  "plural": false,
+  "tokens": []
+ },
+ "OK": {
+  "plural": false,
+  "tokens": []
+ },
+ "Replace": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumNeededForBoosting": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotWebViewOpenBot": {
+  "plural": false,
+  "tokens": []
+ },
+ "Settings": {
+  "plural": false,
+  "tokens": []
+ },
+ "PermissionNoLocationPosition": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotRemoveFromMenuTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotRemoveFromMenu": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "FolderLinkHeaderChatsJoin": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "DeselectAll": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkHeaderAlready": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkButtonJoinPlural": {
+  "plural": true,
+  "tokens": []
+ },
+ "FolderLinkSubtitleRemove": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkHeaderChatsQuit": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "FolderLinkButtonRemove": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkButtonRemoveChats": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkTitleAddChats": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkTitleAlready": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkTitleRemove": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkPreviewLeft": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkPreviewRight": {
+  "plural": false,
+  "tokens": []
+ },
+ "FragmentUsernameOpen": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingFrom": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingNoRecipient": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingTo": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGift": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingTelegramPremiumFor": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "BoostingReason": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingIncompleteGiveaway": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveaway": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingDate": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingUsedLinkDate": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "BoostingSendLinkToAnyone": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingUseLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsReactionTopSenders": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsReactionShowMeInTopSenders": {
+  "plural": false,
+  "tokens": []
+ },
+ "Report2CommentOptional": {
+  "plural": false,
+  "tokens": []
+ },
+ "Report2Comment": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReportSend": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsNeededTextReactions": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsNeededTextGift": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsNeededTextLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsNeededTitle": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "TelegramStars": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramStarsInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramStarsGift": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarMySubscriptions": {
+  "plural": false,
+  "tokens": []
+ },
+ "Media": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "StarsSubscribeTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsConfirmPurchaseTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsAcquiredInfo": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "ActionGiftStarsSubtitle": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarTransactionCommission": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "Gift2TransactionUpgraded": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarMediaPurchase": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarSubscriptionPurchase": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsReactionsSent": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsGiveawayPrizeReceived": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsGiftReceived": {
+  "plural": false,
+  "tokens": []
+ },
+ "Gift2TransactionSent": {
+  "plural": false,
+  "tokens": []
+ },
+ "Gift2ConvertedTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionExpired": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsSubscriptionExpires": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsSubscriptionRenews": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsSubscriptionStatusCancelled": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsParticipantSubscriptionPerMonth": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionBotProduct": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionUntilExpires": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionUntilRenews": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionBotCancelledText": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionCancelledText": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionExpiredInfo": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsSubscriptionCancelInfo": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsSubscriptionCancel": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionAgain": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionRenew": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsFailed": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsPending": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarGiftReason": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarGiftReasonUpgrade": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostReason": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCardNumber": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCheckoutAcceptRecurrent": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "PaymentCheckoutMethod": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCheckoutProvider": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingAddress": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCheckoutName": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCheckoutPhoneNumber": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCheckoutShippingMethod": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCardExpireDate": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentConfirmationMessage": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "PaymentCardTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentBillingAddress": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingCountry": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingZipPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCardSavePaymentInformation": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCheckout": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingMethod": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCardInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingAddress1Placeholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingAddress2Placeholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingCityPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingStatePlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingReceiver": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingName": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingEmailPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingPhoneNumber": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingSave": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentShippingSaveInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "CreateTopicTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "CreateGeneralTopicTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoGroupsInCommon": {
+  "plural": false,
+  "tokens": []
+ },
+ "UnlockSimilar": {
+  "plural": false,
+  "tokens": []
+ },
+ "MoreSimilarText": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "AccDescrTopic": {
+  "plural": false,
+  "tokens": []
+ },
+ "EditTopic": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelAddSubscribers": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelTypeHeader": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupTypeHeader": {
+  "plural": false,
+  "tokens": []
+ },
+ "Discussion": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelAdministrators": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelPermissions": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelBlockedUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelAddException": {
+  "plural": false,
+  "tokens": []
+ },
+ "UserRestrictions": {
+  "plural": false,
+  "tokens": []
+ },
+ "EditLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "NewLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "InviteLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteLinkHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "SharedMedia": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSubscribers": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupMembers": {
+  "plural": false,
+  "tokens": []
+ },
+ "NewTopic": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelAddToChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelAddToGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "DismissRequest": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatSetPhotoOrVideo": {
+  "plural": false,
+  "tokens": []
+ },
+ "DescriptionPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotEditIntro": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotEditCommands": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotChangeSettings": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotManageInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReactionsOff": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReactionsAll": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelType": {
+  "plural": false,
+  "tokens": []
+ },
+ "TypePublic": {
+  "plural": false,
+  "tokens": []
+ },
+ "TypePrivate": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussionUnlink": {
+  "plural": false,
+  "tokens": []
+ },
+ "AutomaticTranslation": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelDelete": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelDeleteAlert": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelLeaveAlert": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelCreator": {
+  "plural": false,
+  "tokens": []
+ },
+ "EditAdminPromotedBy": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "ChannelAdmin": {
+  "plural": false,
+  "tokens": []
+ },
+ "EventLog": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSignMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSignMessagesWithProfile": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevokeLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevokeAlert": {
+  "plural": false,
+  "tokens": []
+ },
+ "UserRemovedBy": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "NoBlockedChannel2": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoBlockedGroup2": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussionUnlinkGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussionUnlinkChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussionUnlinkChannelAlert": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "DiscussionUnlinkGroupAlert": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "DiscussionChannelHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussionCreateGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "DiscussionChannelHelp2": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSettingsJoinTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSettingsJoinToSend": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSettingsJoinRequest": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSettingsJoinRequestInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSettingsJoinToSendInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupType": {
+  "plural": false,
+  "tokens": []
+ },
+ "LinkedChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelTopics": {
+  "plural": false,
+  "tokens": []
+ },
+ "ForumToggleDescription": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatHistoryHiddenInfo2": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatHistoryVisibleInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteMega": {
+  "plural": false,
+  "tokens": []
+ },
+ "AreYouSureDeleteAndExit": {
+  "plural": false,
+  "tokens": []
+ },
+ "AreYouSureDeleteThisChatWithGroup": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "DeleteGroupForAll": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelHideMembers": {
+  "plural": false,
+  "tokens": []
+ },
+ "UserRestrictionsCanDo": {
+  "plural": false,
+  "tokens": []
+ },
+ "UserRestrictionsBlock": {
+  "plural": false,
+  "tokens": []
+ },
+ "ApproveNewMembers": {
+  "plural": false,
+  "tokens": []
+ },
+ "ApproveNewMembersDescription": {
+  "plural": false,
+  "tokens": []
+ },
+ "LinkNameHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "LinkNameHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "LimitByPeriod": {
+  "plural": false,
+  "tokens": []
+ },
+ "Hours": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "Days": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "Weeks": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "NoLimit": {
+  "plural": false,
+  "tokens": []
+ },
+ "TimeLimitHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "LimitNumberOfUses": {
+  "plural": false,
+  "tokens": []
+ },
+ "UsesLimitHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "SaveLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "CreateLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "PeopleJoined": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "NoOneJoined": {
+  "plural": false,
+  "tokens": []
+ },
+ "PeopleCanJoinViaLinkCount": {
+  "plural": true,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "NoOneJoinedYet": {
+  "plural": false,
+  "tokens": []
+ },
+ "JoinedViaFolder": {
+  "plural": false,
+  "tokens": []
+ },
+ "ExpiredLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "LinkExpiresIn": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "LinkCreatedeBy": {
+  "plural": false,
+  "tokens": []
+ },
+ "CanJoin": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "Revoked": {
+  "plural": false,
+  "tokens": []
+ },
+ "JoinRequests": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "LinkLimitReached": {
+  "plural": false,
+  "tokens": []
+ },
+ "Permanent": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrimaryLinkHelpChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrimaryLinkHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "PublicLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "CreateNewLink": {
+  "plural": false,
+  "tokens": []
+ },
+ "ManageLinksInfoHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevokedLinks": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteAllRevokedLinks": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteAllRevokedLinkHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteAll": {
+  "plural": false,
+  "tokens": []
+ },
+ "AllReactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "SomeReactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoReactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "MaximumReactionsHeader": {
+  "plural": false,
+  "tokens": []
+ },
+ "AvailableReactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "EnableAllReactionsInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "DisableReactionsInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "OnlyAllowThisReactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "AreYouSureDeleteContact": {
+  "plural": false,
+  "tokens": []
+ },
+ "Reset": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingBoostsCount": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingGiftsCount": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingRecipientWillBeSelected": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostExpireOn": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "ShowVotes": {
+  "plural": true,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingPreparedGiveaways": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingSelectPaidGiveaway": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoBoostersHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoBoostersGroupHint": {
+  "plural": false,
+  "tokens": []
+ },
+ "LinkForBoosting": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGetBoostsViaGifts": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGetMoreBoosts": {
+  "plural": false,
+  "tokens": []
+ },
+ "MonetizationProceedsTONInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "StatisticOverview": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoViews": {
+  "plural": false,
+  "tokens": []
+ },
+ "ExpiredStory": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryContactsHint": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StorySave": {
+  "plural": false,
+  "tokens": []
+ },
+ "SaveToPosts": {
+  "plural": false,
+  "tokens": []
+ },
+ "RemoveFromPosts": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReplyToGroupStory": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReplyPrivately": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteStoryTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteStorySubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "NobodyViewed": {
+  "plural": false,
+  "tokens": []
+ },
+ "Views": {
+  "plural": true,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "StoryPrivacyOptionCloseFriendsDetail": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryPrivacyOptionPeople": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "StoryPrivacyOptionContactsDetail": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryPrivacyOptionExcludePerson": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StoryPrivacyOptionExcludePeople": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "StoryPrivacyOptionSelectedContactsDetail": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryPrivacyAlertEditTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryPrivacyAlertSelectContactsTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryPrivacyAlertExcludedContactsTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryPrivacyAlertSubtitleProfile": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryKeep": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryKeepInfo": {
+  "plural": true,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "StoryPrivacyButtonSave": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryHideFrom": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StoryShowBackTo": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "SortBy": {
+  "plural": false,
+  "tokens": []
+ },
+ "AllViewers": {
+  "plural": false,
+  "tokens": []
+ },
+ "Contacts": {
+  "plural": false,
+  "tokens": []
+ },
+ "SortByReactions": {
+  "plural": false,
+  "tokens": []
+ },
+ "SortByTime": {
+  "plural": false,
+  "tokens": []
+ },
+ "ExpiredViewsStub": {
+  "plural": false,
+  "tokens": []
+ },
+ "ExactTextCopied": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "AdHidden": {
+  "plural": false,
+  "tokens": []
+ },
+ "FromYou": {
+  "plural": false,
+  "tokens": []
+ },
+ "PushReactText": {
+  "plural": false,
+  "tokens": [
+   "%2$s",
+   "%3$s"
+  ]
+ },
+ "VoipIncoming": {
+  "plural": false,
+  "tokens": []
+ }
+}

@@ -39,7 +39,6 @@ const cancellableCallbacks = new Map<string, ApiOnProgress>();
 export function fetch<T extends ApiMediaFormat>(
   url: string,
   mediaFormat: T,
-  isHtmlAllowed = false,
   onProgress?: ApiOnProgress,
   callbackUniqueId?: string,
 ): Promise<ApiPreparedMedia> {
@@ -47,7 +46,7 @@ export function fetch<T extends ApiMediaFormat>(
     return (
       IS_PROGRESSIVE_SUPPORTED
         ? Promise.resolve(getProgressiveUrl(url))
-        : fetch(url, ApiMediaFormat.BlobUrl, isHtmlAllowed, onProgress, callbackUniqueId)
+        : fetch(url, ApiMediaFormat.BlobUrl, onProgress, callbackUniqueId)
     );
   }
 
@@ -55,12 +54,12 @@ export function fetch<T extends ApiMediaFormat>(
     return (
       IS_PROGRESSIVE_SUPPORTED
         ? Promise.resolve(getDownloadUrl(url))
-        : fetch(url, ApiMediaFormat.BlobUrl, isHtmlAllowed, onProgress, callbackUniqueId)
+        : fetch(url, ApiMediaFormat.BlobUrl, onProgress, callbackUniqueId)
     );
   }
 
   if (!fetchPromises.has(url)) {
-    const promise = fetchFromCacheOrRemote(url, mediaFormat, isHtmlAllowed)
+    const promise = fetchFromCacheOrRemote(url, mediaFormat)
       .catch((err) => {
         if (DEBUG) {
           // eslint-disable-next-line no-console
@@ -128,12 +127,27 @@ function getDownloadUrl(url: string) {
   return base.href;
 }
 
+// The service worker serves only download URLs it signed, so other sites cannot trigger downloads
+export function signDownloadUrl(url: string) {
+  const { controller } = navigator.serviceWorker;
+  if (!controller) return Promise.resolve(url);
+
+  const { port1, port2 } = new MessageChannel();
+  return new Promise<string | undefined>((resolve) => {
+    port1.onmessage = (e) => {
+      port1.close();
+      resolve(e.data);
+    };
+    controller.postMessage({ type: 'signDownload', url }, [port2]);
+  });
+}
+
 async function fetchFromCacheOrRemote(
-  url: string, mediaFormat: ApiMediaFormat, isHtmlAllowed: boolean, retryNumber = 0,
+  url: string, mediaFormat: ApiMediaFormat, retryNumber = 0,
 ): Promise<string> {
   if (!MEDIA_CACHE_DISABLED) {
     const cacheName = url.startsWith('avatar') ? MEDIA_CACHE_NAME_AVATARS : MEDIA_CACHE_NAME;
-    const cached = await cacheApi.fetch(cacheName, url, asCacheApiType[mediaFormat]!, isHtmlAllowed);
+    const cached = await cacheApi.fetch(cacheName, url, asCacheApiType[mediaFormat]!);
 
     if (cached) {
       let media = cached;
@@ -153,7 +167,7 @@ async function fetchFromCacheOrRemote(
   const onProgress = makeOnProgress(url);
   cancellableCallbacks.set(url, onProgress);
 
-  const remote = await callApi('downloadMedia', { url, mediaFormat, isHtmlAllowed }, onProgress);
+  const remote = await callApi('downloadMedia', { url, mediaFormat }, onProgress);
   if (!remote) {
     if (retryNumber >= MAX_MEDIA_RETRIES) {
       throw new Error(`Failed to fetch media ${url}`);
@@ -163,7 +177,7 @@ async function fetchFromCacheOrRemote(
     });
     // eslint-disable-next-line no-console
     if (DEBUG) console.debug(`Retrying to fetch media ${url}`);
-    return fetchFromCacheOrRemote(url, mediaFormat, isHtmlAllowed, retryNumber + 1);
+    return fetchFromCacheOrRemote(url, mediaFormat, retryNumber + 1);
   }
 
   const { mimeType } = remote;

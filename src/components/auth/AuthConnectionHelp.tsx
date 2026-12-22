@@ -37,7 +37,7 @@ const AuthConnectionHelp = ({ isConnected }: OwnProps) => {
   }
 
   return (
-    <div className="auth-connection-help">
+    <div className="auth-connection-help" dir={lang.isRtl ? 'rtl' : undefined}>
       <strong>{lang('AuthConnectionHelpTitle')}</strong>
       {' '}
       {lang('AuthConnectionHelpText')}

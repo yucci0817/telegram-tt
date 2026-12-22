@@ -1,3 +1,6 @@
+import type { BotAppPermissions } from '../../types';
+import type { WebAppMediaKind } from '../../types/webapp';
+
 export const IFRAME_SANDBOX_ATTRIBUTES = [
   'allow-scripts',
   'allow-popups',
@@ -8,7 +11,8 @@ export const IFRAME_SANDBOX_ATTRIBUTES = [
 ].join(' ');
 
 export const EMBED_ALLOW_ATTRIBUTES = 'clipboard-write;';
-export const IFRAME_ALLOW_ATTRIBUTES = 'camera; microphone; geolocation; clipboard-write;';
+const WEB_APP_ALLOW_ATTRIBUTES = 'geolocation; clipboard-write;';
+export const WEB_APP_MEDIA_KINDS: WebAppMediaKind[] = ['camera', 'microphone'];
 
 export function isMessageFromIframe(event: MessageEvent, iframe?: HTMLIFrameElement, expectedOrigin?: string) {
   return Boolean(
@@ -16,4 +20,15 @@ export function isMessageFromIframe(event: MessageEvent, iframe?: HTMLIFrameElem
     && event.source === iframe.contentWindow
     && (expectedOrigin === undefined || event.origin === expectedOrigin),
   );
+}
+
+// Camera and microphone are delegated only to a mini app the user has agreed to
+export function buildWebAppAllowAttribute(permissions?: BotAppPermissions, origin?: string) {
+  // Without an origin, the browser delegates the feature to the origin of the `src` URL
+  const allowlist = origin ? ` ${origin}` : '';
+  const mediaFeatures = WEB_APP_MEDIA_KINDS
+    .filter((kind) => permissions?.[kind])
+    .map((kind) => `${kind}${allowlist};`);
+
+  return [WEB_APP_ALLOW_ATTRIBUTES, ...mediaFeatures].join(' ');
 }

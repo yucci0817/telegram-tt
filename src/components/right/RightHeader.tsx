@@ -28,6 +28,7 @@ import { IS_TAURI } from '../../util/browser/globalEnvironment';
 import { IS_MAC_OS } from '../../util/browser/windowEnvironment';
 import buildClassName from '../../util/buildClassName';
 import { isUserId } from '../../util/entities/ids';
+import translateOfficialFirst from '../../util/localization/translateOfficialFirst';
 
 import useAppLayout from '../../hooks/useAppLayout';
 import useCurrentOrPrev from '../../hooks/useCurrentOrPrev';
@@ -343,7 +344,9 @@ const RightHeader: FC<OwnProps & StateProps> = ({
     }
 
     if (userId) {
-      return oldLang(isBot ? 'lng_info_bot_title' : 'lng_info_user_title');
+      return isBot
+        ? translateOfficialFirst(lang, oldLang, 'lng_info_bot_title', { key: 'BotInfoImageAlt' })
+        : oldLang('lng_info_user_title');
     }
 
     return oldLang('GroupInfo.Title');

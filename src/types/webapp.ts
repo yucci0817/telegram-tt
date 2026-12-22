@@ -26,13 +26,19 @@ export type WebApp = {
   reloadFrame?: (url: string) => void;
 };
 
+export type WebAppMediaKind = 'camera' | 'microphone';
+export type WebAppMediaAccessStatus = 'not_requested' | 'granted' | 'denied';
+export type WebAppMediaAccessState = Record<WebAppMediaKind, WebAppMediaAccessStatus> & {
+  reload_required: boolean;
+};
+
 export type PopupOptions = {
-  title: string;
+  title?: string;
   message: string;
   buttons: {
     id: string;
     type: 'default' | 'ok' | 'close' | 'cancel' | 'destructive';
-    text: string;
+    text?: string;
   }[];
 };
 
@@ -154,6 +160,9 @@ interface WebAppInboundEventMap {
   web_app_check_location: null;
   web_app_request_location: null;
   web_app_open_location_settings: null;
+  web_app_request_media_access: Partial<Record<WebAppMediaKind, boolean>>;
+  web_app_check_media_access: null;
+  web_app_open_media_access_settings: null;
   web_app_request_fullscreen: null;
   web_app_exit_fullscreen: null;
   web_app_request_safe_area: null;
@@ -237,6 +246,9 @@ interface WebAppOutboundEventMap {
   biometry_token_updated: {
     status: 'updated' | 'removed' | 'failed';
   };
+  media_access_checked: WebAppMediaAccessState & { supported: true };
+  media_access_requested: WebAppMediaAccessState;
+  media_access_changed: WebAppMediaAccessState;
   location_checked:
     | { available: false }
     | {

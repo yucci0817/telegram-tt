@@ -13,6 +13,7 @@ export type LocalLangMeta = {
   name: string;
   nativeName: string;
   pluralCode: string;
+  isRtl?: true;
   translationsUrl?: string;
 };
 
@@ -80,6 +81,7 @@ export function buildStringsPack(fileData: string, meta: LocalLangMeta): CachedL
     name: meta.name,
     nativeName: meta.nativeName,
     pluralCode: meta.pluralCode,
+    isRtl: meta.isRtl,
     stringsCount,
     translatedCount: stringsCount,
     translationsUrl: meta.translationsUrl

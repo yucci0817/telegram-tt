@@ -655,6 +655,7 @@
 "AboutPremiumDescription2" = "**Telegram Premium** is a paid option, because most Premium Features require additional expenses from Telegram to third parties such as data center providers and server manufacturers. Contributions from **Telegram Premium** users allow us to cover such costs and also help Telegram stay free for everyone.";
 "OpenUrlTitle" = "Open Link";
 "OpenUrlText" = "Do you want to open **{url}**?";
+"OpenUrlWarning" = "This link contains misleading characters or hides its real destination. Be careful when opening it.";
 "OpenUrlConfirm" = "Open";
 "BotAuthTitle" = "Log in to {url}";
 "BotAuthAppSubtitle" = "This app will receive your **name**, **username** and **profile photo**.";
@@ -3213,3 +3214,19 @@
 "SettingsSessionsDesc" = "Sessions, Automatically terminate";
 "AuthConnectionHelpTitle" = "If you can't connect";
 "AuthConnectionHelpText" = "A browser privacy feature (like Brave's Shields) can sometimes block this screen from connecting. Turn off Shields for this site from the shield icon in the address bar, then reload the page.";
+"MediaAccessCameraText" = "**{name}** has requested access to your **camera**. You can manage its access via the profile of **{name}**.";
+"MediaAccessMicrophoneText" = "**{name}** has requested access to your **microphone**. You can manage its access via the profile of **{name}**.";
+"MediaAccessCameraMicrophoneText" = "**{name}** has requested access to your **camera** and **microphone**. You can manage its access via the profile of **{name}**.";
+"MediaAccessReloadNote" = "The mini app will need to be reloaded to apply this permission.";
+"BotProfilePermissionCamera" = "Camera";
+"BotProfilePermissionMicrophone" = "Microphone";
+"BotAllowWriteTitle" = "Allow messaging";
+"BotAllowWriteDescription" = "This will allow the bot **{bot}** to message you on Telegram.";
+"BotCloseWarningTitle" = "Warning";
+"BotCloseWarning" = "Changes that you made may not be saved.";
+"BotCloseWarningSure" = "Close anyway";
+"BotRemoveFromMenuTitle" = "Remove bot";
+"BotRemoveFromMenu" = "This will remove **{user}** shortcuts from all menus.";
+"PermissionNoLocationPosition" = "Telegram needs access to your location.";
+"LaunchSvgWarning" = "Opening this file can potentially expose your IP address to its creator. Continue?";
+"LaunchExeDontAsk" = "Don't ask me again";

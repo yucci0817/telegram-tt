@@ -655,6 +655,7 @@
 "AboutPremiumDescription2" = "**Telegram Premium** යනු ගෙවීම් සහිත විකල්පයකි, මන්ද බොහෝ Premium විශේෂාංග සඳහා දත්ත මධ්‍යස්ථාන සපයන්නන් සහ සේවාදායක නිෂ්පාදකයින් වැනි තෙවන පාර්ශවයන් වෙත Telegram වෙතින් අමතර වියදම් දැරීමට සිදු වේ. **Telegram Premium** පරිශීලකයින්ගේ දායකත්වය අපට එවැනි වියදම් පියවා ගැනීමට ඉඩ සලසන අතර සැමට Telegram නොමිලේ තබා ගැනීමටද උපකාරී වේ.";
 "OpenUrlTitle" = "සබැඳිය විවෘත කරන්න";
 "OpenUrlText" = "ඔබට **{url}** විවෘත කිරීමට අවශ්‍යද?";
+"OpenUrlWarning" = "මෙම සබැඳියේ නොමඟ යවන අකුරු අඩංගු වේ හෝ එහි සැබෑ ගමනාන්තය සඟවා ඇත. එය විවෘත කිරීමේදී සැලකිලිමත් වන්න.";
 "OpenUrlConfirm" = "විවෘත කරන්න";
 "BotAuthTitle" = "{url} වෙත පුරනය වන්න";
 "BotAuthAppSubtitle" = "මෙම යෙදුමට ඔබගේ **නම**, **පරිශීලක නාමය** සහ **පැතිකඩ ඡායාරූපය** ලැබෙනු ඇත.";
@@ -3213,3 +3214,19 @@
 "SettingsSessionsDesc" = "සැසිවාර, ස්වයංක්‍රීයව අවසන් කරන්න";
 "AuthConnectionHelpTitle" = "ඔබට සම්බන්ධ වීමට නොහැකි නම්";
 "AuthConnectionHelpText" = "බ්‍රවුසරයේ පෞද්ගලිකත්ව විශේෂාංග (උදා: Brave හි Shields) සමහර විට මෙම පිටුවේ සම්බන්ධතාවය අවහිර කළ හැක. කරුණාකර ලිපින තීරුවේ ඇති පලිහ නිරූපකයෙන් මෙම අඩවිය සඳහා Shields අක්‍රිය කර පිටුව නැවත පූරණය කරන්න.";
+"MediaAccessCameraText" = "**{name}** ඔබේ **කැමරාව** වෙත ප්‍රවේශය ඉල්ලා ඇත. **{name}** ගේ පැතිකඩ හරහා ප්‍රවේශය කළමනාකරණය කළ හැක.";
+"MediaAccessMicrophoneText" = "**{name}** ඔබේ **මයික්‍රෆෝනය** වෙත ප්‍රවේශය ඉල්ලා ඇත. **{name}** ගේ පැතිකඩ හරහා ප්‍රවේශය කළමනාකරණය කළ හැක.";
+"MediaAccessCameraMicrophoneText" = "**{name}** ඔබේ **කැමරාව** සහ **මයික්‍රෆෝනය** වෙත ප්‍රවේශය ඉල්ලා ඇත. **{name}** ගේ පැතිකඩ හරහා ප්‍රවේශය කළමනාකරණය කළ හැක.";
+"MediaAccessReloadNote" = "මෙම අවසරය යෙදීමට කුඩා යෙදුම නැවත පූරණය කිරීම අවශ්‍ය වේ.";
+"BotProfilePermissionCamera" = "කැමරාව";
+"BotProfilePermissionMicrophone" = "මයික්‍රෆෝනය";
+"BotAllowWriteTitle" = "පණිවිඩ යැවීමට ඉඩ දෙන්න";
+"BotAllowWriteDescription" = "ඉඩ දීමෙන්, **{bot}** බොට් හට Telegram හි ඔබට පණිවිඩ යැවීමට හැකි වනු ඇත.";
+"BotCloseWarningTitle" = "අවවාදයයි";
+"BotCloseWarning" = "ඔබ කළ වෙනස්කම් සුරැකෙන්නේ නැති විය හැක.";
+"BotCloseWarningSure" = "කෙසේ වෙතත් වසන්න";
+"BotRemoveFromMenuTitle" = "Bot ඉවත් කරන්න";
+"BotRemoveFromMenu" = "මෙය සියලුම මෙනුවලින් **{user}** හි කෙටිමං ඉවත් කරනු ඇත.";
+"PermissionNoLocationPosition" = "Telegram හට ඔබේ ස්ථාන තොරතුරු වෙත ප්‍රවේශය අවශ්‍යයි.";
+"LaunchSvgWarning" = "මෙම ගොනුව විවෘත කිරීමෙන් එහි නිර්මාතෘට ඔබේ IP ලිපිනය දැනගත හැකි විය හැක. ඉදිරියට යන්නද?";
+"LaunchExeDontAsk" = "මින්පසු නැවත විමසන්න එපා";

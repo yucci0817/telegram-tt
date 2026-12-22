@@ -67,7 +67,11 @@ const BETA_LANG_CODES = ['ar', 'fa', 'id', 'ko', 'uz', 'en'];
 // BCG-5: 旧形式パックだけ、別のサーバー側コードで取りに行く言語（BCGram の日本語）。
 // `BETA_LANG_CODES` とは別表にする — あちらは「-raw を付ける」意味の配列で、用途を混ぜない。
 // `ja` の値をこの 1 行で 'ja-raw' <-> 'ja-beta' に差し替えて 2 通り測る。
-const OLD_PACK_LANG_OVERRIDES: Record<string, string> = { ja: 'ja-raw' };
+const OLD_PACK_LANG_OVERRIDES: Record<string, string> = {
+  ja: 'ja-raw',
+  'zh-hans': 'zh-hans-raw',
+  'zh-hant': 'zh-hant-raw',
+};
 
 export function updateProfile({
   firstName,
@@ -504,10 +508,11 @@ export async function fetchLanguage({
   langPack: string;
   langCode: string;
 }): Promise<ApiLanguage | undefined> {
+  // BCGram: a code the server does not know is expected while trying the spellings of one language
   const result = await invokeRequest(new GramJs.langpack.GetLanguage({
     langPack,
     langCode,
-  }));
+  }), { shouldIgnoreErrors: true });
   if (!result) {
     return undefined;
   }

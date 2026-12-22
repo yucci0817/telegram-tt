@@ -33,7 +33,7 @@ const AuthPassword = ({
 
   return (
     <div id="auth-password-form" className="custom-scroll">
-      <div className="auth-form">
+      <div className="auth-form" dir={lang.isRtl ? 'rtl' : undefined}>
         <MonkeyPassword isPasswordVisible={showPassword} />
         <h1>{lang('LoginHeaderPassword')}</h1>
         <p className="note">{lang('LoginEnterPasswordDescription')}</p>

@@ -10,11 +10,11 @@ import {
 import {
   DEBUG, STRICTERDOM_ENABLED,
 } from './config';
-import { isBcgramLanguage } from './assets/localization/bcgram';
 import { enableStrict, requestMutation } from './lib/fasterdom/fasterdom';
 import { selectChat, selectCurrentMessageList, selectPeerFullInfo, selectTabState } from './global/selectors';
 import { selectSharedSettings } from './global/selectors/sharedState';
 import { updateSharedSettings } from './global/reducers';
+import { resolveBootLanguage } from './util/bcgramBootLanguage';
 import { betterView } from './util/betterView';
 import { initBcgramEmbedBridge } from './util/bcgramEmbed';
 import { IS_TAURI } from './util/browser/globalEnvironment';
@@ -22,10 +22,10 @@ import listenOtherClients from './util/browser/listenOtherClients';
 import { requestGlobal, subscribeToMultitabBroadcastChannel } from './util/browser/multitab';
 import { establishMultitabRole, subscribeToMasterChange } from './util/establishMultitabRole';
 import { initGlobal } from './util/init';
-import { initLocalization } from './util/localization';
+import { bootStringsReady, initLocalization } from './util/localization';
 import { MULTITAB_STORAGE_KEY } from './util/multiaccount';
 import { checkAndAssignPermanentWebVersion } from './util/permanentWebVersion';
-import { onBeforeUnload } from './util/schedulers';
+import { onBeforeUnload, pause } from './util/schedulers';
 import initTauriApi from './util/tauri/initTauriApi';
 import setupTauriListeners from './util/tauri/setupTauriListeners';
 import updateWebmanifest from './util/updateWebmanifest';
@@ -34,6 +34,8 @@ import App from './components/App';
 
 import './assets/fonts/roboto.css';
 import './styles/index.scss';
+
+const BOOT_STRINGS_TIMEOUT = 3000;
 
 if (STRICTERDOM_ENABLED) {
   enableStrict();
@@ -73,20 +75,18 @@ async function init() {
   // loaded the cached shared state, and before `getActions().init()` below starts the SharedWorker
   // (`initSharedState`, global/init.ts:58), whose `fullState` reply replaces the whole shared state and
   // would erase anything written after it. `initLocalization` (further down) reads the value from here.
-  // Priority: the user's saved choice (`wasLanguageSetManually`) always wins; otherwise a valid `?hl=`
-  // (BCGram's own 8 packs or an officially known code); otherwise `ja`. An unknown `?hl=` is ignored, not thrown.
+  // The rules live in util/bcgramBootLanguage.ts.
   {
     const bootGlobal = getGlobal();
-    if (!selectSharedSettings(bootGlobal).wasLanguageSetManually) {
-      // Kept in sync with the `LangCode` union (types/index.ts:142) — Telegram's officially bundled codes.
-      const OFFICIAL_LANG_CODES = new Set([
-        'en', 'ar', 'be', 'ca', 'nl', 'fr', 'de', 'id', 'it', 'ko', 'ms', 'fa', 'pl', 'pt-br', 'ru', 'es', 'tr', 'uk', 'uz',
-      ]);
-      const hl = new URLSearchParams(window.location.search).get('hl')?.toLowerCase();
-      const language = hl && (isBcgramLanguage(hl) || OFFICIAL_LANG_CODES.has(hl)) ? hl : 'ja';
+    const { language, wasLanguageSetManually, lastBootHl } = selectSharedSettings(bootGlobal);
+    const { source, ...next } = resolveBootLanguage({
+      hl: new URLSearchParams(window.location.search).get('hl') || undefined,
+      language,
+      wasLanguageSetManually,
+      lastBootHl,
+    });
 
-      setGlobal(updateSharedSettings(bootGlobal, { language }));
-    }
+    setGlobal(updateSharedSettings(bootGlobal, next));
   }
 
   // BCGram C7-e (fork 1st stage): flag the document when opened as `?embed=chat` so CSS
@@ -118,6 +118,9 @@ async function init() {
   });
   const shouldReestablishMasterToSelf = getGlobal().auth.state !== 'authorizationStateReady';
   establishMultitabRole(shouldReestablishMasterToSelf);
+
+  // BCGram: draw the first screen in the chosen language. Never hold it back for long.
+  await Promise.race([bootStringsReady.promise, pause(BOOT_STRINGS_TIMEOUT)]);
 
   if (DEBUG) {
     // eslint-disable-next-line no-console

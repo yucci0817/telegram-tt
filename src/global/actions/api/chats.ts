@@ -35,7 +35,7 @@ import {
   TOPICS_SLICE_SECOND_LOAD,
 } from '../../../config';
 import { copyTextToClipboard } from '../../../util/clipboard';
-import { formatShareText, processDeepLink } from '../../../util/deeplink';
+import { buildLinkDraft, formatShareText, processDeepLink } from '../../../util/deeplink';
 import { isDeepLink } from '../../../util/deepLinkParser';
 import { isUserId } from '../../../util/entities/ids';
 import { getCurrentTabId } from '../../../util/establishMultitabRole';
@@ -59,7 +59,7 @@ import {
   isUserBot,
 } from '../../helpers';
 import {
-  addActionHandler, getActions, getGlobal, setGlobal,
+  addActionHandler, getActions, getGlobal, getPromiseActions, setGlobal,
 } from '../../index';
 import {
   addChatListIds,
@@ -111,6 +111,7 @@ import {
   updateThreadReadState,
 } from '../../reducers/threads';
 import {
+  selectBot,
   selectChat,
   selectChatByUsername,
   selectChatFolder,
@@ -121,6 +122,7 @@ import {
   selectChatMessages,
   selectCurrentChat,
   selectCurrentMessageList,
+  selectIsChatBotNotStarted,
   selectIsChatPinned,
   selectIsChatWithSelf,
   selectIsCurrentUserFrozen,
@@ -136,6 +138,7 @@ import {
   selectTopicsInfo,
   selectUser,
   selectUserByPhoneNumber,
+  selectUserFullInfo,
 } from '../../selectors';
 import { selectGroupCall } from '../../selectors/calls';
 import { selectCurrentLimit } from '../../selectors/limits';
@@ -1682,7 +1685,7 @@ addActionHandler('openChatByPhoneNumber', async (global, actions, payload): Prom
   }
 
   if (text) {
-    actions.openChatWithDraft({ chatId: chat.id, text: { text }, tabId });
+    actions.openChatWithDraft({ chatId: chat.id, text: buildLinkDraft({ text }), tabId });
   } else {
     actions.openChat({ id: chat.id, tabId });
   }
@@ -1920,8 +1923,8 @@ addActionHandler('acceptChatInvite', async (global, actions, payload): Promise<v
 
 addActionHandler('openChatByUsername', async (global, actions, payload): Promise<void> => {
   const {
-    username, messageId, commentId, startParam, startGroup, startAttach, attach, threadId, originalParts,
-    startApp, shouldStartMainApp, mode, isDirect,
+    username, messageId, commentId, startParam, shouldStartBot, startGroup, startAttach, attach, threadId,
+    originalParts, startApp, shouldStartMainApp, mode, isDirect,
     text, onChatChanged, choose, ref, timestamp, linkContext,
     tabId = getCurrentTabId(),
   } = payload;
@@ -1982,6 +1985,7 @@ addActionHandler('openChatByUsername', async (global, actions, payload): Promise
           threadId,
           channelPostId: messageId,
           startParam,
+          shouldStartBot,
           ref,
           startAttach,
           attach,
@@ -3611,7 +3615,7 @@ addActionHandler('resolveBusinessChatLink', async (global, actions, payload): Pr
 
   actions.openChatWithDraft({
     chatId: chatLink.chatId,
-    text: chatLink.text,
+    text: buildLinkDraft(chatLink.text),
     tabId,
   });
 });
@@ -3992,6 +3996,7 @@ async function openChatByUsername<T extends GlobalState>(
     threadId?: ThreadId;
     channelPostId?: number;
     startParam?: string;
+    shouldStartBot?: boolean;
     ref?: string;
     startAttach?: string;
     attach?: string;
@@ -4003,7 +4008,7 @@ async function openChatByUsername<T extends GlobalState>(
   ...[tabId = getCurrentTabId()]: TabArgs<T>
 ) {
   const {
-    username, threadId, channelPostId, startParam, ref, startAttach, attach, text, timestamp,
+    username, threadId, channelPostId, startParam, shouldStartBot, ref, startAttach, attach, text, timestamp,
     linkContext, isDirect,
   } = params;
   const currentChat = selectCurrentChat(global, tabId);
@@ -4066,6 +4071,7 @@ async function openChatByUsername<T extends GlobalState>(
     threadId,
     messageId: channelPostId,
     startParam,
+    shouldStartBot,
     referrer,
     startAttach,
     attach,
@@ -4084,6 +4090,7 @@ async function openChatWithParams<T extends GlobalState>(
     threadId?: ThreadId;
     messageId?: number;
     startParam?: string;
+    shouldStartBot?: boolean;
     referrer?: string;
     startAttach?: string;
     attach?: string;
@@ -4094,7 +4101,7 @@ async function openChatWithParams<T extends GlobalState>(
   ...[tabId = getCurrentTabId()]: TabArgs<T>
 ) {
   const {
-    isCurrentChat, threadId, messageId, startParam, referrer, startAttach, attach, text, timestamp,
+    isCurrentChat, threadId, messageId, startParam, shouldStartBot, referrer, startAttach, attach, text, timestamp,
     linkContext,
   } = params;
 
@@ -4126,8 +4133,25 @@ async function openChatWithParams<T extends GlobalState>(
     actions.openThread({ chatId: chat.id, threadId: threadId ?? MAIN_THREAD_ID, tabId });
   }
 
-  if (startParam && !referrer) {
-    actions.startBot({ botId: chat.id, param: startParam, tabId });
+  global = getGlobal();
+  const bot = selectBot(global, chat.id);
+  if (bot && startParam && !referrer) {
+    const pendingBotStart = { botId: bot.id, param: startParam };
+    global = updateTabState(global, { pendingBotStart }, tabId);
+    setGlobal(global);
+
+    if (!selectUserFullInfo(global, bot.id)) {
+      await getPromiseActions().loadFullUser({ userId: bot.id });
+    }
+    global = getGlobal();
+    const fullInfo = selectUserFullInfo(global, bot.id);
+
+    // Pending start is cleared if the user pressed START or left the chat while loading
+    const canStartAtOnce = selectTabState(global, tabId).pendingBotStart === pendingBotStart && (shouldStartBot
+      || (fullInfo && !fullInfo.isBlocked && !selectIsChatBotNotStarted(global, bot.id)));
+    if (canStartAtOnce) {
+      actions.startBot({ botId: bot.id, param: startParam, tabId });
+    }
   }
 
   if (attach) {
@@ -4136,7 +4160,7 @@ async function openChatWithParams<T extends GlobalState>(
   }
 
   if (text) {
-    actions.openChatWithDraft({ chatId: chat.id, text: { text }, tabId });
+    actions.openChatWithDraft({ chatId: chat.id, text: buildLinkDraft({ text }), tabId });
   }
 
   if (messageId && timestamp) {

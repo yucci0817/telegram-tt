@@ -655,6 +655,7 @@
 "AboutPremiumDescription2" = "**Telegram Premium** pulli xizmatdir, chunki ko'pgina Premium funksiyalari ma'lumotlar markazlari provayderlari va server ishlab chiqaruvchilari kabi uchinchi tomonlarga Telegram tomonidan qo'shimcha xarajatlarni talab qiladi. **Telegram Premium** foydalanuvchilarining hissalari ushbu xarajatlarni qoplash imkonini beradi, shuningdek, Telegram hamma uchun bepul bo'lib qolishiga yordam beradi.";
 "OpenUrlTitle" = "Havolani ochish";
 "OpenUrlText" = "**{url}** manzilini ochmoqchimisiz?";
+"OpenUrlWarning" = "Bu havolada chalgʻituvchi belgilar mavjud yoki haqiqiy manzili yashirilgan. Uni ochishda ehtiyot boʻling.";
 "OpenUrlConfirm" = "Ochish";
 "BotAuthTitle" = "{url} ga kirish";
 "BotAuthAppSubtitle" = "Ushbu ilova sizning **ismingiz**, **foydalanuvchi nomingiz** va **profil rasmingiz**ni oladi.";
@@ -3213,3 +3214,19 @@
 "SettingsSessionsDesc" = "Seanslar, Avtomatik yakunlash";
 "AuthConnectionHelpTitle" = "Agar ulanish imkoni boʻlmasa";
 "AuthConnectionHelpText" = "Brauzerning maxfiylik funksiyalari (masalan, Brave'ning Shields funksiyasi) baʼzan ushbu sahifaning ulanishiga toʻsqinlik qilishi mumkin. Manzil qatoridagi qalqon belgisi orqali ushbu sayt uchun Shields'ni faolsizlantirib koʻring va keyin sahifani qayta yuklang.";
+"MediaAccessCameraText" = "**{name}** **kamerangizga** kirishga ruxsat soʻramoqda. Ruxsatni **{name}** profili orqali boshqarishingiz mumkin.";
+"MediaAccessMicrophoneText" = "**{name}** **mikrofoningizga** kirishga ruxsat soʻramoqda. Ruxsatni **{name}** profili orqali boshqarishingiz mumkin.";
+"MediaAccessCameraMicrophoneText" = "**{name}** **kamera** va **mikrofoningizga** kirishga ruxsat soʻramoqda. Ruxsatni **{name}** profili orqali boshqarishingiz mumkin.";
+"MediaAccessReloadNote" = "Bu ruxsat kuchga kirishi uchun mini-ilovani qayta yuklash kerak.";
+"BotProfilePermissionCamera" = "Kamera";
+"BotProfilePermissionMicrophone" = "Mikrofon";
+"BotAllowWriteTitle" = "Xabar yuborishga ruxsat berish";
+"BotAllowWriteDescription" = "Ruxsat bersangiz, **{bot}** boti sizga Telegram orqali xabar yubora oladi.";
+"BotCloseWarningTitle" = "Ogohlantirish";
+"BotCloseWarning" = "Kiritgan oʻzgarishlaringiz saqlanmasligi mumkin.";
+"BotCloseWarningSure" = "Baribir yopish";
+"BotRemoveFromMenuTitle" = "Botni olib tashlash";
+"BotRemoveFromMenu" = "Bu barcha menyulardan **{user}** yorliqlarini olib tashlaydi.";
+"PermissionNoLocationPosition" = "Telegram joylashuvingizdan foydalanish uchun ruxsatga muhtoj.";
+"LaunchSvgWarning" = "Bu faylni ochish IP manzilingizni uning yaratuvchisiga maʼlum qilib qoʻyishi mumkin. Davom etasizmi?";
+"LaunchExeDontAsk" = "Boshqa soʻralmasin";

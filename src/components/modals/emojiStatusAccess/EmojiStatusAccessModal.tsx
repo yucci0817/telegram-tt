@@ -17,7 +17,6 @@ import buildClassName from '../../../util/buildClassName';
 import useInterval from '../../../hooks/schedulers/useInterval';
 import useLang from '../../../hooks/useLang';
 import useLastCallback from '../../../hooks/useLastCallback';
-import useOldLang from '../../../hooks/useOldLang';
 
 import PeerChip from '../../common/PeerChip';
 import Button from '../../ui/Button';
@@ -55,7 +54,6 @@ const EmojiStatusAccessModal: FC<OwnProps & StateProps> = ({
 
   const isOpen = Boolean(modal);
 
-  const oldLang = useOldLang();
   const lang = useLang();
 
   const containerRef = useRef<HTMLDivElement>();
@@ -178,7 +176,7 @@ const EmojiStatusAccessModal: FC<OwnProps & StateProps> = ({
             onClick={confirmHandler}
             color="primary"
           >
-            {oldLang('lng_bot_allow_write_confirm')}
+            {lang('BotAuthPhoneNumberAccept')}
           </Button>
           <Button
             className="confirm-dialog-button"

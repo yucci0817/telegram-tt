@@ -14,7 +14,7 @@ import type {
 import type { GlobalState } from '../../../global/types';
 import type { LangPair } from '../../../types/language';
 
-import { PREMIUM_FEATURE_SECTIONS, TME_LINK_PREFIX } from '../../../config';
+import { PREMIUM_FEATURE_SECTIONS } from '../../../config';
 import { getUserFullName } from '../../../global/helpers';
 import {
   selectCustomEmoji,
@@ -152,7 +152,7 @@ const PremiumMainModal: FC<OwnProps & StateProps> = ({
 }) => {
   const dialogRef = useRef<HTMLDivElement>();
   const {
-    closePremiumModal, openInvoice, requestConfetti, openTelegramLink, loadStickers, openStickerSet,
+    closePremiumModal, openInvoice, requestConfetti, openChatByUsername, loadStickers, openStickerSet,
   } = getActions();
 
   const oldLang = useOldLang();
@@ -194,8 +194,10 @@ const PremiumMainModal: FC<OwnProps & StateProps> = ({
         slug: premiumSlug,
       });
     } else if (premiumBotUsername) {
-      openTelegramLink({
-        url: `${TME_LINK_PREFIX}${premiumBotUsername}?start=${startParam || 'promo'}`,
+      openChatByUsername({
+        username: premiumBotUsername,
+        startParam: startParam || 'promo',
+        shouldStartBot: true,
       });
       closePremiumModal();
     }

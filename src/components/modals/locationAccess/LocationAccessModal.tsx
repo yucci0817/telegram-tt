@@ -11,6 +11,7 @@ import { getUserFullName } from '../../../global/helpers';
 import { selectUser } from '../../../global/selectors';
 import { getGeolocationStatus } from '../../../util/browser/windowEnvironment';
 import buildClassName from '../../../util/buildClassName';
+import translateOfficialFirst from '../../../util/localization/translateOfficialFirst';
 
 import useLang from '../../../hooks/useLang';
 import useLastCallback from '../../../hooks/useLastCallback';
@@ -68,7 +69,11 @@ const LocationAccessModal: FC<OwnProps & StateProps> = ({
             },
           },
         });
-        showNotification({ message: oldLang('PermissionNoLocationPosition') });
+        showNotification({
+          message: translateOfficialFirst(
+            lang, oldLang, 'PermissionNoLocationPosition', { key: 'PermissionNoLocationPosition' },
+          ),
+        });
         return;
       }
 
@@ -161,7 +166,7 @@ const LocationAccessModal: FC<OwnProps & StateProps> = ({
             onClick={confirmHandler}
             color="primary"
           >
-            {oldLang('lng_bot_allow_write_confirm')}
+            {lang('BotAuthPhoneNumberAccept')}
           </Button>
           <Button
             className="confirm-dialog-button"

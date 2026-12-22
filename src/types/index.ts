@@ -777,6 +777,8 @@ export type CallSound = (
 );
 
 export type BotAppPermissions = {
+  camera?: boolean;
+  microphone?: boolean;
   geolocation?: boolean;
 };
 

@@ -11,6 +11,7 @@ import type {
   ApiUserFullInfo,
   ApiUsername,
 } from '../../../api/types';
+import type { WebAppMediaKind } from '../../../types/webapp';
 import { MAIN_THREAD_ID } from '../../../api/types';
 import { type BotAppPermissions, ManagementScreens } from '../../../types';
 
@@ -39,6 +40,7 @@ import {
   selectUserFullInfo,
 } from '../../../global/selectors';
 import { VTT_PROFILE_NOTE_COLLAPSE, VTT_PROFILE_NOTE_EXPAND } from '../../../util/animations/viewTransitionTypes';
+import { WEB_APP_MEDIA_KINDS } from '../../../util/browser/iframe';
 import buildClassName from '../../../util/buildClassName';
 import { copyTextToClipboard } from '../../../util/clipboard';
 import { formatPhoneNumberWithCode } from '../../../util/phoneNumber';
@@ -145,6 +147,7 @@ const ChatExtra = ({
     requestMainWebView,
     toggleUserEmojiStatusPermission,
     toggleUserLocationPermission,
+    toggleUserMediaPermission,
     requestNextManagementScreen,
     openQrCodeModal,
   } = getActions();
@@ -261,6 +264,11 @@ const ChatExtra = ({
   const handleLocationPermissionChange = useLastCallback(() => {
     if (!user) return;
     toggleUserLocationPermission({ botId: user.id, isAccessGranted: !botAppPermissions?.geolocation });
+  });
+
+  const handleMediaPermissionChange = useLastCallback((kind: WebAppMediaKind) => {
+    if (!user) return;
+    toggleUserMediaPermission({ botId: user.id, kind, isAccessGranted: !botAppPermissions?.[kind] });
   });
 
   const handleOpenSavedDialog = useLastCallback(() => {
@@ -628,6 +636,22 @@ const ChatExtra = ({
             />
           </ListItem>
         )}
+        {WEB_APP_MEDIA_KINDS.map((kind) => botAppPermissions?.[kind] !== undefined && (
+          <ListItem
+            key={kind}
+            icon={kind}
+            className={styles.botLocation}
+            narrow
+            ripple
+            onClick={() => handleMediaPermissionChange(kind)}
+          >
+            <span>{lang(kind === 'camera' ? 'BotProfilePermissionCamera' : 'BotProfilePermissionMicrophone')}</span>
+            <Switch
+              checked={Boolean(botAppPermissions[kind])}
+              className={styles.switch}
+            />
+          </ListItem>
+        ))}
         {botAppPermissions?.geolocation !== undefined && (
           <ListItem
             icon="location"

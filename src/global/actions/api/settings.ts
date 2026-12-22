@@ -435,8 +435,8 @@ addActionHandler('loadLanguages', async (global): Promise<void> => {
   const serverCodes = new Set(result.map(({ langCode }) => langCode));
   const local = getBcgramLanguages()
     .filter(({ langCode }) => !serverCodes.has(langCode))
-    .map(({ langCode, name, nativeName, pluralCode }) => ({
-      langCode, name, nativeName, pluralCode, stringsCount: 0, translatedCount: 0,
+    .map(({ langCode, name, nativeName, pluralCode, isRtl }) => ({
+      langCode, name, nativeName, pluralCode, isRtl, stringsCount: 0, translatedCount: 0,
       translationsUrl: `https://translations.telegram.org/${langCode}/weba`,
     }));
 

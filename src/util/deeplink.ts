@@ -179,8 +179,11 @@ export const processDeepLink = (url: string, linkContext?: LinkContext): boolean
             inviteHash: voicechat || livestream,
           });
         } else if (phone) {
+          const phoneNumber = phone.match(/^[+ ]?(\d+)$/)?.[1];
+          if (!phoneNumber) return false;
+
           openChatByPhoneNumber({
-            phoneNumber: phone,
+            phoneNumber,
             startAttach: startattach,
             attach,
             text,
@@ -276,8 +279,18 @@ export const processDeepLink = (url: string, linkContext?: LinkContext): boolean
 };
 
 export function formatShareText(url?: string, text?: string, title?: string): ApiFormattedText {
-  return {
+  return buildLinkDraft({
     text: [url, title, text].filter(Boolean).join('\n'),
+  });
+}
+
+export function buildLinkDraft(draft: ApiFormattedText): ApiFormattedText {
+  if (!draft.text.startsWith('@')) return draft;
+
+  return {
+    ...draft,
+    text: ` ${draft.text}`,
+    entities: draft.entities?.map((entity) => ({ ...entity, offset: entity.offset + 1 })),
   };
 }
 

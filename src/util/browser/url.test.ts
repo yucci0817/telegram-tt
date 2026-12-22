@@ -1,6 +1,6 @@
 import { describe, expect, test } from 'vitest';
 
-import { isSuspiciousUrl } from './url';
+import { getSuspiciousDomainCharacters, isSuspiciousUrl } from './url';
 
 describe('Suspicious URL detection', () => {
   test.each([
@@ -51,5 +51,15 @@ describe('Suspicious URL detection', () => {
     '中文ㄅ.com',
   ])('Allows established CJK script combination %s', (url) => {
     expect(isSuspiciousUrl(url)).toBe(false);
+  });
+});
+
+describe('Suspicious domain characters', () => {
+  test('points at the letter from another writing system', () => {
+    expect([...getSuspiciousDomainCharacters('g\u043e\u043egle')]).toEqual(['\u043e']);
+  });
+
+  test('finds nothing in an ordinary name', () => {
+    expect(getSuspiciousDomainCharacters('google').size).toBe(0);
   });
 });

@@ -584,7 +584,7 @@
 "BlockedUsersInfo" = "ブロックされたユーザーは、あなたへのメッセージ送信やグループへの追加ができなくなります。また、あなたのプロフィール写真やオンライン状態、最終ログイン日時も表示されません。";
 "NoBlocked" = "ブロック中のユーザーはいません";
 "BlockContact" = "ブロック";
-"CustomHelp" = "自身の最終ログイン日時やオンライン状態を非公開にしている相手の情報は、あなたからも確認できなくなります。代わりに、おおよその目安（最近、1週間以内、1か月以内など）が表示されます。";
+"CustomHelp" = "自分の最終ログインやオンライン状態を見せていない相手については、相手の最終ログインやオンライン状態も見られなくなります。代わりに、おおよその目安（最近、1週間以内、1か月以内など）が表示されます。";
 "PrivacyExceptions" = "例外";
 "AlwaysAllow" = "常に許可";
 "EditAdminAddUsers" = "ユーザーを追加";
@@ -655,6 +655,7 @@
 "AboutPremiumDescription2" = "**Telegram Premium**が有料で提供されているのは、多くのプレミアム機能がデータセンター事業者やサーバー提供企業など外部への追加費用を必要とするためです。**Telegram Premium**加入者によるご支援がこれらの費用をまかない、すべての人にTelegramを無料で提供し続けることにつながっています。";
 "OpenUrlTitle" = "リンクを開く";
 "OpenUrlText" = "**{url}**を開きますか？";
+"OpenUrlWarning" = "このリンクには、紛らわしい文字が含まれているか、実際のリンク先が隠されています。開くときは注意してください。";
 "OpenUrlConfirm" = "開く";
 "BotAuthTitle" = "{url}にログイン";
 "BotAuthAppSubtitle" = "このアプリはあなたの**名前**、**ユーザー名**、**プロフィール写真**を取得します。";
@@ -1798,7 +1799,7 @@
 "StarsGiftHeaderSelf" = "ギフトを購入";
 "StarGiftDescription" = "{user}にギフトを贈りましょう。プロフィールに飾ったり、Starsに交換したりできます。";
 "StarGiftDescriptionCollectibles" = "コレクティブルギフトは、交換や売却ができる唯一無二のデジタルアイテムです。";
-"StarGiftDescriptionSelf" = "ご自身用にギフトを購入してプロフィールに飾ったり、後にとっておくことができます。\\n\\nコレクティブルにアップグレードした限定版ギフトは、他の人にプレゼントできます。";
+"StarGiftDescriptionSelf" = "ご自身用にギフトを購入してプロフィールに飾ったり、後にとっておくことができます。\n\nコレクティブルにアップグレードした限定版ギフトは、他の人にプレゼントできます。";
 "StarGiftDescriptionChannel" = "**{peer}**への感謝の気持ちを表すギフトを選択してください。";
 "GiftLimited" = "限定";
 "GiftDiscount" = "-{percent}%";
@@ -3213,3 +3214,19 @@
 "SettingsSessionsDesc" = "セッション、自動終了";
 "AuthConnectionHelpTitle" = "接続できないときは";
 "AuthConnectionHelpText" = "ブラウザの保護機能（BraveのShieldsなど）がこの画面の通信を止めていることがあります。アドレスバーの盾のアイコンから、このサイトの Shields をオフにして、ページを再読み込みしてください。";
+"MediaAccessCameraText" = "**{name}**が**カメラ**へのアクセスを求めています。アクセスは**{name}**のプロフィールから管理できます。";
+"MediaAccessMicrophoneText" = "**{name}**が**マイク**へのアクセスを求めています。アクセスは**{name}**のプロフィールから管理できます。";
+"MediaAccessCameraMicrophoneText" = "**{name}**が**カメラ**と**マイク**へのアクセスを求めています。アクセスは**{name}**のプロフィールから管理できます。";
+"MediaAccessReloadNote" = "この権限を反映するには、ミニアプリの再読み込みが必要です。";
+"BotProfilePermissionCamera" = "カメラ";
+"BotProfilePermissionMicrophone" = "マイク";
+"BotAllowWriteTitle" = "メッセージの許可";
+"BotAllowWriteDescription" = "許可すると、Bot **{bot}**がTelegramであなたにメッセージを送れるようになります。";
+"BotCloseWarningTitle" = "警告";
+"BotCloseWarning" = "行った変更が保存されない可能性があります。";
+"BotCloseWarningSure" = "このまま閉じる";
+"BotRemoveFromMenuTitle" = "Botを削除";
+"BotRemoveFromMenu" = "すべてのメニューから、**{user}**のショートカットを削除します。";
+"PermissionNoLocationPosition" = "Telegramが位置情報にアクセスする必要があります。";
+"LaunchSvgWarning" = "このファイルを開くと、作成者にIPアドレスを知られる可能性があります。続けますか？";
+"LaunchExeDontAsk" = "今後は確認しない";

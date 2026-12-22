@@ -1,6 +1,6 @@
 import { addCallback, removeCallback } from '../../lib/teact/teactn';
 
-import type { SharedState } from '../types';
+import type { SharedSettings, SharedState } from '../types';
 import type { ClientBoundMessageEvent } from './sharedState.worker';
 
 import { APP_NAME } from '../../config';
@@ -63,6 +63,13 @@ function onMessage(event: MessageEvent<ClientBoundMessageEvent>) {
       updateGlobal(data.state);
       break;
   }
+}
+
+// BCGram: the worker outlives a reset and answers the next request with what it holds, so it has to hear of these first.
+// Sent at once: the port is closed right after.
+export function sendSettingsToWorker(settings: Partial<SharedSettings>) {
+  const event: UpdateStateEvent = { type: 'reqUpdateState', update: { settings } };
+  sharedWorker?.port.postMessage(event);
 }
 
 export function destroySharedStatePort() {
