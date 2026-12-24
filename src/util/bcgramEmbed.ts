@@ -59,6 +59,9 @@ import {
   selectPeer, selectUser,
 } from '../global/selectors';
 import { selectThreadReadState } from '../global/selectors/threads';
+import {
+  type BcgramFindGroupMessage, findOwnGroup, isBcgramFindGroupMessage, normalizeRequestId,
+} from './bcgramGroupRequest';
 import { isUserId } from './entities/ids';
 import { getOrderedIds } from './folderManager';
 import { getTranslationFn } from './localization';
@@ -165,6 +168,8 @@ interface BcgramEnsureGroupMessage {
    * feed a username string to createChannel, where it silently does nothing.
    */
   memberUsernames?: string[];
+  /** Echoed back in the reply so the parent can tell which request it answers. */
+  requestId?: string;
 }
 
 // CM-15: outgoing. The parent stores `chatId` so the group opens directly from then on.
@@ -204,6 +209,7 @@ interface BcgramGroupCreatedMessage {
    * losing a member with no explanation. Also omitted when auto-add was never attempted.
    */
   failedUsernames?: string[];
+  requestId?: string;
 }
 
 // CM-15: outgoing. Sent instead of `groupCreated` when the group could not be made, so the parent
@@ -212,6 +218,13 @@ interface BcgramGroupCreatedMessage {
 interface BcgramEnsureGroupFailedMessage {
   type: 'bcgram:ensureGroupFailed';
   reason: 'not_logged_in' | 'create_failed';
+  requestId?: string;
+}
+
+// Outgoing: the reply to `bcgram:findGroup` when there is no such group.
+interface BcgramGroupNotFoundMessage {
+  type: 'bcgram:groupNotFound';
+  requestId: string;
 }
 
 // 3LINE follow-up (2026-09-14, CEO-directed design): an account that hasn't joined a 3LINE group
@@ -454,10 +467,12 @@ function watchForInviteLink(
   parentOrigin: string,
   addedUsernames?: string[],
   failedUsernames?: string[],
+  requestId?: string,
 ) {
   const send = (inviteLink?: string) => {
     const message: BcgramGroupCreatedMessage = {
       type: 'bcgram:groupCreated', chatId, inviteLink, addedUsernames, failedUsernames,
+      ...(requestId !== undefined && { requestId }),
     };
     window.parent.postMessage(message, parentOrigin);
   };
@@ -565,6 +580,7 @@ function watchForCreatedGroup(
   before: Set<string>,
   parentOrigin: string,
   usernames: string[],
+  requestId?: string,
 ) {
   let tries = 0;
   const timer = window.setInterval(() => {
@@ -578,10 +594,10 @@ function watchForCreatedGroup(
       // 既存の流儀どおり、window.setInterval のコールバックの中では await しない — 見つけた時点で
       // clearInterval してから非同期処理に入る。usernames が空なら何も待たず素通しする。
       if (usernames.length === 0) {
-        watchForInviteLink(createdId, parentOrigin);
+        watchForInviteLink(createdId, parentOrigin, undefined, undefined, requestId);
       } else {
         void addMembersByUsername(createdId, usernames).then(({ added, failed }) => {
-          watchForInviteLink(createdId, parentOrigin, added, failed);
+          watchForInviteLink(createdId, parentOrigin, added, failed, requestId);
         });
       }
       return;
@@ -590,7 +606,28 @@ function watchForCreatedGroup(
       window.clearInterval(timer);
       const message: BcgramEnsureGroupFailedMessage = {
         type: 'bcgram:ensureGroupFailed', reason: 'create_failed',
+        ...(requestId !== undefined && { requestId }),
       };
+      window.parent.postMessage(message, parentOrigin);
+    }
+  }, ENSURE_GROUP_POLL_MS);
+}
+
+// Looks for a group an earlier `ensureGroup` made. It only reads: nothing is created and nobody is added.
+// The chat list may still be loading, so it is checked as often as for a group being created.
+function watchForExistingGroup({ requestId, title, since }: BcgramFindGroupMessage, parentOrigin: string) {
+  let tries = 0;
+  const timer = window.setInterval(() => {
+    tries += 1;
+    const found = findOwnGroup(Object.values(getGlobal().chats.byId), title, since);
+    if (found) {
+      window.clearInterval(timer);
+      watchForInviteLink(found.id, parentOrigin, undefined, undefined, requestId);
+      return;
+    }
+    if (tries >= ENSURE_GROUP_MAX_TRIES) {
+      window.clearInterval(timer);
+      const message: BcgramGroupNotFoundMessage = { type: 'bcgram:groupNotFound', requestId };
       window.parent.postMessage(message, parentOrigin);
     }
   }, ENSURE_GROUP_POLL_MS);
@@ -725,9 +762,11 @@ function setupReceiver(parentOrigin: string) {
     // Telegram app for every new AP. The operator ends up as the creator, hence a member.
     if (isBcgramEnsureGroupMessage(data)) {
       const global = getGlobal();
+      const requestId = normalizeRequestId(data.requestId);
       if (!isBcgramLoggedIn(global)) {
         const message: BcgramEnsureGroupFailedMessage = {
           type: 'bcgram:ensureGroupFailed', reason: 'not_logged_in',
+          ...(requestId !== undefined && { requestId }),
         };
         window.parent.postMessage(message, parentOrigin);
         return;
@@ -750,7 +789,19 @@ function setupReceiver(parentOrigin: string) {
       // 効く実 id 専用の欄（上のコメントの通り）。memberUsernames はグループが実在してから
       // addChatMembers で追加する（上の watchForCreatedGroup -> addMembersByUsername の流れ）。
       const memberUsernames = normalizeMemberUsernames(data.memberUsernames);
-      watchForCreatedGroup(data.title, before, parentOrigin, memberUsernames);
+      watchForCreatedGroup(data.title, before, parentOrigin, memberUsernames, requestId);
+      return;
+    }
+
+    if (isBcgramFindGroupMessage(data)) {
+      if (!isBcgramLoggedIn(getGlobal())) {
+        const message: BcgramEnsureGroupFailedMessage = {
+          type: 'bcgram:ensureGroupFailed', reason: 'not_logged_in', requestId: data.requestId,
+        };
+        window.parent.postMessage(message, parentOrigin);
+        return;
+      }
+      watchForExistingGroup(data, parentOrigin);
       return;
     }
 
