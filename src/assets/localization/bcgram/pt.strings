@@ -3002,3 +3002,13 @@
 "ToDoListErrorChooseTasks" = "Introduz pelo menos uma tarefa.";
 "ComposerSubtitleFrozenAccount" = "Toca para ver detalhes";
 "SubtitleFrozenAccount" = "Toca para ver detalhes e submeter um recurso.";
+"MediaSizeB_one" = "{size}B";
+"MediaSizeB_other" = "{size}B";
+"MediaSizeKB_one" = "{size}KB";
+"MediaSizeKB_other" = "{size}KB";
+"MediaSizeMB_one" = "{size}MB";
+"MediaSizeMB_other" = "{size}MB";
+"MediaSizeGB_one" = "{size}GB";
+"MediaSizeGB_other" = "{size}GB";
+"Original" = "Original";
+"BlockedUsersInfo" = "Os utilizadores bloqueados não te podem enviar mensagens nem adicionar a grupos. Não verão as tuas fotos de perfil, histórias, estado online nem a hora da última visita.";

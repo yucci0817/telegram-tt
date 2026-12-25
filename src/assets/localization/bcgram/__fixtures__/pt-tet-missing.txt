@@ -39,7 +39,6 @@ AutoDeleteBadgeMonths
 AutoplayMedia
 AvatarChangeTitle
 BlockedListNotFound
-BlockedUsersInfo
 ButtonSellGiftTon
 CallStatusHanging
 Caption
@@ -112,14 +111,6 @@ JoinRequestDismissAll
 LeaveGroupJoinedDate
 LoopAnimatedStickers
 ManagementRemoveAdminConfirm
-MediaSizeB_one
-MediaSizeB_other
-MediaSizeGB_one
-MediaSizeGB_other
-MediaSizeKB_one
-MediaSizeKB_other
-MediaSizeMB_one
-MediaSizeMB_other
 MemberRequestsRequestToJoinDescriptionChannel
 MemberRequestsRequestToJoinDescriptionGroup
 MenuGram
@@ -131,7 +122,6 @@ MinutesAgo_one
 MinutesAgo_other
 Nothing
 OnlyAcceptGramDescription
-Original
 PaymentCheckoutAcceptRecurrent
 Permanent
 PersonalChannelAdd
