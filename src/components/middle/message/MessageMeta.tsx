@@ -8,6 +8,7 @@ import type {
 import type { LangFn } from '../../../util/localization';
 
 import buildClassName from '../../../util/buildClassName';
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateTimeToString, formatPastTimeShort, formatTime } from '../../../util/dates/oldDateFormat';
 import { formatDateTime, isSameLocalDay, secondsToDate } from '../../../util/localization/dateFormat';
 import { formatStarsAsIcon } from '../../../util/localization/format';
@@ -218,7 +219,7 @@ const MessageMeta = ({
         {message.forwardInfo?.isImported && (
           <>
             <span className="message-imported" onClick={handleImportedClick}>
-              {formatDateTimeToString(message.forwardInfo.date * 1000, lang.code, true)}
+              {formatDateTimeToString(message.forwardInfo.date * 1000, getDateLangCode(lang), true)}
             </span>
             <span className="message-imported" onClick={handleImportedClick}>{lang('MessageMetaImported')}</span>
           </>

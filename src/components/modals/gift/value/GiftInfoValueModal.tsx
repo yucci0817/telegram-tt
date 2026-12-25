@@ -4,6 +4,7 @@ import { getActions } from '../../../../global';
 
 import type { TabState } from '../../../../global/types';
 
+import { getDateLangCode } from '../../../../util/dates/numericDate';
 import { formatDateToString } from '../../../../util/dates/oldDateFormat';
 import { formatCurrencyAsString } from '../../../../util/formatCurrency';
 import { formatStarsAsIcon } from '../../../../util/localization/format';
@@ -84,7 +85,7 @@ const GiftInfoValueModal: FC<OwnProps> = ({
 
     tableData.push([
       lang('GiftValueTitleInitialSale'),
-      formatDateToString(valueInfo.initialSaleDate * 1000, lang.code),
+      formatDateToString(valueInfo.initialSaleDate * 1000, getDateLangCode(lang)),
     ]);
 
     tableData.push([
@@ -100,7 +101,7 @@ const GiftInfoValueModal: FC<OwnProps> = ({
     if (valueInfo.lastSaleDate) {
       tableData.push([
         lang('GiftValueTitleLastSale'),
-        formatDateToString(valueInfo.lastSaleDate * 1000, lang.code),
+        formatDateToString(valueInfo.lastSaleDate * 1000, getDateLangCode(lang)),
       ]);
     }
 

@@ -26,6 +26,7 @@ import {
   selectTabState,
 } from '../../../global/selectors';
 import buildClassName from '../../../util/buildClassName';
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateTimeToString, formatShortDuration } from '../../../util/dates/oldDateFormat';
 import { DAY, HOUR } from '../../../util/dates/units';
 import { generateUniqueNumberId } from '../../../util/generateUniqueId';
@@ -290,7 +291,7 @@ const PollModal = ({
 
   const hasLimitedDuration = closePeriod !== undefined || closeDate !== undefined;
   const closeDateLabel = closeDate !== undefined
-    ? formatDateTimeToString(closeDate * 1000, lang.code, true)
+    ? formatDateTimeToString(closeDate * 1000, getDateLangCode(lang), true)
     : closePeriod !== undefined
       ? formatShortDuration(lang, closePeriod)
       : lang('PollSelectCloseDate');

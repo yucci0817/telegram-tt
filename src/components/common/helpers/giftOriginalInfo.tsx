@@ -3,6 +3,7 @@ import type { TeactNode } from '../../../lib/teact/teact';
 import type { ApiPeer, ApiStarGiftAttributeOriginalDetails } from '../../../api/types';
 
 import { getPeerTitle } from '../../../global/helpers/peers';
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateTimeToString } from '../../../util/dates/oldDateFormat';
 import { type LangFn } from '../../../util/localization';
 import { renderTextWithEntities } from './renderTextWithEntities';
@@ -26,7 +27,7 @@ export function renderGiftOriginalInfo({
 }: GiftOriginalInfoOptions): TeactNode | undefined {
   const { recipientId, senderId, date, message } = originalDetails;
 
-  const formattedDate = formatDateTimeToString(date * 1000, lang.code, true);
+  const formattedDate = formatDateTimeToString(date * 1000, getDateLangCode(lang), true);
   const recipientLink = (
     <Link onClick={() => onOpenChat(recipientId)} isPrimary>
       {getPeerTitle(lang, recipient)}

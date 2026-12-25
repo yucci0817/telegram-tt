@@ -9,6 +9,7 @@ import type { TabState } from '../../../../global/types';
 import { TME_LINK_PREFIX } from '../../../../config';
 import { selectTabState } from '../../../../global/selectors';
 import { copyTextToClipboard } from '../../../../util/clipboard';
+import { getDateLangCode } from '../../../../util/dates/numericDate';
 import { formatCountdown, formatDateTimeToString } from '../../../../util/dates/oldDateFormat';
 import { HOUR } from '../../../../util/dates/units';
 import { formatStarsAsIcon } from '../../../../util/localization/format';
@@ -220,12 +221,12 @@ const GiftAuctionModal = ({ modal, auctionState }: OwnProps & StateProps) => {
 
     tableData.push([
       lang('GiftAuctionStarted'),
-      formatDateTimeToString(state.startDate * 1000, lang.code, true),
+      formatDateTimeToString(state.startDate * 1000, getDateLangCode(lang), true),
     ]);
 
     tableData.push([
       lang('GiftAuctionEnds'),
-      formatDateTimeToString(state.endDate * 1000, lang.code, true),
+      formatDateTimeToString(state.endDate * 1000, getDateLangCode(lang), true),
     ]);
 
     if (gift.availabilityTotal) {

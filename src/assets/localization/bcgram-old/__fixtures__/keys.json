@@ -3202,5 +3202,145 @@
  "VoipIncoming": {
   "plural": false,
   "tokens": []
+ },
+ "lng_month1": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month2": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month3": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month4": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month5": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month6": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month7": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month8": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month9": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month10": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month11": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_month12": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_weekday1": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_weekday2": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_weekday3": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_weekday4": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_weekday5": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_weekday6": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_weekday7": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Monday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Tuesday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Wednesday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Thursday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Friday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Saturday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Sunday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.ShortMonday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.ShortTuesday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.ShortWednesday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.ShortThursday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.ShortFriday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.ShortSaturday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.ShortSunday": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Today": {
+  "plural": false,
+  "tokens": []
+ },
+ "Weekday.Yesterday": {
+  "plural": false,
+  "tokens": []
  }
 }

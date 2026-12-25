@@ -15,6 +15,7 @@ import {
   selectChat, selectChatMessage, selectTabState, selectUser, selectUserFullInfo,
 } from '../../../global/selectors';
 import { selectCurrentLimit } from '../../../global/selectors/limits';
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateToString } from '../../../util/dates/oldDateFormat';
 import { NEXT_ARROW_REPLACEMENT } from '../../../util/localization/format';
 import { throttle } from '../../../util/schedulers';
@@ -221,7 +222,7 @@ const SettingsEditProfile = ({
       currentBirthday.day,
     );
 
-    return formatDateToString(date, lang.code, true, 'long');
+    return formatDateToString(date, getDateLangCode(lang), true, 'long');
   }, [currentBirthday, lang]);
 
   const handlePhotoChange = useLastCallback((newPhoto: File) => {

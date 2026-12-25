@@ -4,6 +4,7 @@ import { getActions } from '../../../global';
 import type { TabState } from '../../../global/types';
 
 import buildClassName from '../../../util/buildClassName';
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateTimeToString } from '../../../util/dates/oldDateFormat';
 import { formatStarsAsIcon, formatStarsAsText } from '../../../util/localization/format';
 
@@ -37,7 +38,7 @@ const StarGiftPriceDecreaseInfoModal = ({ modal }: OwnProps) => {
     if (!renderingModal) return undefined;
     const { prices } = renderingModal;
     return prices.map((price): TableData[number] => [
-      formatDateTimeToString(price.date * 1000, lang.code, true, undefined, true),
+      formatDateTimeToString(price.date * 1000, getDateLangCode(lang), true, undefined, true),
       formatStarsAsIcon(lang, price.upgradeStars, { containerClassName: styles.starIconContainer }),
     ]);
   }, [lang, renderingModal]);

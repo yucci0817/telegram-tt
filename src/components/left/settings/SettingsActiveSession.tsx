@@ -4,6 +4,7 @@ import { getActions, withGlobal } from '../../../global';
 
 import type { ApiSession } from '../../../api/types';
 
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateTimeToString } from '../../../util/dates/oldDateFormat';
 import getSessionIcon, { DEVICE_BACKDROP } from './helpers/getSessionIcon';
 
@@ -92,7 +93,7 @@ const SettingsActiveSession: FC<OwnProps & StateProps> = ({
       />
       <h3 className={styles.title} dir="auto">{renderingSession?.deviceModel}</h3>
       <div className={styles.date} aria-label={lang('PrivacySettingsLastSeen')}>
-        {formatDateTimeToString(renderingSession.dateActive * 1000, lang.code)}
+        {formatDateTimeToString(renderingSession.dateActive * 1000, getDateLangCode(lang))}
       </div>
 
       <dl className={styles.box}>

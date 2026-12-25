@@ -23,6 +23,7 @@ import {
 } from '../../global/selectors';
 import buildClassName from '../../util/buildClassName';
 import buildStyle from '../../util/buildStyle';
+import { getDateLangCode } from '../../util/dates/numericDate';
 import { formatPastDatetime, formatRegistrationMonth } from '../../util/dates/oldDateFormat';
 import { isoToEmoji } from '../../util/emoji/emoji';
 import { getCountryCodeByIso } from '../../util/phoneNumber';
@@ -143,7 +144,7 @@ const MessageListAccountInfo: FC<OwnProps & StateProps> = ({
     if (registrationMonth) {
       entries.push([
         lang('ContactInfoRegistration'),
-        formatRegistrationMonth(lang.code, registrationMonth),
+        formatRegistrationMonth(getDateLangCode(lang), registrationMonth),
       ]);
     }
     if (userFullInfo?.commonChatsCount) {

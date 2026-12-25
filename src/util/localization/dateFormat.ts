@@ -1,6 +1,8 @@
 import type { TimeFormat } from '../../types';
 import type { LangFn } from './types';
 
+import { formatNumericDate, formatNumericTime, isNumericDateLanguage } from '../dates/numericDate';
+
 import LimitedMap from '../primitives/LimitedMap';
 
 const FALLBACK_LANG_CODE = 'en';
@@ -104,7 +106,25 @@ export function formatMessageListDate(
   });
 }
 
+function formatNumericDateTime(lang: LangFn, date: Date, options: FormatDateTimeOptions) {
+  const { time, weekday } = options;
+  const parts: string[] = [];
+
+  if (options.date || !time || weekday) {
+    // A weekday alone has no name here, the day of the year stands in for it
+    const noYear = options.date ? options.includeYear === false : Boolean(weekday);
+    parts.push(formatNumericDate(date, noYear, Boolean(options.date) && options.includeDay === false));
+  }
+  if (time) parts.push(formatNumericTime(date, lang.timeFormat, time === 'long'));
+
+  return parts.join(' ');
+}
+
 function formatAbsoluteDateTime(lang: LangFn, date: Date, options: FormatDateTimeOptions) {
+  if (isNumericDateLanguage(lang.rawCode)) {
+    return formatNumericDateTime(lang, date, options);
+  }
+
   const intlOptions = buildAbsoluteFormatterOptions(lang, options);
   const cacheKey = [
     'formatDateTime',
@@ -136,6 +156,12 @@ function formatRelativeDateTime(
   }
 
   const relativePart = getRelativePart(targetDate.getTime(), anchorDate.getTime());
+  if (isNumericDateLanguage(lang.rawCode)) {
+    return formatNumericDateTime(lang, targetDate, {
+      date: 'numeric',
+      time: relativePart.unit === 'day' ? false : 'short',
+    });
+  }
 
   const cacheKey = [
     'formatRelativeDateTime',

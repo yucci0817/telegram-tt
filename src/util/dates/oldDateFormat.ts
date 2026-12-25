@@ -4,6 +4,7 @@ import type { LangFn } from '../localization';
 
 import { getServerTime } from '../serverTime';
 import withCache from '../withCache';
+import { formatNumericDate, formatNumericTime, isNumericDateLanguage } from './numericDate';
 import { getDays, getHours, getMinutes } from './units';
 
 const WEEKDAYS_FULL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -402,6 +403,10 @@ const formatDayToStringWithCache = withCache((
   monthFormat: 'short' | 'long' | 'numeric' = 'short',
   noDay?: boolean,
 ) => {
+  if (isNumericDateLanguage(locale)) {
+    return formatNumericDate(new Date(dayStartAt), noYear, noDay);
+  }
+
   return new Date(dayStartAt).toLocaleString(
     locale,
     {
@@ -430,6 +435,10 @@ export function formatDateTimeToString(
   timeFormat?: TimeFormat, noYear?: boolean,
 ) {
   const date = typeof datetime === 'number' ? new Date(datetime) : datetime;
+  if (isNumericDateLanguage(locale)) {
+    return `${formatNumericDate(date, noYear)} ${formatNumericTime(date, timeFormat, !noSeconds)}`;
+  }
+
   return date.toLocaleString(
     locale,
     {
@@ -540,6 +549,10 @@ function upperFirst(str: string) {
 
 export function formatRegistrationMonth(lang: string, dateString: string) {
   const [month, year] = dateString.split('.');
+  if (isNumericDateLanguage(lang)) {
+    return `${year}-${month.padStart(2, '0')}`;
+  }
+
   const date = new Date(`${year}-${month}`);
 
   return new Intl.DateTimeFormat(lang, { month: 'long', year: 'numeric' }).format(date);

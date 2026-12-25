@@ -5,6 +5,7 @@ import type { TabState } from '../../../global/types';
 
 import { getMainUsername } from '../../../global/helpers';
 import { selectUser } from '../../../global/selectors';
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateToString } from '../../../util/dates/oldDateFormat';
 import { LOCAL_TGS_URLS } from '../../common/helpers/animatedAssets';
 import formatUsername from '../../common/helpers/formatUsername';
@@ -108,7 +109,7 @@ const FrozenAccountModal = ({
       ['frozen-time', lang('FrozenAccountAppealTitle'),
         lang('FrozenAccountAppealSubtitle', {
           botLink,
-          date: formatDateToString(date, lang.code),
+          date: formatDateToString(date, getDateLangCode(lang)),
         }, {
           withNodes: true,
         })],

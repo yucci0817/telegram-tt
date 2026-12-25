@@ -14,7 +14,7 @@ const keys: Record<string, { plural: boolean; tokens: string[] }> = KEYS;
 describe('bundled strings of the old provider', () => {
   it('exist for exactly the languages that need them', () => {
     expect(Object.keys(PACKS).sort()).toEqual(LANGUAGES.map((code) => `./${code}.json`).sort());
-    expect(Object.keys(keys)).toHaveLength(752);
+    expect(Object.keys(keys)).toHaveLength(787);
   });
 
   it.each(LANGUAGES)('%s holds only known keys, with the expected placeholders in order', (code) => {

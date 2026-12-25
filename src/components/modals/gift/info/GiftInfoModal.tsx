@@ -15,6 +15,7 @@ import { getMainUsername } from '../../../../global/helpers/users';
 import { selectPeer, selectUser } from '../../../../global/selectors';
 import buildClassName from '../../../../util/buildClassName';
 import { copyTextToClipboard } from '../../../../util/clipboard';
+import { getDateLangCode } from '../../../../util/dates/numericDate';
 import { formatDateTimeToString } from '../../../../util/dates/oldDateFormat';
 import { formatCurrency, formatCurrencyAsString } from '../../../../util/formatCurrency';
 import {
@@ -384,11 +385,13 @@ const GiftInfoModal = ({
     let text = '';
     if (gift.type === 'starGift') {
       if (gift.firstSaleDate) {
-        text += `${lang('GiftInfoFirstSale')} ${formatDateTimeToString(gift.firstSaleDate * 1000, lang.code, true)}`;
+        const firstSale = formatDateTimeToString(gift.firstSaleDate * 1000, getDateLangCode(lang), true);
+        text += `${lang('GiftInfoFirstSale')} ${firstSale}`;
       }
       if (gift.lastSaleDate) {
         text += '\n';
-        text += `${lang('GiftInfoLastSale')} ${formatDateTimeToString(gift.lastSaleDate * 1000, lang.code, true)}`;
+        const lastSale = formatDateTimeToString(gift.lastSaleDate * 1000, getDateLangCode(lang), true);
+        text += `${lang('GiftInfoLastSale')} ${lastSale}`;
       }
     }
 
@@ -591,21 +594,23 @@ const GiftInfoModal = ({
       if (savedGift?.date) {
         tableData.push([
           lang('GiftInfoDate'),
-          <span title={saleDateInfo}>{formatDateTimeToString(savedGift.date * 1000, lang.code, true)}</span>,
+          <span title={saleDateInfo}>
+            {formatDateTimeToString(savedGift.date * 1000, getDateLangCode(lang), true)}
+          </span>,
         ]);
       }
 
       if (gift.firstSaleDate && !savedGift) {
         tableData.push([
           lang('GiftInfoFirstSale'),
-          formatDateTimeToString(gift.firstSaleDate * 1000, lang.code, true),
+          formatDateTimeToString(gift.firstSaleDate * 1000, getDateLangCode(lang), true),
         ]);
       }
 
       if (gift.lastSaleDate && !savedGift) {
         tableData.push([
           lang('GiftInfoLastSale'),
-          formatDateTimeToString(gift.lastSaleDate * 1000, lang.code, true),
+          formatDateTimeToString(gift.lastSaleDate * 1000, getDateLangCode(lang), true),
         ]);
       }
 
