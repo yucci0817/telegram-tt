@@ -3230,3 +3230,4 @@
 "PermissionNoLocationPosition" = "Telegram needs access to your location.";
 "LaunchSvgWarning" = "Opening this file can potentially expose your IP address to its creator. Continue?";
 "LaunchExeDontAsk" = "Don't ask me again";
+"FilterByUser" = "Filter by user";

@@ -828,7 +828,7 @@ const MiddleSearch = ({
                 size="smaller"
                 color="translucent"
                 onClick={handleFromFilterClick}
-                ariaLabel={oldLang('FilterByUser')}
+                ariaLabel={lang('FilterByUser')}
                 iconName="user"
               />
             )}
@@ -852,7 +852,7 @@ const MiddleSearch = ({
               size="smaller"
               color="translucent"
               onClick={handleFromFilterClick}
-              ariaLabel={oldLang('FilterByUser')}
+              ariaLabel={lang('FilterByUser')}
               iconName="user"
             />
           )}
