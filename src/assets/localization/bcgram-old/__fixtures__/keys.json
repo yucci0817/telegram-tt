@@ -3342,5 +3342,125 @@
  "Weekday.Yesterday": {
   "plural": false,
   "tokens": []
+ },
+ "Privacy.ProfilePhoto": {
+  "plural": false,
+  "tokens": []
+ },
+ "AccountSettings.Logout": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelIntro.CreateChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.SearchPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "NoMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_media_download": {
+  "plural": false,
+  "tokens": []
+ },
+ "InputAttach.Popover.Photo": {
+  "plural": false,
+  "tokens": []
+ },
+ "Common.Select": {
+  "plural": false,
+  "tokens": []
+ },
+ "AudioPlayerClose": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_report_reason_other": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipStopVideo": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_group_call_leave": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_status_incoming": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_mute_audio": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_unmute_audio": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_stop_video": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_accept": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_decline": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_end_call": {
+  "plural": false,
+  "tokens": []
+ },
+ "AuthSessions.LogOut": {
+  "plural": false,
+  "tokens": []
+ },
+ "LastName": {
+  "plural": false,
+  "tokens": []
+ },
+ "Passcode.TurnOff": {
+  "plural": false,
+  "tokens": []
+ },
+ "Passcode.EnterPasscodePlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_contact_phone": {
+  "plural": false,
+  "tokens": []
+ },
+ "WebApp.ReloadPage": {
+  "plural": false,
+  "tokens": []
+ },
+ "SelectAll": {
+  "plural": false,
+  "tokens": []
+ },
+ "Common.Back": {
+  "plural": false,
+  "tokens": []
+ },
+ "Common.Close": {
+  "plural": false,
+  "tokens": []
+ },
+ "Chat.Voice.Single.Close": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_edited": {
+  "plural": false,
+  "tokens": []
  }
 }
