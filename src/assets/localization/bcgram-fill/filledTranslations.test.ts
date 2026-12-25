@@ -35,7 +35,7 @@ const INSERTED_BY_LANG: Record<string, string[]> = {
     'ActionSuggestedVideoTitle', 'ToDoListErrorChooseTasks', 'ToDoListErrorChooseTitle',
   ],
   'zh-hant': [
-    'ActionSuggestedVideoTitle', 'PageContentUnsupported', 'ToDoListErrorChooseTasks', 'ToDoListErrorChooseTitle',
+    'PageContentUnsupported', 'ToDoListErrorChooseTasks', 'ToDoListErrorChooseTitle',
   ],
 };
 

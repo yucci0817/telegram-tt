@@ -34,7 +34,6 @@
 "Next" = "下一步";
 "AuthConnectionHelpTitle" = "無法連線時";
 "AuthConnectionHelpText" = "瀏覽器的保護功能（例如 Brave 的 Shields）有時會阻擋此畫面的連線。請透過網址列中的盾牌圖示，關閉此網站的 Shields，再重新載入頁面。";
-"ActionSuggestedVideoTitle" = "推薦的大頭貼";
 "PageContentUnsupported" = "不支援的內容";
 "ToDoListErrorChooseTasks" = "請輸入至少一項任務。";
 "ToDoListErrorChooseTitle" = "請輸入標題。";
