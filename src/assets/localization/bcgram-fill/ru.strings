@@ -35,3 +35,8 @@
 "AuthConnectionHelpTitle" = "Если не удаётся подключиться";
 "AuthConnectionHelpText" = "Функция защиты браузера (например, Shields в Brave) иногда может блокировать подключение на этом экране. Отключите Shields для этого сайта с помощью значка щита в адресной строке и перезагрузите страницу.";
 "BotAllowWriteDescription" = "Если разрешить, бот **{bot}** сможет отправлять вам сообщения в Telegram.";
+"ActionSuggestedVideoTitle" = "Предложенное видео";
+"FormatDateAtTime" = "{date} в {time}";
+"PageContentUnsupported" = "Контент не поддерживается";
+"ToDoListErrorChooseTasks" = "Добавьте хотя бы одну задачу.";
+"ToDoListErrorChooseTitle" = "Укажите название.";

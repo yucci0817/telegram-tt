@@ -3462,5 +3462,465 @@
  "lng_edited": {
   "plural": false,
   "tokens": []
+ },
+ "AttachAudio": {
+  "plural": false,
+  "tokens": []
+ },
+ "AttachmentMenu.PhotoOrVideo": {
+  "plural": false,
+  "tokens": []
+ },
+ "AudioPause": {
+  "plural": false,
+  "tokens": []
+ },
+ "AudioPlay": {
+  "plural": false,
+  "tokens": []
+ },
+ "AuthSessions.LogOutApplications": {
+  "plural": false,
+  "tokens": []
+ },
+ "AuthSessions.View.Browser": {
+  "plural": false,
+  "tokens": []
+ },
+ "AuthSessions.View.LocationInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "BlockContact": {
+  "plural": false,
+  "tokens": []
+ },
+ "Bot": {
+  "plural": false,
+  "tokens": []
+ },
+ "BotPrivacyPolicy": {
+  "plural": false,
+  "tokens": []
+ },
+ "Chat.Confirm.ReportSpam.Channel": {
+  "plural": false,
+  "tokens": []
+ },
+ "Chat.EmptyChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "Chat.ForwardActionHeader": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.EmptyChatListEditFilter": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.EmptyChatListFilterText": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.Mute": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.Search.NoResults": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.Search.ShowLess": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.Search.ShowMore": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.Unmute": {
+  "plural": false,
+  "tokens": []
+ },
+ "Common.Done": {
+  "plural": false,
+  "tokens": []
+ },
+ "Confirm": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.CloudStorageInfo.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ClousStorageInfo.Description1": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ClousStorageInfo.Description2": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ClousStorageInfo.Description3": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ClousStorageInfo.Description4": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.EmptyPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ForwardOptions.HideCaption": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ForwardOptions.ShowCaption": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.GreetingText": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ReportMessages": {
+  "plural": false,
+  "tokens": []
+ },
+ "DeleteChatUser": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji1": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji2": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji3": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji4": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji5": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji6": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji7": {
+  "plural": false,
+  "tokens": []
+ },
+ "Emoji8": {
+  "plural": false,
+  "tokens": []
+ },
+ "EmptyGroupInfo.Subtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "EmptyGroupInfo.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterChannels": {
+  "plural": false,
+  "tokens": []
+ },
+ "FilterGroups": {
+  "plural": false,
+  "tokens": []
+ },
+ "Group.LeaveGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "HidAccount": {
+  "plural": false,
+  "tokens": []
+ },
+ "InputAttach.Popover.Video": {
+  "plural": false,
+  "tokens": []
+ },
+ "LeaveChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "New": {
+  "plural": false,
+  "tokens": []
+ },
+ "PageContentUnsupported": {
+  "plural": false,
+  "tokens": []
+ },
+ "Passcode.Change": {
+  "plural": false,
+  "tokens": []
+ },
+ "PasscodeController.Change.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "PasscodeController.Current.Placeholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PasscodeController.Disable.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "PasscodeController.Error.Current": {
+  "plural": false,
+  "tokens": []
+ },
+ "PasscodeController.ReEnterPasscode.Placeholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "PeerInfo.ReportProfilePhoto": {
+  "plural": false,
+  "tokens": []
+ },
+ "PeerInfo.ReportProfileVideo": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacyBirthday": {
+  "plural": false,
+  "tokens": []
+ },
+ "PrivacySettings.WebSessions": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReportChat": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReportPeer.Report": {
+  "plural": false,
+  "tokens": []
+ },
+ "SavedTagLabelPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "ScheduledMessages.EmptyPlaceholder": {
+  "plural": false,
+  "tokens": []
+ },
+ "SearchPublicPosts": {
+  "plural": false,
+  "tokens": []
+ },
+ "SendWhenOnline": {
+  "plural": false,
+  "tokens": []
+ },
+ "SessionPreview.Ip": {
+  "plural": false,
+  "tokens": []
+ },
+ "SessionPreview.Location": {
+  "plural": false,
+  "tokens": []
+ },
+ "SessionsTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "SetUrlInUse": {
+  "plural": false,
+  "tokens": []
+ },
+ "SharedContactAdd": {
+  "plural": false,
+  "tokens": []
+ },
+ "ShortcutsController.Others.LockByPasscode": {
+  "plural": false,
+  "tokens": []
+ },
+ "SimilarChannels": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stickers.RemoveFromFavorites": {
+  "plural": false,
+  "tokens": []
+ },
+ "StickersName": {
+  "plural": false,
+  "tokens": []
+ },
+ "TranslateMessage": {
+  "plural": false,
+  "tokens": []
+ },
+ "Unblock": {
+  "plural": false,
+  "tokens": []
+ },
+ "VoipStartVideo": {
+  "plural": false,
+  "tokens": []
+ },
+ "WebApp.RemoveBot": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_rate_comment": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_rate_label": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_screencast": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_start_video": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_status_exchanging": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_status_hanging": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_status_requesting": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_status_ringing": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_call_status_waiting": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_context_cancel_download": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_context_copy_selected_items": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_context_forward_msg": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_context_report_msg": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_context_translate": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_forum_topic_delete": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_group_call_settings": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_group_call_tooltip_screen": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_mediaview_profile_photo": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_new_contact_add": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_new_contact_block": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_new_contact_share": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_passcode_wrong": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_polls_retract": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_polls_stop": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_polls_stop_sure": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_polls_stop_warning": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_profile_view_channel": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_report_spam_and_leave": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_settings_experimental": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_settings_information": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_settings_sensitive_about": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_settings_sensitive_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_sure_logout": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_update_telegram": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_username_link": {
+  "plural": false,
+  "tokens": []
  }
 }

@@ -1542,3 +1542,8 @@
 "BotProfilePermissionMicrophone" = "Mikrofon";
 "BotAllowWriteDescription" = "Dengan mengizinkan, bot **{bot}** dapat mengirim pesan kepada Anda di Telegram.";
 "BotRemoveFromMenu" = "Pintasan **{user}** akan dihapus dari semua menu.";
+"ActionSuggestedVideoTitle" = "Saran Video";
+"PageContentUnsupported" = "Konten tidak didukung";
+"SubtitleFrozenAccount" = "Ketuk untuk lihat rincian dan ajukan banding.";
+"ToDoListErrorChooseTasks" = "Mohon masukkan setidaknya satu tugas.";
+"ToDoListErrorChooseTitle" = "Mohon masukkan judul.";

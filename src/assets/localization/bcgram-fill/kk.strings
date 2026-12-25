@@ -34,3 +34,7 @@
 "Next" = "Келесі";
 "AuthConnectionHelpTitle" = "Қосылу мүмкін болмаса";
 "AuthConnectionHelpText" = "Браузердің қорғаныс мүмкіндігі (мысалы, Brave Shields) осы экранның байланысын бұғаттауы мүмкін. Мекенжай жолағындағы қалқан белгішесін басып, осы сайт үшін Shields қызметін өшіріңіз де, бетті қайта жүктеңіз.";
+"ActionSuggestedVideoTitle" = "Ұсынылған бейне";
+"PageContentUnsupported" = "Қолжетімсіз контент";
+"ToDoListErrorChooseTasks" = "Кем дегенде бір тапсырма енгізіңіз.";
+"ToDoListErrorChooseTitle" = "Атау енгізіңіз.";

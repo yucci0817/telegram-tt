@@ -1450,3 +1450,6 @@
 "BotProfilePermissionMicrophone" = "麦克风";
 "BotAllowWriteDescription" = "允许后，Bot **{bot}** 即可在 Telegram 上向您发送消息。";
 "BotRemoveFromMenu" = "这将从所有菜单中移除 **{user}** 的快捷方式。";
+"ActionSuggestedVideoTitle" = "推荐的视频";
+"ToDoListErrorChooseTasks" = "请输入至少一个任务。";
+"ToDoListErrorChooseTitle" = "请输入一个标题。";

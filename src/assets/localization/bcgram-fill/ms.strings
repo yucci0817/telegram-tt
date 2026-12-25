@@ -34,3 +34,7 @@
 "Next" = "Berikut";
 "AuthConnectionHelpTitle" = "Jika tidak dapat menyambung";
 "AuthConnectionHelpText" = "Ciri perlindungan pelayar (seperti Shields pada Brave) kadangkala menyekat sambungan skrin ini. Sila matikan Shields untuk laman ini melalui ikon perisai pada bar alamat, kemudian muat semula halaman.";
+"ActionSuggestedVideoTitle" = "Saranan Video";
+"PageContentUnsupported" = "Konten tak disokong";
+"ToDoListErrorChooseTasks" = "Sila masukkan minimum satu tugas.";
+"ToDoListErrorChooseTitle" = "Sila masukkan tajuk";

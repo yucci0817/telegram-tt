@@ -34,3 +34,6 @@
 "Next" = "다음";
 "AuthConnectionHelpTitle" = "연결되지 않을 때";
 "AuthConnectionHelpText" = "브라우저의 보호 기능(Brave의 Shields 등)이 이 화면의 통신을 차단하는 경우가 있습니다. 주소 표시줄의 방패 아이콘에서 이 사이트의 Shields를 끈 다음 페이지를 새로 고침해 주세요.";
+"ActionSuggestedVideoTitle" = "제안된 영상";
+"ToDoListErrorChooseTasks" = "작업을 하나 이상 입력하세요.";
+"ToDoListErrorChooseTitle" = "제목을 입력하세요.";
