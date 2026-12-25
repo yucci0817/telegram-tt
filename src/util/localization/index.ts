@@ -470,15 +470,16 @@ function getIntlLocale(languageInfo = language) {
 
 function getString(langKey: LangKey, count: number) {
   const shouldForceFallback = FORCE_FALLBACK_LANG && language?.langCode === FALLBACK_LANG_CODE;
-  let langPackStringValue = !shouldForceFallback ? langPack?.strings[langKey] : undefined;
+  // BCGram: our file, then the official pack, then English
+  let langPackStringValue = !shouldForceFallback
+    ? fillLangPack?.strings[langKey] || langPack?.strings[langKey] : undefined;
 
   if (!langPackStringValue && !fallbackLangPack) {
     loadFallbackPack();
   }
 
-  // BCGram: official pack, then our holes file, then English
   if (!langPackStringValue || isDeletedLangString(langPackStringValue)) {
-    langPackStringValue = fillLangPack?.strings[langKey] || fallbackLangPack?.strings[langKey];
+    langPackStringValue = fallbackLangPack?.strings[langKey];
   }
   langPackStringValue ||= initialStrings[langKey];
 

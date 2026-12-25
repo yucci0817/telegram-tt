@@ -30,6 +30,8 @@ export interface LangFn {
 }
 
 const SUBSTITUTION_REGEX = /%\d?\$?[sdf@]/g;
+// BCGram: the callers of the other strings pass values in the order of the English text, not by number
+const NUMBERED_KEYS = new Set(['Of']);
 const PLURAL_OPTIONS = ['value', 'zeroValue', 'oneValue', 'twoValue', 'fewValue', 'manyValue', 'otherValue'] as const;
 // Some rules edited from https://github.com/eemeli/make-plural/blob/master/packages/plurals/cardinals.js
 const PLURAL_RULES = {
@@ -325,8 +327,12 @@ function getIntlPluralOption(langCode: string, amount: number) {
   }
 }
 
-function processTemplate(template: string, value: any) {
+function processTemplate(template: string, value: any, isNumbered: boolean) {
   value = Array.isArray(value) ? value : [value];
+  if (isNumbered) {
+    return template.replace(SUBSTITUTION_REGEX, (token) => String(value[Number(token[1]) - 1] ?? ''));
+  }
+
   const translationSlices = template.split(SUBSTITUTION_REGEX);
   const initialValue = translationSlices.shift();
 
@@ -371,7 +377,7 @@ function processTranslation(
 
   if (value !== undefined) {
     const formattedValue = format === 'i' ? formatInteger(value) : value;
-    const result = processTemplate(template, formattedValue);
+    const result = processTemplate(template, formattedValue, NUMBERED_KEYS.has(key));
     const cacheValue = Array.isArray(value) ? JSON.stringify(value) : value;
     cache.set(`${key}_${cacheValue}_${format}${pluralValue ? `_${pluralValue}` : ''}`, result);
     return result;

@@ -16,8 +16,6 @@ ActionGiveawayResultPremiumText_one
 ActionGiveawayResultPremiumText_other
 ActionStarGiftChannelDisplaying
 ActionStarGiftDisplaying
-ActionSuggestedVideoText
-ActionSuggestedVideoTitle
 ActionUnsupportedDescription
 ActionUnsupportedTitle
 AiMessageEditorSelectStyle
@@ -32,7 +30,6 @@ AriaLabelSearchGifs
 AriaLabelSearchStickers
 AriaSearchByDate
 AriaSearchInChat
-AriaToDoCancel
 AriaToggleChatNotifications
 AriaToggleUserNotifications
 AtDateAgo
@@ -54,7 +51,6 @@ ChannelStatsSharesCount_one
 ChannelStatsSharesCount_other
 ChatListFilterAddToFolder
 ClearRecentEmoji
-ComposerSubtitleFrozenAccount
 ContextForwardMsg
 ContextReportMsg
 ConversationDeleteManyMessages
@@ -173,7 +169,6 @@ ReplaceGuardBotTitle
 ReportChat
 ReportMessageTitle
 ResetCrop
-RichEditorFormula
 RichEditorFormulaPrompt
 RichEditorFormulaToBlock
 RichEditorFormulaToInline
@@ -201,21 +196,16 @@ SettingsExperimentalAbout
 SettingsPasscodeEnabled
 SettingsPerformanceMessageBlur
 SettingsPerformanceThanos
-SettingsSendEnterDescription
-SettingsSendPlusEnterDescription
 SettingsTipsUsername
 SettingsTray
 SponsoredMessageAlertLearnMoreUrl
 Square
 StickersInstall
 StickersInstalled
-SubtitleFrozenAccount
 SuggestionBirthdaySetupMessage
 TelegramFeatures
 TextShowLess
 TextShowMore
-ToDoListErrorChooseTasks
-ToDoListErrorChooseTitle
 UserRestrictionsEmbedLinks
 ViewButtonVoiceChat
 VoipCamera

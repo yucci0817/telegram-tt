@@ -58,6 +58,12 @@ beforeEach(() => {
 });
 
 describe('the old provider with our bundled strings', () => {
+  it('puts the position first and the total last by number, whatever the word order', async () => {
+    serve({ ne: { unrelated: 'kept' } });
+    const lang = await load('ne');
+    expect(lang('Of', [3, 10])).toBe('10 मध्ये 3');
+  });
+
   it('keeps the official string and fills only the absent ones', async () => {
     const official = { StarsNeededTextLink: 'official', unrelated: 'kept' };
     serve({ ky: official });

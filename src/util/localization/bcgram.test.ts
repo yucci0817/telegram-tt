@@ -81,14 +81,14 @@ describe('BCGram localization', () => {
     expect(localization.getTranslationFn().isRtl).toBeFalsy();
   });
 
-  it('fills a string missing from the official pack from our file, and only then from English', async () => {
+  it('takes a string from our file first, then from the official pack, and only then from English', async () => {
     mockServer(['ko']);
     const localization = await load();
     await localization.initLocalization('ko', true);
     await vi.waitFor(() => expect(localization.getTranslationFn()('Delete')).toBe('Delete'));
     const lang = localization.getTranslationFn();
 
-    expect(lang('Back')).toBe('server-back');
+    expect(lang('Back')).toBe('fill-back');
     expect(lang('Cancel')).toBe('fill-cancel');
   });
 
