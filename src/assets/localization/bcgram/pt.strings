@@ -3012,3 +3012,8 @@
 "MediaSizeGB_other" = "{size}GB";
 "Original" = "Original";
 "BlockedUsersInfo" = "Os utilizadores bloqueados não te podem enviar mensagens nem adicionar a grupos. Não verão as tuas fotos de perfil, histórias, estado online nem a hora da última visita.";
+"Free" = "Livre";
+"Square" = "Quadrado";
+"MenuGram" = "O meu Gram";
+"SettingsPerformanceMessageBlur" = "Desfoque de mensagens";
+"SettingsPerformanceThanos" = "Eliminação com efeito de pó";

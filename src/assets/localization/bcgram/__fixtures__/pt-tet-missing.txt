@@ -87,7 +87,6 @@ ExceptionDescriptionPrivacyChargeForMessages
 ForwardTo
 ForwardedDate
 ForwardedMessage
-Free
 GiftAuctionBalance
 GiftInfoCollectibleBy
 GiftInfoModelCrafted
@@ -113,7 +112,6 @@ LoopAnimatedStickers
 ManagementRemoveAdminConfirm
 MemberRequestsRequestToJoinDescriptionChannel
 MemberRequestsRequestToJoinDescriptionGroup
-MenuGram
 MessageActionTodoCompletionsAsDoneMultiple
 MessageActionTodoCompletionsAsDoneMultipleYou
 MessageActionTodoCompletionsAsNotDoneMultiple
@@ -184,12 +182,9 @@ SettingsDisableNightTheme
 SettingsEnableNightTheme
 SettingsExperimentalAbout
 SettingsPasscodeEnabled
-SettingsPerformanceMessageBlur
-SettingsPerformanceThanos
 SettingsTipsUsername
 SettingsTray
 SponsoredMessageAlertLearnMoreUrl
-Square
 StickersInstall
 StickersInstalled
 SuggestionBirthdaySetupMessage

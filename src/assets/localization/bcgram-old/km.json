@@ -172,6 +172,7 @@
   "Boosts": "ការជំរុញ",
   "BoostsLevel": "កម្រិត %d",
   "BoostsMaxLevelReached": "បានដល់កម្រិតអតិបរមាហើយ",
+  "Bot": "បូត",
   "Bot.Stop": "រាំងខ្ទប់បូត",
   "BotChangeSettings": "ផ្លាស់ប្តូរការកំណត់ Bot",
   "BotDefaultPrivacyPolicy": "https://telegram.org/privacy-tpa",
