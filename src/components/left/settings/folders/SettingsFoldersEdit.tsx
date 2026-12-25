@@ -352,7 +352,7 @@ const SettingsFoldersEdit: FC<OwnProps & StateProps> = ({
             onClick={clickHandler}
             icon="down"
           >
-            {oldLang('FilterShowMoreChats', leftChatsCount, 'i')}
+            {lang('ShowMoreChats', { count: leftChatsCount }, { pluralValue: leftChatsCount })}
           </ListItem>
         )}
       </>

@@ -712,7 +712,7 @@ function Story({
               color="translucent-white"
               disabled={!hasFullData}
               onClick={handleVolumeMuted}
-              ariaLabel={oldLang('Volume')}
+              ariaLabel={lang('PlayerVolume')}
               iconName={(isMuted || noSound) ? 'speaker-muted-story' : 'speaker-story'}
             />
           )}
@@ -851,7 +851,7 @@ function Story({
               type="button"
               className={buildClassName(styles.navigate, styles.prev)}
               onClick={handleOpenPrevStory}
-              aria-label={oldLang('Previous')}
+              aria-label={lang('AccDescrPrevious')}
             />
             <button
               type="button"

@@ -5,6 +5,7 @@ import { ANONYMOUS_USER_ID, SERVICE_NOTIFICATIONS_USER_ID } from '../../config';
 import { formatFullDate, formatTime } from '../../util/dates/oldDateFormat';
 import { DAY } from '../../util/dates/units';
 import { orderBy } from '../../util/iteratees';
+import { getTranslationFn } from '../../util/localization';
 import { formatPhoneNumber } from '../../util/phoneNumber';
 import { getServerTime, getServerTimeOffset } from '../../util/serverTime';
 
@@ -78,7 +79,7 @@ export function getUserStatus(
 
   if (user.type && user.type === 'userTypeBot') {
     if (user.botActiveUsers) {
-      return lang('BotUsers', user.botActiveUsers, 'i');
+      return getTranslationFn()('BotUsers', { count: user.botActiveUsers }, { pluralValue: user.botActiveUsers });
     }
     return lang('Bot');
   }

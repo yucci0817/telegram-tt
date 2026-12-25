@@ -318,7 +318,7 @@ const ComposerEmbeddedMessage = (props: OwnProps & StateProps) => {
   const customText = !frozenMessage && frozenReplyInfo?.type === 'ephemeral'
     ? lang('EphemeralReplyUnavailable')
     : frozenForwardedMessagesCount && frozenForwardedMessagesCount > 1
-      ? oldLang('ForwardedMessageCount', frozenForwardedMessagesCount)
+      ? lang('PreviewForwardedMessage', { count: frozenForwardedMessagesCount }, { pluralValue: frozenForwardedMessagesCount })
       : undefined;
 
   const strippedMessage = useMemo(() => {
