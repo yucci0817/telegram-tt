@@ -21,6 +21,7 @@ import { IS_TAURI } from '../../../util/browser/globalEnvironment';
 import { IS_APP, IS_MAC_OS } from '../../../util/browser/windowEnvironment';
 import buildClassName from '../../../util/buildClassName';
 import captureEscKeyListener from '../../../util/captureEscKeyListener';
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateToString } from '../../../util/dates/oldDateFormat';
 
 import useAppLayout from '../../../hooks/useAppLayout';
@@ -119,9 +120,9 @@ const LeftMainHeader = ({
 
   const selectedSearchDate = useMemo(() => {
     return searchDate
-      ? formatDateToString(new Date(searchDate * 1000))
+      ? formatDateToString(new Date(searchDate * 1000), getDateLangCode(lang))
       : undefined;
-  }, [searchDate]);
+  }, [searchDate, lang]);
 
   const { connectionStatus, connectionStatusText, connectionStatusPosition } = useConnectionStatus(
     lang,

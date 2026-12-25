@@ -4,7 +4,9 @@ import type { LangFn } from '../localization';
 
 import { getServerTime } from '../serverTime';
 import withCache from '../withCache';
-import { formatNumericDate, formatNumericTime, isNumericDateLanguage } from './numericDate';
+import {
+  formatNumericDate, formatNumericTime, getDateLangCode, isNumericDateLanguage,
+} from './numericDate';
 import { getDays, getHours, getMinutes } from './units';
 
 const WEEKDAYS_FULL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
@@ -81,11 +83,17 @@ export function formatPastTimeShort(lang: OldLangFn, datetime: number | Date, al
 }
 
 export function formatFullDate(lang: OldLangFn | LangFn, datetime: number | Date) {
-  return formatDateToString(datetime, lang.code, false, 'numeric');
+  return formatDateToString(datetime, 'rawCode' in lang ? getDateLangCode(lang) : lang.code, false, 'numeric');
 }
 
 export function formatMonthAndYear(lang: OldLangFn | LangFn, date: Date, isShort = false) {
-  return formatDateToString(date, lang.code, false, isShort ? 'short' : 'long', true);
+  return formatDateToString(
+    date,
+    'rawCode' in lang ? getDateLangCode(lang) : lang.code,
+    false,
+    isShort ? 'short' : 'long',
+    true,
+  );
 }
 
 // Rounds up, so the result is never shorter than the actual time left.

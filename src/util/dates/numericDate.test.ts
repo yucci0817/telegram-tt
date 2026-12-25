@@ -9,7 +9,8 @@ import type { LangFn } from '../localization';
 import { formatDateTime, formatMessageListDate, resetDateFormatCache } from '../localization/dateFormat';
 import { getDateLangCode } from './numericDate';
 import {
-  formatDateTimeToString, formatDateToString, formatHumanDate, formatMonthAndYear, formatRegistrationMonth,
+  formatDateTimeToString, formatDateToString, formatFullDate, formatHumanDate,
+  formatMonthAndYear, formatPastDatetime, formatRegistrationMonth,
 } from './oldDateFormat';
 
 const NUMERIC = ['my', 'mn', 'ne', 'si', 'km', 'lo', 'ky', 'tet', 'kk', 'uz'];
@@ -49,6 +50,9 @@ describe.each(NUMERIC)('%s never takes a date from the browser', (code) => {
     expect(formatDateToString(DATE, locale)).toBe('2026-12-05');
     expect(formatDateToString(DATE, locale, true, 'long')).toBe('12-05');
     expect(formatMonthAndYear(oldLang, DATE)).toBe('2026-12');
+    expect(formatMonthAndYear(lang, DATE)).toBe('2026-12');
+    expect(formatFullDate(lang, DATE)).toBe('2026-12-05');
+    expect(formatPastDatetime(lang, DATE.getTime(), DATE.getTime() + 60 * 86400 * 1000)).toBe('AtDateAgo');
     expect(formatHumanDate(oldLang, new Date(2020, 1, 3))).toBe('2020-02-03');
     expect(formatRegistrationMonth(locale, '3.2024')).toBe('2024-03');
     expect(formatDateTimeToString(DATE, locale, true)).toBe('2026-12-05 14:05');

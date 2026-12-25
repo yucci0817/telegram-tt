@@ -1,7 +1,10 @@
 import type { FC } from '../../../lib/teact/teact';
 import { memo, useMemo } from '../../../lib/teact/teact';
 
+import { getDateLangCode } from '../../../util/dates/numericDate';
 import { formatDateToString } from '../../../util/dates/oldDateFormat';
+
+import useLang from '../../../hooks/useLang';
 
 import Icon from '../../common/icons/Icon';
 
@@ -17,7 +20,9 @@ export type OwnProps = {
 const DateSuggest: FC<OwnProps> = ({
   searchDate, onSelect,
 }) => {
-  const suggestions = useMemo(() => getSuggestionsFromDate(searchDate), [searchDate]);
+  const lang = useLang();
+  const locale = getDateLangCode(lang);
+  const suggestions = useMemo(() => getSuggestionsFromDate(searchDate, locale), [searchDate, locale]);
   return (
     <section className="DateSuggest custom-scroll custom-scroll-x">
       {suggestions.map(({ date, text }) => {
@@ -36,11 +41,11 @@ const DateSuggest: FC<OwnProps> = ({
   );
 };
 
-function getSuggestionsFromDate(searchDate: string) {
+function getSuggestionsFromDate(searchDate: string, locale: string) {
   const hasYear = searchDate.match(/^\d{2,4}-\d{2}-\d{2}$/g);
   if (hasYear) {
     const date = new Date(searchDate);
-    return [{ date, text: formatDateToString(date) }];
+    return [{ date, text: formatDateToString(date, locale) }];
   }
 
   const suggestion = [];
@@ -52,7 +57,7 @@ function getSuggestionsFromDate(searchDate: string) {
 
   for (let i = 0; i < SUGGESTION_COUNT; i++) {
     const date = new Date(`${latestYear - i}-${searchDate}`);
-    suggestion.push({ date, text: formatDateToString(date) });
+    suggestion.push({ date, text: formatDateToString(date, locale) });
   }
 
   return suggestion;
