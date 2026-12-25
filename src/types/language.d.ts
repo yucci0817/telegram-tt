@@ -2366,6 +2366,9 @@ export interface LangPair {
   'PermissionNoLocationPosition': undefined;
   'LaunchSvgWarning': undefined;
   'LaunchExeDontAsk': undefined;
+  'FilterByUser': undefined;
+  'VideoUnsupportedDesktop': undefined;
+  'VideoUnsupportedMobile': undefined;
 }
 
 export interface LangPairWithVariables<V = LangVariable> {
@@ -4675,6 +4678,9 @@ export interface LangPairPluralWithVariables<V = LangVariable> {
     'count': V;
   };
   'PollModalAddMoreText': {
+    'count': V;
+  };
+  'BotUsers': {
     'count': V;
   };
 }
