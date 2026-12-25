@@ -47,6 +47,7 @@ import { getActions, getGlobal } from '../global';
 
 import type { ApiPeer } from '../api/types';
 import type { GlobalState } from '../global/types';
+import type { LangCode } from '../types';
 import { MAIN_THREAD_ID } from '../api/types';
 
 import { ALL_FOLDER_ID, TME_LINK_PREFIX } from '../config';
@@ -58,13 +59,16 @@ import {
   selectChat, selectChatFullInfo, selectChatLastMessage, selectCurrentMessageList, selectIsChatWithSelf,
   selectPeer, selectUser,
 } from '../global/selectors';
+import { selectSharedSettings } from '../global/selectors/sharedState';
 import { selectThreadReadState } from '../global/selectors/threads';
 import {
   type BcgramFindGroupMessage, findOwnGroup, isBcgramFindGroupMessage, normalizeRequestId,
 } from './bcgramGroupRequest';
+import { resolveBootLanguage } from './bcgramBootLanguage';
 import { isUserId } from './entities/ids';
 import { getOrderedIds } from './folderManager';
 import { getTranslationFn } from './localization';
+import { oldSetLanguage } from './oldLangProvider';
 import { pause, throttle } from './schedulers';
 
 // Only these origins may exchange messages with this page: exact matches, never '*' and never a suffix check.
@@ -686,6 +690,34 @@ function isBcgramAddMembersMessage(data: unknown): data is BcgramAddMembersMessa
   );
 }
 
+type BcgramSetLanguageMessage = {
+  type: 'bcgram:setLanguage';
+  hl: string;
+};
+
+function isBcgramSetLanguageMessage(data: unknown): data is BcgramSetLanguageMessage {
+  return Boolean(
+    data
+    && typeof data === 'object'
+    && (data as { type?: unknown }).type === 'bcgram:setLanguage'
+    && typeof (data as { hl?: unknown }).hl === 'string'
+    && (data as { hl: string }).hl.length > 0,
+  );
+}
+
+// The parent's language changed while this page is open. Same rules as an opening with that `?hl=`.
+function applyParentLanguage(hl: string) {
+  const { language, wasLanguageSetManually, lastBootHl } = selectSharedSettings(getGlobal());
+  const { source, ...next } = resolveBootLanguage({
+    hl, language, wasLanguageSetManually, lastBootHl,
+  });
+  if (source === 'manual') return;
+
+  void oldSetLanguage(next.language as LangCode, () => {
+    getActions().setSharedSettingOption(next);
+  });
+}
+
 function isBcgramSendInviteMessage(data: unknown): data is BcgramSendInviteMessage {
   return Boolean(
     data
@@ -748,6 +780,11 @@ function setupReceiver(parentOrigin: string) {
         getActions().openChat({ id: chatId });
       }
       scheduleOpenChatFailureCheck(chatId, parentOrigin);
+      return;
+    }
+
+    if (isBcgramSetLanguageMessage(data)) {
+      applyParentLanguage(data.hl);
       return;
     }
 

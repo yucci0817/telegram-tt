@@ -10,6 +10,9 @@ vi.hoisted(() => {
 vi.mock('../api/gramjs', () => ({ callApi: vi.fn() }));
 vi.mock('./folderManager', () => ({ getOrderedIds: () => [] }));
 
+const { setLanguage } = vi.hoisted(() => ({ setLanguage: vi.fn() }));
+vi.mock('./oldLangProvider', async (load) => ({ ...await load<object>(), oldSetLanguage: setLanguage }));
+
 const parent = { postMessage: vi.fn() };
 
 async function openInside(parentUrl: string) {
@@ -113,5 +116,60 @@ describe('the pages that may talk to BCGram', () => {
 
     receive({ origin: 'https://bc.aasiaa.jp', source: parent, data: { type: 'bcgram:startCall' } });
     expect(parent.postMessage).toHaveBeenCalledWith(expect.anything(), 'https://bc.aasiaa.jp');
+  });
+
+  describe('when the parent changes its language while this page is open', () => {
+    const ORIGIN = 'https://bc.aasiaa.jp';
+    const LANGUAGES = [
+      'ja', 'en', 'vi', 'zh-hans', 'zh-hant', 'bn', 'hi', 'id', 'kk', 'km', 'ko', 'ky', 'lo', 'mn', 'ms', 'my', 'ne', 'pt',
+      'ru', 'si', 'ta', 'tet', 'th', 'tl', 'ur', 'uz',
+    ];
+
+    async function openInLanguage(saved: object) {
+      setLanguage.mockReset();
+      const listen = vi.spyOn(window, 'addEventListener');
+      await openInside(`${ORIGIN}/dashboard/ap`);
+      const { addActionHandler, getGlobal, setGlobal } = await import('../global');
+      const { updateSharedSettings } = await import('../global/reducers/settings');
+      const { selectSharedSettings } = await import('../global/selectors/sharedState');
+      setGlobal(updateSharedSettings(getGlobal(), saved));
+      const stored: object[] = [];
+      addActionHandler('setSharedSettingOption', (global, actions, payload) => {
+        stored.push(payload);
+        return updateSharedSettings(global, payload);
+      });
+      const receive = listen.mock.calls.find(([type]) => type === 'message')![1] as (event: unknown) => void;
+      return {
+        stored,
+        settings: () => selectSharedSettings(getGlobal()),
+        send: (hl: unknown) => receive({ origin: ORIGIN, source: parent, data: { type: 'bcgram:setLanguage', hl } }),
+      };
+    }
+
+    it('follows each of the 26 languages in turn, and stores it once it is loaded', async () => {
+      const page = await openInLanguage({ language: 'uz', lastBootHl: 'uz', wasLanguageSetManually: false });
+      for (const hl of LANGUAGES) {
+        page.send(hl);
+        const [language, done] = setLanguage.mock.lastCall!;
+        expect(language).toBe(hl);
+        done();
+        await vi.waitFor(() => expect(page.settings()).toMatchObject({ language: hl, lastBootHl: hl }));
+      }
+      expect(setLanguage).toHaveBeenCalledTimes(26);
+    });
+
+    it('gives way after a pick by hand only when the parent really changed', async () => {
+      const page = await openInLanguage({ language: 'ko', lastBootHl: 'ja', wasLanguageSetManually: true });
+      page.send('ja');
+      expect(setLanguage).not.toHaveBeenCalled();
+      page.send('mn');
+      expect(setLanguage.mock.lastCall![0]).toBe('mn');
+    });
+
+    it('ignores a message without a language', async () => {
+      const page = await openInLanguage({ language: 'ja', lastBootHl: 'ja' });
+      [undefined, '', 5].forEach(page.send);
+      expect(setLanguage).not.toHaveBeenCalled();
+    });
   });
 });
