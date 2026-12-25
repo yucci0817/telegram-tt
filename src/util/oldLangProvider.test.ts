@@ -36,7 +36,7 @@ vi.mock('../assets/localization/bcgram-old', async (importOriginal) => {
   };
 });
 
-const COMPLETE_LANGUAGES = ['en', 'ja', 'id', 'kk', 'ko', 'ms', 'ru', 'ta', 'uz', 'vi', 'zh-hans', 'zh-hant'];
+const OFFICIAL_BUNDLED_LANGUAGES = ['ja', 'id', 'kk', 'ko', 'ms', 'ru', 'ta', 'uz', 'vi', 'zh-hans', 'zh-hant'];
 
 function serve(packs: Record<string, ApiOldLangPack>) {
   callApi.mockImplementation((_: string, { langCode }: { langCode: string }) => (
@@ -102,15 +102,45 @@ describe('the old provider with our bundled strings', () => {
     expect(lang('TelegramStarsInfo')).toBe(ky.TelegramStarsInfo);
   });
 
-  it.each(COMPLETE_LANGUAGES)('leaves the pack of %s as it came in', async (langCode) => {
+  it('leaves English without a bundled pack', async () => {
     const official = { StarsNeededTextLink: 'official' };
+    serve({ en: official });
+    const lang = await load('en');
+    const { loadBcgramOldPack } = await import('../assets/localization/bcgram-old');
+
+    expect(await loadBcgramOldPack('en')).toBeUndefined();
+    expect(lang('StarsNeededTextLink')).toBe('official');
+    expect(lang('TelegramStarsInfo')).toBe('TelegramStarsInfo');
+  });
+
+  it.each(OFFICIAL_BUNDLED_LANGUAGES)(
+    'does not overwrite server translations of %s and fills only absent keys',
+    async (langCode) => {
+      const official = { StarsNeededTextLink: 'official', New: 'server-new' };
+      serve({ [langCode]: official });
+      const lang = await load(langCode);
+      const { loadBcgramOldPack } = await import('../assets/localization/bcgram-old');
+      const bundled = await loadBcgramOldPack(langCode);
+
+      expect(bundled).toBeDefined();
+      expect(lang.isEnglishSubstitute).toBeFalsy();
+      expect(lang('StarsNeededTextLink')).toBe('official');
+      expect(lang('New')).toBe('server-new');
+      expect(lang('AudioPlay')).toBe(bundled!.AudioPlay);
+      expect(official).toEqual({ StarsNeededTextLink: 'official', New: 'server-new' });
+    },
+  );
+
+  it.each(['zh-hans-raw', 'zh-hant-raw'])('strips -raw suffix when loading bundled pack for %s', async (langCode) => {
+    const official = { New: 'server-new' };
     serve({ [langCode]: official });
     const lang = await load(langCode);
     const { loadBcgramOldPack } = await import('../assets/localization/bcgram-old');
+    const bundled = await loadBcgramOldPack(langCode);
 
-    expect(await loadBcgramOldPack(langCode)).toBeUndefined();
-    expect(lang('StarsNeededTextLink')).toBe('official');
-    expect(lang('TelegramStarsInfo')).toBe('TelegramStarsInfo');
+    expect(bundled).toBeDefined();
+    expect(lang('New')).toBe('server-new');
+    expect(lang('AudioPlay')).toBe(bundled!.AudioPlay);
   });
 
   it('fills placeholders and picks the plural form of our strings', async () => {

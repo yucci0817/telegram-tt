@@ -5,7 +5,10 @@ import type { ApiOldLangPack } from '../../../api/types';
 import KEYS from './__fixtures__/keys.json';
 
 const PACKS = import.meta.glob<ApiOldLangPack>('./*.json', { import: 'default', eager: true });
-const LANGUAGES = ['bn', 'hi', 'km', 'ky', 'lo', 'mn', 'my', 'ne', 'pt', 'si', 'tet', 'th', 'tl', 'ur'];
+const LANGUAGES = [
+  'bn', 'hi', 'id', 'ja', 'kk', 'km', 'ko', 'ky', 'lo', 'mn', 'ms', 'my', 'ne',
+  'pt', 'ru', 'si', 'ta', 'tet', 'th', 'tl', 'ur', 'uz', 'vi', 'zh-hans', 'zh-hant',
+];
 // The same expression the old provider splits a template by
 const SUBSTITUTION_REGEX = /%\d?\$?[sdf@]/g;
 

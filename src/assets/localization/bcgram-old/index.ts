@@ -7,7 +7,7 @@ import type { ApiOldLangPack } from '../../../api/types';
 const LOADERS = import.meta.glob<ApiOldLangPack>('./*.json', { import: 'default' });
 
 export async function loadBcgramOldPack(langCode: string): Promise<ApiOldLangPack | undefined> {
-  const loader = LOADERS[`./${langCode}.json`];
+  const loader = LOADERS[`./${langCode.replace(/-raw$/, '')}.json`];
   if (!loader) return undefined;
 
   try {
