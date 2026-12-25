@@ -1048,5 +1048,8 @@
   "lng_settings_sensitive_title": "حساس مواد",
   "lng_sure_logout": "کیا آپ واقعی لاگ آؤٹ کرنا چاہتے ہیں؟",
   "lng_update_telegram": "Telegram اپ ڈیٹ کریں",
-  "lng_username_link": "یہ لنک آپ کے ساتھ چیٹ کھولتا ہے:"
+  "lng_username_link": "یہ لنک آپ کے ساتھ چیٹ کھولتا ہے:",
+  "ChatList.Mute": "خاموش کریں",
+  "ChatList.Unmute": "آواز بحال کریں",
+  "ChatList.Search.NoResults": "کوئی نتائج نہیں"
 }

@@ -1043,5 +1043,17 @@
   "lng_settings_sensitive_title": "Сезимтал контент",
   "lng_sure_logout": "Чын эле чыгууну каалайсызбы?",
   "lng_update_telegram": "Telegram'ды жаңыртуу",
-  "lng_username_link": "Бул шилтеме сиз менен чатты ачат:"
+  "lng_username_link": "Бул шилтеме сиз менен чатты ачат:",
+  "FilterGroups": "Тайпалар",
+  "PeerInfo.ReportProfilePhoto": "Профиль сүрөтү боюнча даттануу",
+  "PeerInfo.ReportProfileVideo": "Профиль видеосу боюнча даттануу",
+  "SessionPreview.Location": "Жайгашкан жери",
+  "ChatList.Mute": "Үнүн өчүрүү",
+  "ChatList.Unmute": "Үнүн күйгүзүү",
+  "ChatList.Search.NoResults": "Натыйжа табылган жок",
+  "lng_context_report_msg": "Кабарлоо",
+  "lng_group_call_settings": "Ырастоолор",
+  "ReportChat": "Даттануу",
+  "ReportPeer.Report": "Даттануу",
+  "PrivacyBirthday": "Туулган күнү"
 }

@@ -1040,5 +1040,12 @@
   "lng_settings_sensitive_title": "සංවේදී අන්තර්ගතය",
   "lng_sure_logout": "ඔබට ඉවත් වීමට අවශ්‍ය බව විශ්වාසද?",
   "lng_update_telegram": "Telegram යාවත්කාලීන කරන්න",
-  "lng_username_link": "මෙම සබැඳිය ඔබ සමඟ චැට් එකක් විවෘත කරයි:"
+  "lng_username_link": "මෙම සබැඳිය ඔබ සමඟ චැට් එකක් විවෘත කරයි:",
+  "PeerInfo.ReportProfilePhoto": "පැතිකඩ ඡායාරූපය වාර්තා කරන්න",
+  "PeerInfo.ReportProfileVideo": "පැතිකඩ වීඩියෝව වාර්තා කරන්න",
+  "SessionPreview.Location": "ස්ථානය",
+  "ChatList.Unmute": "ශබ්දය ක්‍රියාත්මක කරන්න",
+  "ChatList.Search.NoResults": "ප්‍රතිඵල නැත",
+  "PrivacyBirthday": "උපන් දිනය",
+  "SearchPublicPosts": "ප්‍රසිද්ධ පළකිරීම්"
 }

@@ -1045,5 +1045,8 @@
   "lng_settings_sensitive_title": "เนื้อหาที่ละเอียดอ่อน",
   "lng_sure_logout": "คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบ?",
   "lng_update_telegram": "อัปเดต Telegram",
-  "lng_username_link": "ลิงก์นี้ใช้เพื่อเปิดแชทกับคุณ:"
+  "lng_username_link": "ลิงก์นี้ใช้เพื่อเปิดแชทกับคุณ:",
+  "SessionPreview.Location": "ตำแหน่ง",
+  "ChatList.Mute": "ปิดเสียง",
+  "ChatList.Unmute": "เปิดเสียง"
 }

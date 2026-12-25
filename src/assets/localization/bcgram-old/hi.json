@@ -1041,5 +1041,11 @@
   "lng_settings_sensitive_title": "संवेदनशील सामग्री",
   "lng_sure_logout": "क्या आप वाकई लॉग आउट करना चाहते हैं?",
   "lng_update_telegram": "Telegram अपडेट करें",
-  "lng_username_link": "यह लिंक आपके साथ चैट खोलता है:"
+  "lng_username_link": "यह लिंक आपके साथ चैट खोलता है:",
+  "FilterChannels": "चैनल",
+  "FilterGroups": "ग्रुप",
+  "ChatList.Mute": "म्यूट करें",
+  "ChatList.Unmute": "अनम्यूट करें",
+  "ChatList.Search.NoResults": "कोई परिणाम नहीं",
+  "SearchPublicPosts": "सार्वजनिक पोस्ट"
 }

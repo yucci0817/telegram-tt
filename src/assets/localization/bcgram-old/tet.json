@@ -1036,5 +1036,10 @@
   "lng_settings_sensitive_title": "Konteúdu sensível",
   "lng_sure_logout": "Ita hakarak duni atu sai?",
   "lng_update_telegram": "Atualiza Telegram",
-  "lng_username_link": "Ligasaun atu loke chat ho ita:"
+  "lng_username_link": "Ligasaun atu loke chat ho ita:",
+  "FilterGroups": "Grupu",
+  "ChatList.Mute": "Tau silénsiu",
+  "ChatList.Unmute": "Hasai silénsiu",
+  "PrivacyBirthday": "Loron moris",
+  "SearchPublicPosts": "Publikasaun públiku"
 }

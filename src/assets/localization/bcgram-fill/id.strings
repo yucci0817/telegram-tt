@@ -1547,3 +1547,7 @@
 "SubtitleFrozenAccount" = "Ketuk untuk lihat rincian dan ajukan banding.";
 "ToDoListErrorChooseTasks" = "Mohon masukkan setidaknya satu tugas.";
 "ToDoListErrorChooseTitle" = "Mohon masukkan judul.";
+"FormatDateAtTime" = "{date} jam {time}";
+"Bot" = "bot";
+"BotRestart" = "Mulai Ulang Bot";
+"Edit" = "Edit";

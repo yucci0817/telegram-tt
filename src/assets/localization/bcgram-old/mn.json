@@ -1038,5 +1038,18 @@
   "lng_settings_sensitive_title": "Эмзэг агуулга",
   "lng_sure_logout": "Та гарахдаа итгэлтэй байна уу?",
   "lng_update_telegram": "Telegram шинэчлэх",
-  "lng_username_link": "Энэ холбоос тантай чат нээнэ:"
+  "lng_username_link": "Энэ холбоос тантай чат нээнэ:",
+  "FilterChannels": "Сувгууд",
+  "FilterGroups": "Бүлгүүд",
+  "ChatList.Mute": "Дууг хаах",
+  "ChatList.Unmute": "Дууг нээх",
+  "ChatList.Search.NoResults": "Илэрц олдсонгүй",
+  "Confirm": "Батлах",
+  "lng_context_forward_msg": "Цааш дамжуулах",
+  "lng_context_report_msg": "Мэдэгдэх",
+  "BlockContact": "Хэрэглэгчийг хаах",
+  "lng_new_contact_block": "Хэрэглэгчийг хориглох",
+  "ReportChat": "Мэдээлэх",
+  "ReportPeer.Report": "Мэдээлэх",
+  "SearchPublicPosts": "Нээлттэй нийтлэлүүд"
 }

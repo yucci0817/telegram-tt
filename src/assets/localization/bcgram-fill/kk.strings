@@ -38,3 +38,4 @@
 "PageContentUnsupported" = "Қолжетімсіз контент";
 "ToDoListErrorChooseTasks" = "Кем дегенде бір тапсырма енгізіңіз.";
 "ToDoListErrorChooseTitle" = "Атау енгізіңіз.";
+"FormatDateAtTime" = "{date} {time}";

@@ -1041,5 +1041,11 @@
   "lng_settings_sensitive_title": "အကဲဆတ်သော အကြောင်းအရာ",
   "lng_sure_logout": "သင် အကောင့်ထွက်လိုသည်မှာ သေချာပါသလား?",
   "lng_update_telegram": "Telegram ကို အပ်ဒိတ်လုပ်ရန်",
-  "lng_username_link": "ဤလင့်ခ်သည် သင်နှင့် ချတ်တစ်ခုကို ဖွင့်ပေးမည်-"
+  "lng_username_link": "ဤလင့်ခ်သည် သင်နှင့် ချတ်တစ်ခုကို ဖွင့်ပေးမည်-",
+  "FilterGroups": "ဂရုများ",
+  "ChatList.Unmute": "အသံပြန်ဖွင့်ရန်",
+  "ChatList.Search.NoResults": "ရလဒ် မရှိပါ",
+  "lng_context_report_msg": "တိုင်ကြားရန်",
+  "ReportChat": "Report တင်ရန်",
+  "ReportPeer.Report": "Report တင်ရန်"
 }

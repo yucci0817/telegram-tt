@@ -38,3 +38,4 @@
 "PageContentUnsupported" = "Konten tak disokong";
 "ToDoListErrorChooseTasks" = "Sila masukkan minimum satu tugas.";
 "ToDoListErrorChooseTitle" = "Sila masukkan tajuk";
+"FormatDateAtTime" = "{date} {time}";

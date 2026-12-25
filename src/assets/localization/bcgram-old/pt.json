@@ -1047,5 +1047,8 @@
   "lng_settings_sensitive_title": "Conteúdo sensível",
   "lng_sure_logout": "Tem a certeza de que pretende terminar sessão?",
   "lng_update_telegram": "Atualizar o Telegram",
-  "lng_username_link": "Esta ligação abre um chat consigo:"
+  "lng_username_link": "Esta ligação abre um chat consigo:",
+  "FilterGroups": "Grupos",
+  "ChatList.Unmute": "Reativar som",
+  "PrivacyBirthday": "Data de nascimento"
 }

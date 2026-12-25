@@ -37,3 +37,4 @@
 "PageContentUnsupported" = "不支援的內容";
 "ToDoListErrorChooseTasks" = "請輸入至少一項任務。";
 "ToDoListErrorChooseTitle" = "請輸入標題。";
+"FormatDateAtTime" = "{date}  {time}";

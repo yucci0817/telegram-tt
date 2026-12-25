@@ -1041,5 +1041,11 @@
   "lng_settings_sensitive_title": "संवेदनशील सामग्री",
   "lng_sure_logout": "के तपाईं निश्चित रूपमा लग आउट गर्न चाहनुहुन्छ?",
   "lng_update_telegram": "Telegram अपडेट गर्नुहोस्",
-  "lng_username_link": "यो लिङ्कले तपाईंसँगको च्याट खोल्छ:"
+  "lng_username_link": "यो लिङ्कले तपाईंसँगको च्याट खोल्छ:",
+  "PeerInfo.ReportProfilePhoto": "प्रोफाइल फोटो रिपोर्ट गर्नुहोस्",
+  "PeerInfo.ReportProfileVideo": "प्रोफाइल भिडियो रिपोर्ट गर्नुहोस्",
+  "SessionPreview.Location": "स्थान",
+  "ChatList.Mute": "म्युट गर्नुहोस्",
+  "ChatList.Unmute": "म्युट हटाउनुहोस्",
+  "ChatList.Search.NoResults": "कुनै नतिजा फेला परेन"
 }

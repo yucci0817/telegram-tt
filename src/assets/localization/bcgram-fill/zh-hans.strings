@@ -1453,3 +1453,4 @@
 "ActionSuggestedVideoTitle" = "推荐的视频";
 "ToDoListErrorChooseTasks" = "请输入至少一个任务。";
 "ToDoListErrorChooseTitle" = "请输入一个标题。";
+"FormatDateAtTime" = "{date} {time}";

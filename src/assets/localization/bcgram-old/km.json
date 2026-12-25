@@ -1042,5 +1042,10 @@
   "lng_settings_sensitive_title": "ខ្លឹមសាររសើប",
   "lng_sure_logout": "តើអ្នកពិតជាចង់ចាកចេញឬ?",
   "lng_update_telegram": "ធ្វើបច្ចុប្បន្នភាព Telegram",
-  "lng_username_link": "តំណនេះបើកការសន្ទនាជាមួយអ្នក៖"
+  "lng_username_link": "តំណនេះបើកការសន្ទនាជាមួយអ្នក៖",
+  "ChatList.Search.NoResults": "រកមិនឃើញលទ្ធផល",
+  "BlockContact": "ទប់ស្កាត់អ្នកប្រើប្រាស់",
+  "lng_new_contact_block": "រារាំងអ្នកប្រើប្រាស់",
+  "PrivacyBirthday": "ថ្ងៃកំណើត",
+  "SearchPublicPosts": "ការបង្ហោះសាធារណៈ"
 }

@@ -1044,5 +1044,9 @@
   "lng_settings_sensitive_title": "ເນື້ອຫາລະອຽດອ່ອນ",
   "lng_sure_logout": "ທ່ານແນ່ໃຈບໍ່ວ່າຕ້ອງການອອກຈາກລະບົບ?",
   "lng_update_telegram": "ອັບເດດ Telegram",
-  "lng_username_link": "ລິ້ງນີ້ຈະເປີດການສົນທະນາກັບທ່ານ:"
+  "lng_username_link": "ລິ້ງນີ້ຈະເປີດການສົນທະນາກັບທ່ານ:",
+  "FilterChannels": "ຊ່ອງຕ່າງໆ",
+  "ChatList.Mute": "ປິດສຽງແຈ້ງເຕືອນ",
+  "ChatList.Unmute": "ເປີດສຽງແຈ້ງເຕືອນ",
+  "SearchPublicPosts": "ໂພສສາທາລະນະ"
 }

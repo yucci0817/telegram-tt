@@ -37,3 +37,5 @@
 "ActionSuggestedVideoTitle" = "제안된 영상";
 "ToDoListErrorChooseTasks" = "작업을 하나 이상 입력하세요.";
 "ToDoListErrorChooseTitle" = "제목을 입력하세요.";
+"FormatDateAtTime" = "{date} {time}";
+"PageContentUnsupported" = "지원되지 않는 콘텐츠";

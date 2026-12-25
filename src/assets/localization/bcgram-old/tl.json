@@ -1053,5 +1053,6 @@
   "lng_settings_sensitive_title": "Sensitibong content",
   "lng_sure_logout": "Sigurado ka bang gusto mong mag-log out?",
   "lng_update_telegram": "I-update ang Telegram",
-  "lng_username_link": "Binubuksan ng link na ito ang isang chat sa iyo:"
+  "lng_username_link": "Binubuksan ng link na ito ang isang chat sa iyo:",
+  "ChatList.Search.NoResults": "Walang Resulta"
 }

@@ -1044,5 +1044,12 @@
   "lng_settings_sensitive_title": "সংবেদনশীল বিষয়বস্তু",
   "lng_sure_logout": "আপনি কি নিশ্চিত যে আপনি লগ আউট করতে চান?",
   "lng_update_telegram": "টেলিগ্রাম আপডেট করুন",
-  "lng_username_link": "এই লিংকটি আপনার সাথে চ্যাট চালু করবে:"
+  "lng_username_link": "এই লিংকটি আপনার সাথে চ্যাট চালু করবে:",
+  "FilterChannels": "চ্যানেলসমূহ",
+  "FilterGroups": "গ্রুপসমূহ",
+  "SessionPreview.Location": "অবস্থান",
+  "ChatList.Mute": "মিউট করুন",
+  "ChatList.Unmute": "আনমিউট করুন",
+  "ChatList.Search.NoResults": "কোনো ফলাফল পাওয়া যায়নি",
+  "lng_forum_topic_delete": "মুছুন"
 }
