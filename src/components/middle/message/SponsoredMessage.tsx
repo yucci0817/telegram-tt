@@ -25,6 +25,7 @@ import { preventMessageInputBlur } from '../helpers/preventMessageInputBlur';
 
 import useContextMenuHandlers from '../../../hooks/useContextMenuHandlers';
 import { type ObserveFn, useIntersectionObserver } from '../../../hooks/useIntersectionObserver';
+import useLang from '../../../hooks/useLang';
 import useLastCallback from '../../../hooks/useLastCallback';
 import useOldLang from '../../../hooks/useOldLang';
 
@@ -78,6 +79,7 @@ const SponsoredMessage = ({
   } = getActions();
 
   const lang = useOldLang();
+  const newLang = useLang();
   const contentRef = useRef<HTMLDivElement>();
   const ref = useRef<HTMLDivElement>();
   const shouldObserve = Boolean(message);
@@ -266,7 +268,7 @@ const SponsoredMessage = ({
                   round
                   iconName="more"
                   iconClassName="sponsored-action-icon"
-                  ariaLabel={lang('More')}
+                  ariaLabel={newLang('AccDescrMoreOptions')}
                   onClick={handleContextMenu}
                   onContextMenu={handleContextMenu}
                 />

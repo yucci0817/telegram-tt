@@ -9,6 +9,7 @@ import type { IAnchorPosition } from '../../../../types';
 import { SUPPORTED_TRANSLATION_LANGUAGES } from '../../../../config';
 import { compareAiTones, getInputTone } from '../../../../util/aiComposeTones';
 import buildClassName from '../../../../util/buildClassName';
+import { getSafeLanguageDisplayName } from '../../../../util/localization/intlDisplay';
 import { MEMO_EMPTY_ARRAY } from '../../../../util/memo';
 import { renderTextWithEntities } from '../../../common/helpers/renderTextWithEntities';
 
@@ -69,11 +70,10 @@ const AiTextTranslateEditor = ({
   const detectedLanguage = useTextLanguage(text?.text);
   const hasError = Boolean(error);
 
-  const currentLanguageCode = lang.code;
+  const currentLanguageCode = lang.rawCode;
 
   const languages = useMemo(() => SUPPORTED_TRANSLATION_LANGUAGES.map((langCode: string) => {
-    const displayNames = new Intl.DisplayNames([currentLanguageCode], { type: 'language' });
-    const displayName = displayNames.of(langCode) || langCode;
+    const displayName = getSafeLanguageDisplayName(langCode, currentLanguageCode);
 
     return {
       langCode,
@@ -83,14 +83,12 @@ const AiTextTranslateEditor = ({
 
   const detectedLanguageName = useMemo(() => {
     if (!detectedLanguage) return undefined;
-    const displayNames = new Intl.DisplayNames([currentLanguageCode], { type: 'language' });
-    return displayNames.of(detectedLanguage);
+    return getSafeLanguageDisplayName(detectedLanguage, currentLanguageCode);
   }, [detectedLanguage, currentLanguageCode]);
 
   const selectedLanguageName = useMemo(() => {
     if (!selectedLanguage) return undefined;
-    const displayNames = new Intl.DisplayNames([currentLanguageCode], { type: 'language' });
-    return displayNames.of(selectedLanguage);
+    return getSafeLanguageDisplayName(selectedLanguage, currentLanguageCode);
   }, [selectedLanguage, currentLanguageCode]);
 
   const handleLanguageSelect = useLastCallback((langCode: string) => {

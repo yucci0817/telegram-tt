@@ -38,6 +38,7 @@ import { ARE_CALLS_SUPPORTED, IS_APP } from '../../util/browser/windowEnvironmen
 import { formatCountdown } from '../../util/dates/oldDateFormat';
 import { isUserId } from '../../util/entities/ids';
 import focusNoScroll from '../../util/focusNoScroll';
+import { getSafeLanguageDisplayName } from '../../util/localization/intlDisplay';
 
 import { useHotkeys } from '../../hooks/useHotkeys';
 import useLang from '../../hooks/useLang';
@@ -233,8 +234,7 @@ const HeaderActions: FC<OwnProps & StateProps> = ({
       return oldLang(langKey, name);
     }
 
-    const translatedNames = new Intl.DisplayNames([language], { type: 'language' });
-    const translatedName = translatedNames.of(langCode)!;
+    const translatedName = getSafeLanguageDisplayName(langCode, language);
     return oldLang(`${langKey}Other`, translatedName);
   }, [language, oldLang]);
 

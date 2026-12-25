@@ -11,6 +11,7 @@ import { SettingsScreens } from '../../../types';
 import { selectIsCurrentUserPremium } from '../../../global/selectors';
 import { selectSharedSettings } from '../../../global/selectors/sharedState';
 import { IS_TRANSLATION_SUPPORTED } from '../../../util/browser/windowEnvironment';
+import { getSafeLanguageDisplayName } from '../../../util/localization/intlDisplay';
 import { oldSetLanguage } from '../../../util/oldLangProvider';
 
 import useFlag from '../../../hooks/useFlag';
@@ -120,8 +121,7 @@ const SettingsLanguage: FC<OwnProps & StateProps> = ({
     }
 
     if (doNotTranslate.length === 1) {
-      const originalNames = new Intl.DisplayNames([language], { type: 'language' });
-      return originalNames.of(doNotTranslate[0])!;
+      return getSafeLanguageDisplayName(doNotTranslate[0], language);
     }
 
     return lang('Languages', doNotTranslate.length);

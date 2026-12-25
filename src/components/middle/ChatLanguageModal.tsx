@@ -15,6 +15,7 @@ import {
   selectTabState,
 } from '../../global/selectors';
 import buildClassName from '../../util/buildClassName';
+import { getSafeLanguageDisplayName, getSafeLanguageNativeName } from '../../util/localization/intlDisplay';
 import renderText from '../common/helpers/renderText';
 
 import useLastCallback from '../../hooks/useLastCallback';
@@ -80,11 +81,8 @@ const ChatLanguageModal: FC<OwnProps & StateProps> = ({
   });
 
   const translateLanguages = useMemo(() => SUPPORTED_TRANSLATION_LANGUAGES.map((langCode: string) => {
-    const translatedNames = new Intl.DisplayNames([currentLanguageCode], { type: 'language' });
-    const translatedName = translatedNames.of(langCode)!;
-
-    const originalNames = new Intl.DisplayNames([langCode], { type: 'language' });
-    const originalName = originalNames.of(langCode)!;
+    const translatedName = getSafeLanguageDisplayName(langCode, currentLanguageCode);
+    const originalName = getSafeLanguageNativeName(langCode);
 
     return {
       langCode,

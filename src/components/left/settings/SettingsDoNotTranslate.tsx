@@ -7,6 +7,7 @@ import type { AccountSettings } from '../../../types';
 
 import { SUPPORTED_TRANSLATION_LANGUAGES } from '../../../config';
 import buildClassName from '../../../util/buildClassName';
+import { getSafeLanguageDisplayName, getSafeLanguageNativeName } from '../../../util/localization/intlDisplay';
 
 import useHistoryBack from '../../../hooks/useHistoryBack';
 import useLang from '../../../hooks/useLang';
@@ -33,16 +34,13 @@ const SettingsDoNotTranslate = ({
   const { setSettingOption } = getActions();
 
   const lang = useLang();
-  const language = lang.code;
+  const language = lang.rawCode;
   const [searchQuery, setSearchQuery] = useState<string>('');
 
   const displayedOptionList: ItemPickerOption[] = useMemo(() => {
-    const translatedNames = new Intl.DisplayNames([language], { type: 'language' });
     const options = SUPPORTED_TRANSLATION_LANGUAGES.map((langCode: string) => {
-      const translatedName = translatedNames.of(langCode);
-
-      const originalName = new Intl.DisplayNames([langCode], { type: 'language' })
-        .of(langCode);
+      const translatedName = getSafeLanguageDisplayName(langCode, language);
+      const originalName = getSafeLanguageNativeName(langCode);
 
       if (!translatedName || !originalName) {
         return undefined;

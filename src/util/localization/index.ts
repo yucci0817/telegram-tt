@@ -37,6 +37,7 @@ import { omit, unique } from '../iteratees';
 import { replaceInStringsWithTeact } from '../replaceWithTeact';
 import { fastRaf } from '../schedulers';
 import { resetDateFormatCache } from './dateFormat';
+import { createSafeDisplayNames, shouldUseBasicListFormat } from './intlDisplay';
 
 import Deferred from '../Deferred';
 import LimitedMap from '../primitives/LimitedMap';
@@ -188,18 +189,22 @@ function updateDocumentLanguage(newLang: ApiLanguage) {
 function createFormatters() {
   if (!language) return;
   const intlLocale = getIntlLocale();
+  const rawLangCode = language.langCode || FORMATTERS_FALLBACK_LANG;
   const listFormatFallback = getBasicListFormat();
 
   function createListFormat(lang: string, type: 'conjunction' | 'disjunction') {
-    return IS_INTL_LIST_FORMAT_SUPPORTED ? new Intl.ListFormat(lang, { type }) : listFormatFallback;
+    if (!IS_INTL_LIST_FORMAT_SUPPORTED || shouldUseBasicListFormat(lang)) {
+      return listFormatFallback;
+    }
+    return new Intl.ListFormat(lang, { type });
   }
 
   try {
     formatters = {
       pluralRules: new Intl.PluralRules(intlLocale),
-      region: new Intl.DisplayNames(intlLocale, { type: 'region' }),
-      conjunction: createListFormat(intlLocale, 'conjunction'),
-      disjunction: createListFormat(intlLocale, 'disjunction'),
+      region: createSafeDisplayNames(rawLangCode, 'region'),
+      conjunction: createListFormat(rawLangCode, 'conjunction'),
+      disjunction: createListFormat(rawLangCode, 'disjunction'),
       number: new Intl.NumberFormat(intlLocale),
       preciseNumber: new Intl.NumberFormat(intlLocale, {
         minimumFractionDigits: 0,
@@ -211,7 +216,7 @@ function createFormatters() {
     console.warn('Failed to create formatters:', e);
     formatters = {
       pluralRules: new Intl.PluralRules(FORMATTERS_FALLBACK_LANG),
-      region: new Intl.DisplayNames(FORMATTERS_FALLBACK_LANG, { type: 'region' }),
+      region: createSafeDisplayNames(FORMATTERS_FALLBACK_LANG, 'region'),
       conjunction: createListFormat(FORMATTERS_FALLBACK_LANG, 'conjunction'),
       disjunction: createListFormat(FORMATTERS_FALLBACK_LANG, 'disjunction'),
       number: new Intl.NumberFormat(FORMATTERS_FALLBACK_LANG),
