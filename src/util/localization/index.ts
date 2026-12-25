@@ -188,12 +188,12 @@ function updateDocumentLanguage(newLang: ApiLanguage) {
 
 function createFormatters() {
   if (!language) return;
-  const intlLocale = getIntlLocale();
+  const intlLocale = getIntlLocale().replace(/-raw$/i, '') || FORMATTERS_FALLBACK_LANG;
   const rawLangCode = language.langCode || FORMATTERS_FALLBACK_LANG;
   const listFormatFallback = getBasicListFormat();
 
-  function createListFormat(lang: string, type: 'conjunction' | 'disjunction') {
-    if (!IS_INTL_LIST_FORMAT_SUPPORTED || shouldUseBasicListFormat(lang)) {
+  function createListFormat(lang: string, type: 'conjunction' | 'disjunction', checkLang = lang) {
+    if (!IS_INTL_LIST_FORMAT_SUPPORTED || shouldUseBasicListFormat(checkLang)) {
       return listFormatFallback;
     }
     return new Intl.ListFormat(lang, { type });
@@ -202,9 +202,9 @@ function createFormatters() {
   try {
     formatters = {
       pluralRules: new Intl.PluralRules(intlLocale),
-      region: createSafeDisplayNames(rawLangCode, 'region'),
-      conjunction: createListFormat(rawLangCode, 'conjunction'),
-      disjunction: createListFormat(rawLangCode, 'disjunction'),
+      region: createSafeDisplayNames({ code: intlLocale, rawCode: rawLangCode }, 'region'),
+      conjunction: createListFormat(intlLocale, 'conjunction', rawLangCode),
+      disjunction: createListFormat(intlLocale, 'disjunction', rawLangCode),
       number: new Intl.NumberFormat(intlLocale),
       preciseNumber: new Intl.NumberFormat(intlLocale, {
         minimumFractionDigits: 0,

@@ -38,7 +38,13 @@ export function getSafeIntlDisplayLocale(lang: string | { code?: string; rawCode
   const rawCode = typeof lang === 'string'
     ? lang
     : (lang.rawCode || lang.code || FALLBACK_INTL_LOCALE);
-  return isUnsupportedIntlDisplayLanguage(rawCode) ? FALLBACK_INTL_LOCALE : rawCode;
+  if (isUnsupportedIntlDisplayLanguage(rawCode)) {
+    return FALLBACK_INTL_LOCALE;
+  }
+  const preferred = typeof lang === 'string'
+    ? lang
+    : (lang.code || rawCode);
+  return preferred.replace(/-raw$/i, '') || FALLBACK_INTL_LOCALE;
 }
 
 export function createSafeDisplayNames(
