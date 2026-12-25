@@ -40,3 +40,12 @@
 "PageContentUnsupported" = "Контент не поддерживается";
 "ToDoListErrorChooseTasks" = "Добавьте хотя бы одну задачу.";
 "ToDoListErrorChooseTitle" = "Укажите название.";
+"VideoUnsupportedDesktop" = "Это видео невозможно воспроизвести в вашем браузере.";
+"VideoUnsupportedMobile" = "Это видео невозможно воспроизвести на этом устройстве.";
+"BotUsers_other" = "{count} пользователей в месяц";
+"AriaToDoCancel" = "Отменить создание чек-листа";
+"ActionSuggestedVideoText" = "Использовать это фото для профиля?";
+"SettingsSendPlusEnterDescription" = "Нажмите Enter для новой строки";
+"SettingsSendEnterDescription" = "Нажмите Shift + Enter для новой строки";
+"FilterByUser" = "Фильтр по участнику";
+"BotUsers_one" = "{count} пользователь в месяц";

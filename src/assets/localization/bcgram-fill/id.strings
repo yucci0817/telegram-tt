@@ -1551,3 +1551,13 @@
 "Bot" = "bot";
 "BotRestart" = "Mulai Ulang Bot";
 "Edit" = "Edit";
+"VideoUnsupportedDesktop" = "Video ini tidak dapat diputar di browser Anda.";
+"VideoUnsupportedMobile" = "Video ini tidak dapat diputar di perangkat ini.";
+"BotUsers_one" = "{count} pengguna bulanan";
+"AriaToDoCancel" = "Batalkan pembuatan daftar periksa";
+"ActionSuggestedVideoText" = "Apakah Anda ingin menggunakan foto ini untuk profil Anda?";
+"SettingsSendPlusEnterDescription" = "Tekan Enter untuk baris baru";
+"SettingsSendEnterDescription" = "Tekan Shift + Enter untuk baris baru";
+"RichEditorFormula" = "Persamaan";
+"FilterByUser" = "Saring berdasarkan pengguna";
+"BotUsers_other" = "{count} pengguna bulanan";

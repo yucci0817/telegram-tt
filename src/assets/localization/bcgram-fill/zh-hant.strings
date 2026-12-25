@@ -38,3 +38,13 @@
 "ToDoListErrorChooseTasks" = "請輸入至少一項任務。";
 "ToDoListErrorChooseTitle" = "請輸入標題。";
 "FormatDateAtTime" = "{date}  {time}";
+"VideoUnsupportedDesktop" = "此影片無法在您的瀏覽器中播放。";
+"VideoUnsupportedMobile" = "此影片無法在此裝置上播放。";
+"BotUsers_one" = "{count} 位每月使用者";
+"AriaToDoCancel" = "取消建立檢查清單";
+"ActionSuggestedVideoText" = "要將這張照片用於您的個人檔案嗎？";
+"SettingsSendPlusEnterDescription" = "按 Enter 換行";
+"SettingsSendEnterDescription" = "按 Shift + Enter 換行";
+"ActionSuggestedVideoTitle" = "建議的影片";
+"FilterByUser" = "依用戶篩選";
+"BotUsers_other" = "月活躍用戶 {count} 人";

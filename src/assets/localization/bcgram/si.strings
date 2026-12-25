@@ -3230,3 +3230,8 @@
 "PermissionNoLocationPosition" = "Telegram හට ඔබේ ස්ථාන තොරතුරු වෙත ප්‍රවේශය අවශ්‍යයි.";
 "LaunchSvgWarning" = "මෙම ගොනුව විවෘත කිරීමෙන් එහි නිර්මාතෘට ඔබේ IP ලිපිනය දැනගත හැකි විය හැක. ඉදිරියට යන්නද?";
 "LaunchExeDontAsk" = "මින්පසු නැවත විමසන්න එපා";
+"FilterByUser" = "පරිශීලකයා අනුව පෙරන්න";
+"VideoUnsupportedDesktop" = "මෙම වීඩියෝව ඔබගේ බ්‍රව්සරයේ වාදනය කළ නොහැක.";
+"VideoUnsupportedMobile" = "මෙම වීඩියෝව මෙම උපාංගයේ වාදනය කළ නොහැක.";
+"BotUsers_one" = "මාසික පරිශීලක {count}";
+"BotUsers_other" = "මාසික පරිශීලකයින් {count}";

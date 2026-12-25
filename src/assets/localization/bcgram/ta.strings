@@ -3230,3 +3230,8 @@
 "PermissionNoLocationPosition" = "உங்கள் இருப்பிடத்தை அணுக Telegram-க்கு அனுமதி தேவை.";
 "LaunchSvgWarning" = "இந்தக் கோப்பைத் திறப்பது, அதை உருவாக்கியவருக்கு உங்கள் IP முகவரியை வெளிப்படுத்தக்கூடும். தொடரவா?";
 "LaunchExeDontAsk" = "இனி என்னிடம் கேட்க வேண்டாம்";
+"VideoUnsupportedDesktop" = "இந்த வீடியோவை உங்கள் உலாவியில் இயக்க முடியாது.";
+"VideoUnsupportedMobile" = "இந்த வீடியோவை இந்தச் சாதனத்தில் இயக்க முடியாது.";
+"FilterByUser" = "பயனரால் வடிகட்டு";
+"BotUsers_one" = "{count} மாதாந்திரப் பயனர்";
+"BotUsers_other" = "{count} மாதாந்திரப் பயனர்கள்";

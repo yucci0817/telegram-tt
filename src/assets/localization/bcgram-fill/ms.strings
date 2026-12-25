@@ -39,3 +39,12 @@
 "ToDoListErrorChooseTasks" = "Sila masukkan minimum satu tugas.";
 "ToDoListErrorChooseTitle" = "Sila masukkan tajuk";
 "FormatDateAtTime" = "{date} {time}";
+"VideoUnsupportedDesktop" = "Video ini tidak dapat dimainkan dalam pelayar anda.";
+"VideoUnsupportedMobile" = "Video ini tidak dapat dimainkan pada peranti ini.";
+"BotUsers_one" = "{count} pengguna bulanan";
+"AriaToDoCancel" = "Batalkan penciptaan senarai semak";
+"ActionSuggestedVideoText" = "Adakah anda mahu menggunakan foto ini untuk profil anda?";
+"SettingsSendPlusEnterDescription" = "Tekan Enter untuk baris baharu";
+"SettingsSendEnterDescription" = "Tekan Shift + Enter untuk baris baharu";
+"FilterByUser" = "Tapis ikut pengguna";
+"BotUsers_other" = "{count} pengguna bulanan";

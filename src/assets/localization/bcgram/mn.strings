@@ -3230,3 +3230,8 @@
 "PermissionNoLocationPosition" = "Telegram-д таны байршилд хандах шаардлагатай.";
 "LaunchSvgWarning" = "Энэ файлыг нээвэл үүсгэгч нь таны IP хаягийг мэдэх эрсдэлтэй. Үргэлжлүүлэх үү?";
 "LaunchExeDontAsk" = "Дахин бүү асуу";
+"FilterByUser" = "Хэрэглэгчээр шүүх";
+"VideoUnsupportedDesktop" = "Энэ видеог таны хөтөч дээр тоглуулах боломжгүй.";
+"VideoUnsupportedMobile" = "Энэ видеог энэ төхөөрөмж дээр тоглуулах боломжгүй.";
+"BotUsers_one" = "Сарын {count} хэрэглэгч";
+"BotUsers_other" = "Сарын {count} хэрэглэгч";

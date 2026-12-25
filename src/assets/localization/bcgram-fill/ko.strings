@@ -39,3 +39,12 @@
 "ToDoListErrorChooseTitle" = "제목을 입력하세요.";
 "FormatDateAtTime" = "{date} {time}";
 "PageContentUnsupported" = "지원되지 않는 콘텐츠";
+"VideoUnsupportedDesktop" = "이 동영상은 브라우저에서 재생할 수 없습니다.";
+"VideoUnsupportedMobile" = "이 동영상은 이 기기에서 재생할 수 없습니다.";
+"BotUsers_one" = "월간 사용자 {count}명";
+"AriaToDoCancel" = "체크리스트 만들기 취소";
+"ActionSuggestedVideoText" = "이 사진을 프로필에 사용하시겠습니까?";
+"SettingsSendPlusEnterDescription" = "Enter로 줄바꿈";
+"SettingsSendEnterDescription" = "Shift + Enter로 줄바꿈";
+"FilterByUser" = "사용자로 필터링";
+"BotUsers_other" = "월간 사용자 {count}명";

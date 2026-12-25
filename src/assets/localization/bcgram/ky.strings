@@ -3230,3 +3230,8 @@
 "PermissionNoLocationPosition" = "Telegram жайгашкан жериңизге мүмкүнчүлүк алышы керек.";
 "LaunchSvgWarning" = "Бул файлды ачуу IP дарегиңизди анын түзүүчүсүнө көрсөтүп коюшу мүмкүн. Улантасызбы?";
 "LaunchExeDontAsk" = "Мындан ары сурабоо";
+"FilterByUser" = "Колдонуучу боюнча чыпкалоо";
+"VideoUnsupportedDesktop" = "Бул видеону браузериңизде ойнотууга болбойт.";
+"VideoUnsupportedMobile" = "Бул видеону бул түзмөктө ойнотууга болбойт.";
+"BotUsers_one" = "Айына {count} колдонуучу";
+"BotUsers_other" = "Айына {count} колдонуучу";

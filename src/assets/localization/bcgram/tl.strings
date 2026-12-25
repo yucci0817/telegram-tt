@@ -3230,3 +3230,8 @@
 "PermissionNoLocationPosition" = "Kailangan ng Telegram ng access sa iyong lokasyon.";
 "LaunchSvgWarning" = "Kapag binuksan ang file na ito, maaaring malaman ng gumawa nito ang iyong IP address. Magpatuloy?";
 "LaunchExeDontAsk" = "Huwag nang itanong muli";
+"FilterByUser" = "I-filter ayon sa user";
+"VideoUnsupportedDesktop" = "Hindi mapatugtog ang video na ito sa iyong browser.";
+"VideoUnsupportedMobile" = "Hindi mapatugtog ang video na ito sa device na ito.";
+"BotUsers_one" = "{count} buwanang user";
+"BotUsers_other" = "{count} buwanang user";

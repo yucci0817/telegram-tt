@@ -3230,3 +3230,8 @@
 "PermissionNoLocationPosition" = "Telegram-এর আপনার লোকেশনে অ্যাক্সেস প্রয়োজন।";
 "LaunchSvgWarning" = "এই ফাইলটি খুললে নির্মাতা আপনার IP ঠিকানা জানতে পারেন। চালিয়ে যেতে চান?";
 "LaunchExeDontAsk" = "আর জিজ্ঞাসা করবেন না";
+"FilterByUser" = "ব্যবহারকারী অনুযায়ী ফিল্টার করুন";
+"VideoUnsupportedDesktop" = "এই ভিডিওটি আপনার ব্রাউজারে চালানো যাবে না।";
+"VideoUnsupportedMobile" = "এই ভিডিওটি এই ডিভাইসে চালানো যাবে না।";
+"BotUsers_one" = "{count} জন মাসিক ব্যবহারকারী";
+"BotUsers_other" = "{count} জন মাসিক ব্যবহারকারী";

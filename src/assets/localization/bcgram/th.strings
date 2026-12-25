@@ -3230,3 +3230,8 @@
 "PermissionNoLocationPosition" = "Telegram ต้องเข้าถึงตำแหน่งที่ตั้งของคุณ";
 "LaunchSvgWarning" = "การเปิดไฟล์นี้อาจทำให้ผู้สร้างไฟล์ทราบที่อยู่ IP ของคุณได้ ต้องการดำเนินการต่อใช่ไหม";
 "LaunchExeDontAsk" = "ไม่ต้องถามอีก";
+"FilterByUser" = "กรองตามผู้ใช้";
+"VideoUnsupportedDesktop" = "ไม่สามารถเล่นวิดีโอนี้ในเบราว์เซอร์ของคุณได้";
+"VideoUnsupportedMobile" = "ไม่สามารถเล่นวิดีโอนี้บนอุปกรณ์นี้ได้";
+"BotUsers_one" = "ผู้ใช้รายเดือน {count} คน";
+"BotUsers_other" = "ผู้ใช้รายเดือน {count} คน";

@@ -39,3 +39,14 @@
 "ToDoListErrorChooseTasks" = "Кем дегенде бір тапсырма енгізіңіз.";
 "ToDoListErrorChooseTitle" = "Атау енгізіңіз.";
 "FormatDateAtTime" = "{date} {time}";
+"VideoUnsupportedDesktop" = "Бұл бейнені браузеріңізде ойнату мүмкін емес.";
+"VideoUnsupportedMobile" = "Бұл бейнені осы құрылғыда ойнату мүмкін емес.";
+"AriaToDoCancel" = "Тексеру тізімін жасаудан бас тарту";
+"ActionSuggestedVideoText" = "Бұл фотосуретті профиліңізге қолданғыңыз келе ме?";
+"SettingsSendPlusEnterDescription" = "Жаңа жол үшін Enter пернесін басыңыз";
+"SettingsSendEnterDescription" = "Жаңа жол үшін Shift + Enter пернелерін басыңыз";
+"AiMessageEditorFrom" = "Қай тілден";
+"AiMessageEditorTo" = "Қай тілге";
+"FilterByUser" = "Қолданушы сүзгісі";
+"BotUsers_one" = "Айына {count} қолданушы";
+"BotUsers_other" = "Айына {count} қолданушы";

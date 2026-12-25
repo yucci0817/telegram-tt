@@ -1454,3 +1454,13 @@
 "ToDoListErrorChooseTasks" = "请输入至少一个任务。";
 "ToDoListErrorChooseTitle" = "请输入一个标题。";
 "FormatDateAtTime" = "{date} {time}";
+"VideoUnsupportedDesktop" = "无法在浏览器中播放此视频。";
+"VideoUnsupportedMobile" = "无法在此设备上播放此视频。";
+"BotUsers_one" = "{count} 位月活跃用户";
+"AriaToDoCancel" = "取消创建清单";
+"ActionSuggestedVideoText" = "是否将此照片用作个人资料照片？";
+"SettingsSendPlusEnterDescription" = "按 Enter 换行";
+"SettingsSendEnterDescription" = "按 Shift + Enter 换行";
+"RichEditorFormula" = "公式";
+"FilterByUser" = "依据用户进行筛选";
+"BotUsers_other" = "{count} 名每月活跃用户";
