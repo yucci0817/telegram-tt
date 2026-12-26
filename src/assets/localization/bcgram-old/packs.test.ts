@@ -11,13 +11,21 @@ const LANGUAGES = [
 ];
 // The same expression the old provider splits a template by
 const SUBSTITUTION_REGEX = /%\d?\$?[sdf@]/g;
+const NUMBERED_CHECK_KEYS = new Set(['Of', 'formatDateAtTime']);
+const ONE_NO_TOKEN_KEYS = new Set([
+  'LastSeen.MinutesAgo',
+  'LiveLocationUpdated.MinutesAgo',
+  'PeerInfo.AllowedReactions.MaxCountValue',
+  'StickerPack.StickerCount',
+  'Time.MinutesAgo',
+]);
 
 const keys: Record<string, { plural: boolean; tokens: string[] }> = KEYS;
 
 describe('bundled strings of the old provider', () => {
   it('exist for exactly the languages that need them', () => {
     expect(Object.keys(PACKS).sort()).toEqual(LANGUAGES.map((code) => `./${code}.json`).sort());
-    expect(Object.keys(keys)).toHaveLength(1038);
+    expect(Object.keys(keys)).toHaveLength(1156);
   });
 
   it.each(LANGUAGES)('%s holds only known keys, with the expected placeholders in order', (code) => {
@@ -30,10 +38,17 @@ describe('bundled strings of the old provider', () => {
         return;
       }
 
-      Object.values(typeof value === 'string' ? { value } : value!).forEach((text: string) => {
+      Object.entries(typeof value === 'string' ? { value } : value!).forEach(([form, text]: [string, string]) => {
+        if (key === 'lng_credits_box_out_about') {
+          if (!text.trim() || /\\/.test(text) || (text.match(/\{link\}/g) || []).length !== 1) {
+            wrong.push(key);
+          }
+          return;
+        }
         const found = text.match(SUBSTITUTION_REGEX) || [];
-        if (key === 'Of') found.sort(); // The provider reads its placeholders by number
-        if (!text.trim() || /\{\w+\}|\\/.test(text) || found.join() !== expected.tokens.join()) {
+        if (NUMBERED_CHECK_KEYS.has(key)) found.sort(); // The provider reads its placeholders by number
+        const allowNoTokenOne = expected.plural && form === 'oneValue' && ONE_NO_TOKEN_KEYS.has(key) && found.length === 0;
+        if (!text.trim() || /\{\w+\}|\\/.test(text) || (!allowNoTokenOne && found.join() !== expected.tokens.join())) {
           wrong.push(key);
         }
       });

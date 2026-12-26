@@ -283,8 +283,8 @@ const StarsTransactionModal: FC<OwnProps & StateProps> = ({
     }
 
     if (giveawayMessageLink && transaction.amount.currency === STARS_CURRENCY_CODE) {
-      tableData.push([oldLang('BoostReason'), <SafeLink url={giveawayMessageLink} text={oldLang('Giveaway')} />]);
-      tableData.push([oldLang('Gift'), oldLang('Stars', transaction.amount, 'i')]);
+      tableData.push([oldLang('BoostReason'), <SafeLink url={giveawayMessageLink} text={lang('AttachGiveaway')} />]);
+      tableData.push([lang('GiftInfoTitle'), oldLang('Stars', transaction.amount, 'i')]);
     }
 
     if (transaction.id) {

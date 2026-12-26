@@ -11,6 +11,7 @@ import { LOCAL_TGS_URLS } from '../common/helpers/animatedAssets';
 
 import useTimeout from '../../hooks/schedulers/useTimeout';
 import useFlag from '../../hooks/useFlag';
+import useLang from '../../hooks/useLang';
 import useOldLang from '../../hooks/useOldLang';
 import useShowTransitionDeprecated from '../../hooks/useShowTransitionDeprecated';
 
@@ -52,6 +53,7 @@ const LockScreen: FC<OwnProps & StateProps> = ({
   } = passcodeSettings;
 
   const lang = useOldLang();
+  const newLang = useLang();
   const [validationError, setValidationError] = useState<string>('');
   const [shouldShowPasscode, setShouldShowPasscode] = useState(false);
   const [isSignOutDialogOpen, openSignOutConfirmation, closeSignOutConfirmation] = useFlag(false);
@@ -102,7 +104,7 @@ const LockScreen: FC<OwnProps & StateProps> = ({
     return (
       <div className={styles.help}>
         <p>
-          <Link onClick={openSignOutConfirmation}>Log out</Link>
+          <Link onClick={openSignOutConfirmation}>{newLang('AccountSettingsLogout')}</Link>
           {' '}
           if you don&apos;t remember your passcode.
         </p>

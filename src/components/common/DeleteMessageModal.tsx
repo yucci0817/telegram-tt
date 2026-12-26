@@ -546,10 +546,10 @@ const DeleteMessageModal: FC<OwnProps & StateProps> = ({
                 ? lang('AreYouSureDeleteFewMessages') : lang('AreYouSureDeleteSingleMessage')}
             </p>
             {willDeleteForCurrentUserOnly && (
-              <p>{oldLang('lng_delete_for_me_chat_hint', 1, 'i')}</p>
+              <p>{lang('DeleteForMeChatHint', undefined, { pluralValue: messageIds?.length || 1 })}</p>
             )}
             {willDeleteForAll && (
-              <p>{oldLang('lng_delete_for_everyone_hint', 1, 'i')}</p>
+              <p>{lang('DeleteForEveryoneHint', undefined, { pluralValue: messageIds?.length || 1 })}</p>
             )}
           </>
         )}

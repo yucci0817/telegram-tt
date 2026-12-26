@@ -2346,7 +2346,7 @@ const Composer = ({
       sendButtonAriaLabel = lang('Forward');
       break;
     case MainButtonState.Edit:
-      sendButtonAriaLabel = oldLang('Save edited message');
+      sendButtonAriaLabel = lang('EditMessageAriaLabel');
       break;
     case MainButtonState.Record:
       if (!canAttachMedia) {

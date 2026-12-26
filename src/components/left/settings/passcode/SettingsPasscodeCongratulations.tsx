@@ -5,6 +5,7 @@ import { STICKER_SIZE_PASSCODE } from '../../../../config';
 import { LOCAL_TGS_URLS } from '../../../common/helpers/animatedAssets';
 
 import useHistoryBack from '../../../../hooks/useHistoryBack';
+import useLang from '../../../../hooks/useLang';
 import useOldLang from '../../../../hooks/useOldLang';
 
 import AnimatedIcon from '../../../common/AnimatedIcon';
@@ -19,6 +20,7 @@ const SettingsPasscodeCongratulations: FC<OwnProps> = ({
   isActive, onReset,
 }) => {
   const lang = useOldLang();
+  const newLang = useLang();
 
   const fullReset = useCallback(() => {
     onReset(true);
@@ -36,7 +38,7 @@ const SettingsPasscodeCongratulations: FC<OwnProps> = ({
         />
 
         <p className="settings-item-description mb-3" dir="auto">
-          Congratulations!
+          {newLang('ActionGiveawayResultTitle')}
         </p>
         <p className="settings-item-description mb-3" dir="auto">
           Now you can lock the app with a passcode so that others can&apos;t open it.

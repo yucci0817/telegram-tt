@@ -15,6 +15,7 @@ import { resolveTransitionName } from '../../../util/resolveTransitionName.ts';
 import { formatInteger } from '../../../util/textFormat';
 import { getBoostProgressInfo } from '../../common/helpers/boostInfo';
 
+import useLang from '../../../hooks/useLang';
 import useLastCallback from '../../../hooks/useLastCallback';
 import useOldLang from '../../../hooks/useOldLang';
 
@@ -77,6 +78,7 @@ const BoostStatistics = ({
     openChat, loadMoreBoosters, closeBoostStatistics, openGiveawayModal, showNotification,
   } = getActions();
   const lang = useOldLang();
+  const newLang = useLang();
   const transitionRef = useRef<HTMLDivElement>();
 
   const isLoaded = boostStatistics?.boostStatus;
@@ -338,7 +340,7 @@ const BoostStatistics = ({
                               <img
                                 src={GIVEAWAY_IMG_LIST[prepaidGiveaway.months] || GIVEAWAY_IMG_LIST[3]}
                                 className={styles.giveawayIcon}
-                                alt={lang('Giveaway')}
+                                alt={newLang('AttachGiveaway')}
                               />
                             )}
                         </div>

@@ -9,6 +9,7 @@ import buildClassName from '../../../util/buildClassName';
 import renderText from '../helpers/renderText';
 
 import { useFastClick } from '../../../hooks/useFastClick';
+import useLang from '../../../hooks/useLang';
 import useLastCallback from '../../../hooks/useLastCallback';
 import useOldLang from '../../../hooks/useOldLang';
 
@@ -42,9 +43,12 @@ const EmbeddedStory: FC<OwnProps> = ({
   const { showNotification } = getActions();
 
   const lang = useOldLang();
+  const newLang = useLang();
   const isFullStory = story && 'content' in story;
   const isExpiredStory = story && 'isDeleted' in story;
-  const title = isFullStory ? 'Story' : (isExpiredStory ? 'ExpiredStory' : 'Loading');
+  const title = isFullStory
+    ? newLang('AttachStory')
+    : (isExpiredStory ? lang('ExpiredStory') : newLang('Loading'));
 
   const hasPictogram = isFullStory && canRenderCompactMediaPreview(story.content);
 
@@ -91,7 +95,7 @@ const EmbeddedStory: FC<OwnProps> = ({
           {isFullStory && (
             <Icon name="story-reply" className="embedded-origin-icon" />
           )}
-          {lang(title)}
+          {title}
         </p>
         <div className="message-title">{renderText(senderTitle || NBSP)}</div>
       </div>

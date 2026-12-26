@@ -205,4 +205,40 @@ describe('connected translations through the old provider', () => {
       expect(viaHelper, `${langCode}:${key} oldTranslate should match getTranslationFn`).toBe(rendered);
     }
   });
+
+  it.each(LANGUAGES)('%s formats v3 placeholder, numbered date/time, link, and plural keys accurately', async (langCode) => {
+    const provider = await import('../../../util/oldLangProvider');
+    await provider.oldSetLanguage(langCode as never);
+    const oldLang = provider.getTranslationFn();
+
+    const dateAtTime = oldLang('formatDateAtTime', ['__DATE__', '__TIME__']);
+    expect(dateAtTime).toContain('__DATE__');
+    expect(dateAtTime).toContain('__TIME__');
+    expect(dateAtTime).not.toMatch(/%\d?\$?[sdf@]/);
+    expect(dateAtTime.indexOf('__DATE__')).toBeLessThan(dateAtTime.indexOf('__TIME__'));
+
+    const sendOn = oldLang('Conversation.ScheduleMessage.SendOn', ['__DATE__', '__TIME__']);
+    expect(sendOn).toContain('__DATE__');
+    expect(sendOn).toContain('__TIME__');
+    expect(sendOn).not.toMatch(/%\d?\$?[sdf@]/);
+    expect(sendOn.indexOf('__DATE__')).toBeLessThan(sendOn.indexOf('__TIME__'));
+
+    const tos = oldLang('lng_credits_box_out_about');
+    expect(tos.split('{link}')).toHaveLength(2);
+
+    const viewsMany = oldLang('ChannelStats.ViewsCount', 5, 'i', 5);
+    expect(viewsMany).toContain('5');
+    expect(viewsMany).not.toMatch(/%\d?\$?[sdf@]/);
+
+    const lastSeenOne = oldLang('LastSeen.MinutesAgo', 1, 'i', 1);
+    expect(lastSeenOne).toBeTruthy();
+    expect(lastSeenOne).not.toMatch(/%\d?\$?[sdf@]/);
+    const lastSeenFive = oldLang('LastSeen.MinutesAgo', 5, 'i', 5);
+    expect(lastSeenFive).toContain('5');
+    expect(lastSeenFive).not.toMatch(/%\d?\$?[sdf@]/);
+
+    const starsFive = oldLang('Stars', 5, 'i', 5);
+    expect(starsFive).toContain('5');
+    expect(starsFive).not.toMatch(/%\d?\$?[sdf@]/);
+  });
 });

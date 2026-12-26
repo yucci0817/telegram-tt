@@ -65,7 +65,7 @@ const NewChatStep2: FC<OwnProps & StateProps> = ({
 
   const chatTitleEmptyError = newLang('NewChatTitleEmptyError');
   const channelTitleEmptyError = newLang('NewChannelTitleEmptyError');
-  const chatTooManyUsersError = 'Sorry, creating supergroups is not yet supported';
+  const chatTooManyUsersError = newLang('NewChatTooManyUsers');
 
   const isLoading = creationProgress === ChatCreationProgress.InProgress;
 
