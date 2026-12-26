@@ -16,7 +16,10 @@ export const FILL_7 = ['id', 'kk', 'ko', 'ms', 'ru', 'zh-hans', 'zh-hant'] as co
 
 export const LANGS_25 = LANGS_26.filter((code) => code !== 'en');
 
-const PLURAL_SUFFIXES = ['_zero', '_one', '_two', '_few', '_many', '_other'];
+const PLURAL_SUFFIXES = [
+  '_zero', '_one', '_two', '_few', '_many', '_other',
+  '#zero', '#one', '#two', '#few', '#many', '#other',
+];
 const SKIP_DIRS = new Set(['node_modules', '__fixtures__', '__mocks__', '__tests__', 'dist', 'build']);
 const SKIP_FILE_RE = /(\.test|\.spec|\.d)\.(ts|tsx)$/;
 
@@ -90,6 +93,13 @@ export interface AllowlistFile {
   category4_non_translatable: AllowlistEntry[];
 }
 
+export interface OfficialKeyIndexFile {
+  schemaVersion: number;
+  sources: string[];
+  common: string[];
+  langs: Record<string, string[]>;
+}
+
 export interface LocalizationPacks {
   fallbackRaw: Record<string, string>;
   fallbackKeys: Set<string>;
@@ -97,6 +107,7 @@ export interface LocalizationPacks {
   fillKeys: Record<string, Set<string>>;
   oldKeys: Record<string, Set<string>>;
   officialWebaKeys: Record<string, Set<string>>;
+  officialKeyIndex: Record<string, Set<string>>;
 }
 
 export interface ScanOptions {
@@ -153,17 +164,39 @@ function parseStringsContent(content: string): Record<string, string> {
   return result;
 }
 
-function toBaseKeySet(record: Record<string, unknown>): Set<string> {
-  const keys = new Set<string>(Object.keys(record));
-  for (const key of Array.from(keys)) {
+function toBaseKeySetFromIterable(iterable: Iterable<string>): Set<string> {
+  const keys = new Set<string>();
+  for (const key of iterable) {
+    keys.add(key);
     for (const suffix of PLURAL_SUFFIXES) {
       if (key.endsWith(suffix)) {
-        keys.add(key.slice(0, -suffix.length));
+        const base = key.slice(0, -suffix.length);
+        if (base) keys.add(base);
         break;
       }
     }
   }
   return keys;
+}
+
+function toBaseKeySet(record: Record<string, unknown>): Set<string> {
+  return toBaseKeySetFromIterable(Object.keys(record));
+}
+
+function loadOfficialKeyIndex(repoRoot: string): Record<string, Set<string>> {
+  const indexPath = path.join(repoRoot, 'src', 'util', 'localization', 'officialKeyIndex.json');
+  if (!fs.existsSync(indexPath)) return {};
+  const raw = JSON.parse(fs.readFileSync(indexPath, 'utf8')) as OfficialKeyIndexFile;
+  const commonBase = toBaseKeySetFromIterable(raw.common ?? []);
+  const result: Record<string, Set<string>> = {};
+  for (const [lang, extra] of Object.entries(raw.langs ?? {})) {
+    const langSet = new Set<string>(commonBase);
+    for (const key of toBaseKeySetFromIterable(extra)) {
+      langSet.add(key);
+    }
+    result[lang] = langSet;
+  }
+  return result;
 }
 
 export function loadLocalizationPacks(repoRoot: string, officialPacksDir?: string): LocalizationPacks {
@@ -201,8 +234,10 @@ export function loadLocalizationPacks(repoRoot: string, officialPacksDir?: strin
     }
   }
 
+  const officialKeyIndex = loadOfficialKeyIndex(repoRoot);
+
   return {
-    fallbackRaw, fallbackKeys, bcgramKeys, fillKeys, oldKeys, officialWebaKeys,
+    fallbackRaw, fallbackKeys, bcgramKeys, fillKeys, oldKeys, officialWebaKeys, officialKeyIndex,
   };
 }
 
@@ -229,7 +264,8 @@ function checkOldKey(key: string, packs: LocalizationPacks): { missing: string[]
   const official: string[] = [];
   for (const lang of LANGS_25) {
     const inOld = Boolean(packs.oldKeys[lang]?.has(key));
-    const inOff = Boolean(packs.officialWebaKeys[lang]?.has(key));
+    const inOff = Boolean(packs.officialWebaKeys[lang]?.has(key))
+      || Boolean(packs.officialKeyIndex[lang]?.has(key));
     if (inOff) official.push(lang);
     if (!inOld && !inOff) missing.push(lang);
   }
@@ -266,35 +302,50 @@ function walkSourceFiles(dir: string, out: string[] = []): string[] {
   return out;
 }
 
-function isOldLangBinding(sourceFile: ts.SourceFile): boolean {
-  let found = false;
-  const visit = (node: ts.Node) => {
-    if (found) return;
-    if (
-      ts.isVariableDeclaration(node)
-      && ts.isIdentifier(node.name)
-      && node.name.text === 'lang'
-      && node.initializer
-      && ts.isCallExpression(node.initializer)
-      && node.initializer.expression.getText(sourceFile).includes('useOldLang')
-    ) {
-      found = true;
-      return;
+function resolveLangBindingInScope(scopeNode: ts.Node, sf: ts.SourceFile): DictKind | undefined {
+  if (ts.isFunctionLike(scopeNode)) {
+    for (const param of scopeNode.parameters) {
+      if (ts.isIdentifier(param.name) && param.name.text === 'lang' && param.type) {
+        const typeText = param.type.getText(sf);
+        if (/\bOldLangFn\b/.test(typeText)) return 'old';
+        if (/\bLangFn\b/.test(typeText)) return 'new';
+      }
     }
-    if (
-      ts.isParameter(node)
-      && ts.isIdentifier(node.name)
-      && node.name.text === 'lang'
-      && node.type
-      && node.type.getText(sourceFile).includes('OldLangFn')
-    ) {
-      found = true;
-      return;
+  }
+
+  const body = ts.isFunctionLike(scopeNode) ? scopeNode.body : scopeNode;
+  if (!body) return undefined;
+
+  const statements = ts.isBlock(body)
+    ? body.statements
+    : ts.isSourceFile(body)
+      ? body.statements
+      : undefined;
+  if (!statements) return undefined;
+
+  for (const stmt of statements) {
+    if (!ts.isVariableStatement(stmt)) continue;
+    for (const decl of stmt.declarationList.declarations) {
+      if (ts.isIdentifier(decl.name) && decl.name.text === 'lang' && decl.initializer) {
+        const initText = decl.initializer.getText(sf);
+        if (initText.includes('useOldLang')) return 'old';
+        if (initText.includes('useLang')) return 'new';
+      }
     }
-    ts.forEachChild(node, visit);
-  };
-  visit(sourceFile);
-  return found;
+  }
+  return undefined;
+}
+
+function getLangDictForNode(node: ts.Node, sf: ts.SourceFile): DictKind {
+  let current: ts.Node | undefined = node.parent;
+  while (current) {
+    if (ts.isFunctionLike(current) || ts.isSourceFile(current)) {
+      const resolved = resolveLangBindingInScope(current, sf);
+      if (resolved) return resolved;
+    }
+    current = current.parent;
+  }
+  return 'new';
 }
 
 function extractStringCandidates(expr: ts.Expression, locals: Map<string, ts.Expression>, depth = 0): string[] {
@@ -345,7 +396,6 @@ export function scanUntranslated(options: ScanOptions): ScanResult {
     const code = fs.readFileSync(filePath, 'utf8');
     const scriptKind = filePath.endsWith('.tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS;
     const sf = ts.createSourceFile(filePath, code, ts.ScriptTarget.Latest, true, scriptKind);
-    const langIsOld = isOldLangBinding(sf);
     const locals = new Map<string, ts.Expression>();
     const seenHardcoded = new Set<string>();
 
@@ -438,7 +488,7 @@ export function scanUntranslated(options: ScanOptions): ScanResult {
 
         if (callee === 'lang' || callee === 'useLangString') {
           if (firstArg && (ts.isStringLiteral(firstArg) || ts.isNoSubstitutionTemplateLiteral(firstArg))) {
-            const dict: DictKind = callee === 'lang' && langIsOld ? 'old' : 'new';
+            const dict: DictKind = callee === 'lang' ? getLangDictForNode(node, sf) : 'new';
             pushMissingKey(dict, callee, node, firstArg.text);
           }
         } else if (callee === 'oldLang') {

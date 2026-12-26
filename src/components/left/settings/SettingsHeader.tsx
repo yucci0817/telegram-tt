@@ -194,7 +194,7 @@ const SettingsHeader: FC<OwnProps> = ({
         return <h3>{oldLang('RecoveryEmailTitle')}</h3>;
       case SettingsScreens.TwoFaNewPasswordEmailCode:
       case SettingsScreens.TwoFaRecoveryEmailCode:
-        return <h3>Recovery Email Code</h3>;
+        return <h3>{lang('RecoveryEmailCode')}</h3>;
       case SettingsScreens.TwoFaCongratulations:
         return <h3>{oldLang('TwoStepVerificationPasswordSet')}</h3>;
       case SettingsScreens.TwoFaChangePasswordCurrent:

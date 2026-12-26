@@ -63,8 +63,8 @@ const NewChatStep2: FC<OwnProps & StateProps> = ({
   const [photo, setPhoto] = useState<File | undefined>();
   const [error, setError] = useState<string | undefined>();
 
-  const chatTitleEmptyError = 'Chat title can\'t be empty';
-  const channelTitleEmptyError = 'Channel title can\'t be empty';
+  const chatTitleEmptyError = newLang('NewChatTitleEmptyError');
+  const channelTitleEmptyError = newLang('NewChannelTitleEmptyError');
   const chatTooManyUsersError = 'Sorry, creating supergroups is not yet supported';
 
   const isLoading = creationProgress === ChatCreationProgress.InProgress;
@@ -119,7 +119,7 @@ const NewChatStep2: FC<OwnProps & StateProps> = ({
       photo,
       memberIds,
     });
-  }, [title, memberIds, maxGroupSize, createGroupChat, photo]);
+  }, [title, memberIds, maxGroupSize, createGroupChat, photo, chatTitleEmptyError]);
 
   const handleCreateChannel = useCallback(() => {
     if (!title.length) {

@@ -27,6 +27,21 @@ function createFixtureRepo(sampleTsx: string): string {
 }
 
 describe('untranslated UI and missing-key audit', () => {
+  it('includes a valid key-only officialKeyIndex.json', () => {
+    const indexPath = path.join(__dirname, 'officialKeyIndex.json');
+    expect(fs.existsSync(indexPath)).toBe(true);
+    const parsed = JSON.parse(fs.readFileSync(indexPath, 'utf8')) as {
+      schemaVersion: number;
+      sources: string[];
+      common: string[];
+      langs: Record<string, string[]>;
+    };
+    expect(parsed.schemaVersion).toBe(1);
+    expect(parsed.sources).toEqual(['android', 'ios', 'tdesktop', 'macos']);
+    expect(parsed.common.length).toBeGreaterThan(0);
+    expect(Object.keys(parsed.langs).length).toBeGreaterThan(0);
+  });
+
   it('has code evidence on every hidden/developer allowlist entry', () => {
     const allowlist = loadAllowlist(ALLOWLIST_PATH);
     allowlist.category3_hidden_or_dev.forEach((entry) => {

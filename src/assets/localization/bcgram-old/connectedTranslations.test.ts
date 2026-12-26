@@ -23,14 +23,14 @@ const LANGUAGES = ['bn', 'hi', 'km', 'ky', 'lo', 'mn', 'my', 'ne', 'pt', 'si', '
 
 // Official English strings used as the substitute pack when a language has no server pack
 const ENGLISH_SUBSTITUTE: Record<string, string> = {
-  'Privacy.ProfilePhoto': 'Profile Photos',
-  'AccountSettings.Logout': 'Log Out',
-  'ChannelIntro.CreateChannel': 'Create Channel',
-  'Conversation.SearchPlaceholder': 'Search this chat',
+  "Privacy.ProfilePhoto": 'Profile Photos',
+  "AccountSettings.Logout": 'Log Out',
+  "ChannelIntro.CreateChannel": 'Create Channel',
+  "Conversation.SearchPlaceholder": 'Search this chat',
   NoMessages: 'No messages here yet...',
   lng_media_download: 'Download',
-  'InputAttach.Popover.Photo': 'Photo',
-  'Common.Select': 'Select',
+  "InputAttach.Popover.Photo": 'Photo',
+  "Common.Select": 'Select',
   AudioPlayerClose: 'Close',
   lng_report_reason_other: 'Other',
   VoipStopVideo: 'Stop Video',
@@ -42,32 +42,129 @@ const ENGLISH_SUBSTITUTE: Record<string, string> = {
   lng_call_accept: 'Accept',
   lng_call_decline: 'Decline',
   lng_call_end_call: 'End Call',
-  'AuthSessions.LogOut': 'Log Out',
+  "AuthSessions.LogOut": 'Log Out',
   LastName: 'Last name (optional)',
-  'Passcode.TurnOff': 'Turn Passcode Off',
-  'Passcode.EnterPasscodePlaceholder': 'Enter your passcode',
+  "Passcode.TurnOff": 'Turn Passcode Off',
+  "Passcode.EnterPasscodePlaceholder": 'Enter your passcode',
   lng_contact_phone: 'Phone Number',
-  'WebApp.ReloadPage': 'Reload Page',
+  "WebApp.ReloadPage": 'Reload Page',
   SelectAll: 'Select All',
-  'Common.Back': 'Back',
-  'Common.Close': 'Close',
-  'Chat.Voice.Single.Close': 'Close',
+  "Common.Back": 'Back',
+  "Common.Close": 'Close',
+  "Chat.Voice.Single.Close": 'Close',
   lng_edited: 'edited',
+  "BoostGift.DateEnds": 'Ends',
+  BoostingHowItWork: 'LEARN MORE',
+  "Cache.ClearProgress": 'Please Wait...',
+  "Channel.DiscussionGroup.LinkGroup": 'Link Group',
+  "Channel.EditAdmin.Permission.BanUsers": 'Ban Users',
+  "Channel.Management.AddModerator": 'Add Admin',
+  "Channel.Persmission.Denied.SendMessages.DefaultRestrictedText": 'Sending messages is not allowed in this group.',
+  "Channel.Persmission.Denied.SendMessages.Forever": 'The admins of this group have restricted your ability to send messages.',
+  "ChannelStats.Recent.Header": 'TOP RECENT POSTS',
+  "ChannelStats.SharesCount_ZeroValueHolder": 'No shares',
+  "ChannelVisibility.Forwarding.ChannelInfo": 'Subscribers will be able to copy, save and forward content from this channel.',
+  "ChannelVisibility.Forwarding.Disabled": 'Restrict Saving Content',
+  "ChannelVisibility.Forwarding.Enabled": 'Allow Saving Content',
+  "ChannelVisibility.Forwarding.GroupInfo": 'Members will be able to copy, save and forward content from this group.',
+  "Chat.PanelUnpinAllMessages": 'Unpin All Messages',
+  "Checkout.NewCard.CardholderNamePlaceholder": 'Cardholder Name',
+  "Checkout.TotalAmount": 'Total',
+  "Checkout.WebConfirmation.Title": 'Complete Payment',
+  "Common.Yes": 'Yes',
+  "Conversation.DefaultRestrictedMedia": 'Sending media isn\'t allowed in this group.',
+  "Conversation.DeleteMessagesForEveryone": 'Delete for everyone',
+  "Conversation.PinMessageAlert.PinAndNotifyMembers": 'Pin and notify all members',
+  DeleteAndStop: 'Delete and block',
+  DeleteContact: 'Delete Contact',
+  EditAdminRights: 'Edit admin rights',
+  ErrorSendRestrictedStickersAll: 'Sorry, sending stickers is not allowed in this group.',
+  "FolderLinkScreen.LinkActionShare": 'Share',
+  FolderLinkTitleAdd: 'Add Folder',
+  GiftTelegramPremiumOrStarsTitle: 'Send a Gift',
+  "Graph.ZoomOut": 'Zoom Out',
+  "Group.Info.AdminLog": 'Recent Actions',
+  "GroupInfo.InviteLinks": 'Invite Links',
+  "InviteLink.Expired": 'expired',
+  "InviteLink.InviteLink": 'Invite Link',
+  "LastSeen.JustNow": 'last seen just now',
+  "LastSeen.Offline": 'last seen a long time ago',
+  "LiveLocationUpdated.JustNow": 'updated just now',
+  "Message.RecommendedLabel": 'recommended',
+  Permanent: 'Primary link',
+  ProfileBotOpenApp: 'Open App',
+  PublicShares: 'Public Shares',
+  "ReportPeer.ReasonCopyright": 'Copyright',
+  RevenueSharingAdsUnderstood: 'Understood',
+  SavedMessagesTab: 'Saved Messages',
+  "Schedule.SendWhenOnline": 'Send When Online',
+  SetAsAdmin: 'Promote to admin',
+  "SharedMedia.EmptyTitle": 'No media files yet',
+  "Star.Transaction.From": 'From',
+  StarMySubscriptionsExpand: 'Show More',
+  "Stars.Transaction.Date": 'Date',
+  "Stars.Transaction.To": 'To',
+  "Stars.Transaction.Via": 'Via',
+  StarsGiftSent: 'Sent Gift',
+  StarsRefunded: 'Refund',
+  StarsSentUndo: 'Undo',
+  "Stats.Message.PublicShares": 'Public Shares',
+  "Stats.MessageTitle": 'Message Statistics',
+  StealthMode: 'Stealth Mode',
+  "Stickers.AddToFavorites": 'Add to Favorites',
+  StickersCopy: 'Copy link',
+  Story: 'Story',
+  "Story.CaptionShowMore": 'Show more',
+  "Story.Context.RemoveFromProfile": 'Remove from Profile',
+  "Story.HeaderEdited": 'edited',
+  "StoryList.ItemAction.Pin": 'Pin',
+  "StoryList.ItemAction.Unpin": 'Unpin',
+  "Time.JustNow": 'just now',
+  "UserInfo.FirstNamePlaceholder": 'First Name',
+  "UserInfo.LastNamePlaceholder": 'Last Name',
+  lng_channel_add_users: 'Add users',
+  lng_context_remove_from_group: 'Remove from group',
+  lng_create_permanent_link_title: 'Primary link',
+  lng_forum_no_messages: 'No messages',
+  lng_group_invite_expire_custom: 'Custom',
+  lng_group_invite_title: 'Invite links',
+  lng_group_invite_usage_custom: 'Custom',
+  lng_media_audio_empty: 'No voice messages here yet',
+  lng_media_file_empty: 'No files here yet',
+  lng_media_link_empty: 'No shared links here yet',
+  lng_media_song_empty: 'No music files here yet',
+  lng_mini_apps_disclaimer_title: 'Warning',
+  lng_payments_card_cvc: 'CVC',
+  lng_report_button: 'Report',
+  lng_report_reason_child_abuse: 'Child Abuse',
+  lng_report_reason_description: 'Description',
+  lng_report_reason_pornography: 'Pornography',
+  lng_report_reason_spam: 'Spam',
+  lng_report_reason_violence: 'Violence',
+  UsernameHelp: 'You can choose a username on **Telegram**. If you do, people will be able to find you by this username and contact you without needing your phone number.\\n\\nYou can use **a–z**, **0–9** and underscores. Minimum length is **5** characters.',
 };
 
+const PARTIAL_CONNECTED: Array<{ key: string; english: string; langs: string[] }> = [
+  { key: 'Channel.TitleInfo', english: 'Channel Info', langs: ["bn", "hi", "km", "ky", "lo", "mn", "my", "ne", "si", "th", "tl", "ur"] },
+];
+
 const CONNECTED_KEYS = Object.keys(ENGLISH_SUBSTITUTE);
+const ALL_SUBSTITUTE = {
+  ...ENGLISH_SUBSTITUTE,
+  ...Object.fromEntries(PARTIAL_CONNECTED.map(({ key, english }) => [key, english])),
+};
 
 beforeEach(() => {
   vi.resetModules();
   cache.clear();
   save.mockClear();
   callApi.mockImplementation((_: string, { langCode }: { langCode: string }) => (
-    Promise.resolve(langCode === 'en' ? { langPack: ENGLISH_SUBSTITUTE } : undefined)
+    Promise.resolve(langCode === 'en' ? { langPack: ALL_SUBSTITUTE } : undefined)
   ));
 });
 
 describe('connected translations through the old provider', () => {
-  it.each(LANGUAGES)('%s renders all 30 connected keys as neither English nor raw key names', async (langCode) => {
+  it.each(LANGUAGES)('%s renders all 119 connected keys as neither English nor raw key names', async (langCode) => {
     const provider = await import('../../../util/oldLangProvider');
     await provider.oldSetLanguage(langCode as never);
     const oldLang = provider.getTranslationFn();
@@ -87,5 +184,25 @@ describe('connected translations through the old provider', () => {
       ).not.toBe(english.toLowerCase());
       expect(viaHelper, `${langCode}:${key} oldTranslate should match getTranslationFn`).toBe(rendered);
     });
+  });
+
+  it.each(PARTIAL_CONNECTED)('$key renders as neither English nor raw key for its covered languages', async ({ key, english, langs }) => {
+    for (const langCode of langs) {
+      vi.resetModules();
+      const provider = await import('../../../util/oldLangProvider');
+      await provider.oldSetLanguage(langCode as never);
+      const oldLang = provider.getTranslationFn();
+
+      const rendered = oldLang(key);
+      const viaHelper = provider.oldTranslate(key);
+
+      expect(rendered, `${langCode}:${key} should be non-empty`).toBeTruthy();
+      expect(rendered, `${langCode}:${key} should not fall back to key`).not.toBe(key);
+      expect(
+        rendered.trim().toLowerCase(),
+        `${langCode}:${key} should not equal English`,
+      ).not.toBe(english.toLowerCase());
+      expect(viaHelper, `${langCode}:${key} oldTranslate should match getTranslationFn`).toBe(rendered);
+    }
   });
 });

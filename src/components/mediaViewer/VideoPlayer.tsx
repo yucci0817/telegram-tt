@@ -16,6 +16,7 @@ import useUnsupportedMedia from '../../hooks/media/useUnsupportedMedia';
 import useAppLayout from '../../hooks/useAppLayout';
 import useBuffering from '../../hooks/useBuffering';
 import useCurrentTimeSignal from '../../hooks/useCurrentTimeSignal';
+import useLang from '../../hooks/useLang';
 import useLastCallback from '../../hooks/useLastCallback';
 import usePictureInPicture from '../../hooks/usePictureInPicture';
 import useShowTransitionDeprecated from '../../hooks/useShowTransitionDeprecated';
@@ -90,6 +91,7 @@ const VideoPlayer: FC<OwnProps> = ({
   const [isPlaying, setIsPlaying] = useState(!IS_TOUCH_ENV || !IS_IOS);
   const [isFullscreen, setFullscreen, exitFullscreen] = useFullscreen(videoRef, setIsPlaying);
   const { isMobile } = useAppLayout();
+  const lang = useLang();
   const duration = videoRef.current?.duration || 0;
   const isLooped = isGif || duration <= MAX_LOOP_DURATION;
 
@@ -377,7 +379,7 @@ const VideoPlayer: FC<OwnProps> = ({
       )}
       {shouldRenderSpinner && (
         <div className={['spinner-container', spinnerClassNames].join(' ')}>
-          {!isBuffered && <div className="buffering">Buffering...</div>}
+          {!isBuffered && <div className="buffering">{lang('VideoPlayerBuffering')}</div>}
           <ProgressSpinner
             size="xl"
             progress={isBuffered ? 1 : loadProgress}
