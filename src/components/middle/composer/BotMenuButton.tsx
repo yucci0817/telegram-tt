@@ -2,9 +2,10 @@ import type { FC } from '../../../lib/teact/teact';
 import { memo, useEffect, useRef } from '../../../lib/teact/teact';
 
 import { requestMutation } from '../../../lib/fasterdom/fasterdom';
-import useLang from '../../../hooks/useLang';
 import buildClassName from '../../../util/buildClassName';
 import renderText from '../../common/helpers/renderText';
+
+import useLang from '../../../hooks/useLang';
 
 import Icon from '../../common/icons/Icon';
 import Button from '../../ui/Button';

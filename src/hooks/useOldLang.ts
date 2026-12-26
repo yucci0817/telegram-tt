@@ -9,11 +9,17 @@ export type OldLangFn = langProvider.LangFn;
 const useOldLang = (): OldLangFn => {
   const forceUpdate = useForceUpdate();
 
+  const translationFn = langProvider.getTranslationFn();
+
   useEffectOnce(() => {
-    return langProvider.addCallback(forceUpdate);
+    const unsubscribe = langProvider.addCallback(forceUpdate);
+    // The pack may arrive between the first render and this subscription; without this check the raw keys stay
+    if (langProvider.getTranslationFn() !== translationFn) forceUpdate();
+
+    return unsubscribe;
   });
 
-  return langProvider.getTranslationFn();
+  return translationFn;
 };
 
 export default useOldLang;
