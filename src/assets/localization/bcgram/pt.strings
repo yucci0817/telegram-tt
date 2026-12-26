@@ -3018,6 +3018,7 @@
 "SettingsPerformanceMessageBlur" = "Desfoque de mensagens";
 "SettingsPerformanceThanos" = "Eliminação com efeito de pó";
 "AtDateAgo" = "{date}";
+"DaysAgo_one" = "há {count} dia";
 "DaysAgo_other" = "há {count} dias";
 "HoursAgo_one" = "há {count} hora";
 "HoursAgo_other" = "há {count} horas";

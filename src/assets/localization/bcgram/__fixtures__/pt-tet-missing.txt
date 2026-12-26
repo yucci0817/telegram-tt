@@ -61,7 +61,6 @@ CropImage
 CropperApply
 CustomShareGiftsInfo
 DataAndStorageAutoplayVideos
-DaysAgo_one
 DeleteForEveryoneDescription
 DeleteForMeDescription
 DeleteSingleMessagesTitle

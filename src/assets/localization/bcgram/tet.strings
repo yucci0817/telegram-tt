@@ -3018,6 +3018,7 @@
 "SettingsPerformanceMessageBlur" = "Mafu mensajen";
 "SettingsPerformanceThanos" = "Apaga ho efeitu rai-rahun";
 "AtDateAgo" = "{date}";
+"DaysAgo_one" = "loron {count} liubá";
 "DaysAgo_other" = "loron {count} liubá";
 "HoursAgo_one" = "oras {count} liubá";
 "HoursAgo_other" = "oras {count} liubá";
