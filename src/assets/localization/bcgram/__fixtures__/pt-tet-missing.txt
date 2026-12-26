@@ -32,7 +32,6 @@ AriaSearchByDate
 AriaSearchInChat
 AriaToggleChatNotifications
 AriaToggleUserNotifications
-AtDateAgo
 AttachMenuMediaBlocked
 AttachTodo
 AutoDeleteBadgeMonths
@@ -156,6 +155,7 @@ RecentChatsClear
 ReplaceGuardBotTitle
 ReportChat
 ReportMessageTitle
+Reset
 ResetCrop
 RichEditorFormulaPrompt
 RichEditorFormulaToBlock

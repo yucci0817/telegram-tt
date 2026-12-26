@@ -335,7 +335,9 @@ describe('the old provider with our bundled strings', () => {
       const lang = await load(langCode);
 
       expect(lang('LastSeen.MinutesAgo', 0)).toBe('0 other');
-      expect(lang('LastSeen.MinutesAgo', 1)).toBe('one-fixed');
+      // Whether Vietnamese has the form `one` depends on the version of the language data
+      const isOne = new Intl.PluralRules(langCode).select(1) === 'one';
+      expect(lang('LastSeen.MinutesAgo', 1)).toBe(isOne ? 'one-fixed' : '1 other');
       expect(lang('LastSeen.MinutesAgo', 2)).toBe('2 other');
     },
   );

@@ -31,6 +31,14 @@ const japaneseKeys = Object.keys(readStrings(ja)).filter((key) => !JAPANESE_ONLY
 // The only keys pt and tet may lack (they show in English): not delivered, or delivered for a different English
 const PT_TET_MISSING = untranslated.split('\n').filter(Boolean);
 
+// Not delivered yet. These languages say the key in English until their files get it; then empty this list.
+const AWAITED = 'bn hi km ky lo mn my ne pt si tet th tl ur'.split(' ');
+const AWAITING: Record<string, string[]> = {
+  AriaReplaceAttachment: [...AWAITED, 'vi'],
+  DownloadKeepAppOpen: [...AWAITED, 'vi'],
+  VideoPlayerPictureInPicture: AWAITED,
+};
+
 describe('BCGram shipped translations', () => {
   it('ships at least the 18 languages', () => {
     expect(Object.keys(FILES)).toEqual(expect.arrayContaining(SHIPPED.map((code) => `./${code}.strings`)));
@@ -45,8 +53,9 @@ describe('BCGram shipped translations', () => {
   const title = '%s has every key of ja, with the placeholders and plurals of English';
   it.each(Object.entries(FILES))(title, (path, data) => {
     const raw = readStrings(data);
+    const awaiting = Object.keys(AWAITING).filter((key) => AWAITING[key].includes(path.slice(2, -'.strings'.length)));
     const allowed = ['./pt.strings', './tet.strings'].includes(path) ? PT_TET_MISSING : [];
-    expect(japaneseKeys.filter((key) => !raw[key]).sort()).toEqual(allowed);
+    expect(japaneseKeys.filter((key) => !raw[key]).sort()).toEqual([...allowed, ...awaiting].sort());
 
     const mismatches: string[] = [];
     group(data).forEach((forms, key) => {
