@@ -198,10 +198,13 @@ describe('BCGram localization', () => {
     await localization.initLocalization(langCode, true);
     const lang = localization.getTranslationFn();
     const pluralRules = new Intl.PluralRules(langCode);
+    const numberFormat = new Intl.NumberFormat(langCode);
 
     counts.forEach((count) => {
       const rendered = lang('TestMinutesAgo' as never, { count } as never, { pluralValue: count });
-      const expected = (count === 1 && pluralRules.select(1) === 'one') ? 'one-fixed' : `${count} other`;
+      const expected = (count === 1 && pluralRules.select(1) === 'one')
+        ? 'one-fixed'
+        : `${numberFormat.format(count)} other`;
       expect(rendered).toBe(expected);
     });
   });

@@ -3017,3 +3017,4 @@
 "MenuGram" = "Ha'u-nia Gram";
 "SettingsPerformanceMessageBlur" = "Mafu mensajen";
 "SettingsPerformanceThanos" = "Apaga ho efeitu rai-rahun";
+"AtDateAgo" = "{date}";

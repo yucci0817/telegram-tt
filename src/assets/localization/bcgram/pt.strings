@@ -3017,3 +3017,4 @@
 "MenuGram" = "O meu Gram";
 "SettingsPerformanceMessageBlur" = "Desfoque de mensagens";
 "SettingsPerformanceThanos" = "Eliminação com efeito de pó";
+"AtDateAgo" = "{date}";

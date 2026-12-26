@@ -331,6 +331,19 @@ function resolveLangBindingInScope(scopeNode: ts.Node, sf: ts.SourceFile): DictK
         if (/\bOldLangFn\b/.test(typeText)) return 'old';
         if (/\bLangFn\b/.test(typeText)) return 'new';
       }
+      if (ts.isObjectBindingPattern(param.name) && param.type && ts.isTypeLiteralNode(param.type)) {
+        for (const element of param.name.elements) {
+          if (!ts.isIdentifier(element.name) || element.name.text !== 'lang') continue;
+          const propName = element.propertyName ? element.propertyName.getText(sf) : element.name.text;
+          for (const member of param.type.members) {
+            if (ts.isPropertySignature(member) && member.name.getText(sf) === propName && member.type) {
+              const typeText = member.type.getText(sf);
+              if (/\bOldLangFn\b/.test(typeText)) return 'old';
+              if (/\bLangFn\b/.test(typeText)) return 'new';
+            }
+          }
+        }
+      }
     }
   }
 

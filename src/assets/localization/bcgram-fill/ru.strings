@@ -61,3 +61,4 @@
 "MinutesAgo_few" = "{count} мин. назад";
 "MinutesAgo_many" = "{count} мин. назад";
 "MinutesAgo_other" = "{count} мин. назад";
+"AtDateAgo" = "{date}";

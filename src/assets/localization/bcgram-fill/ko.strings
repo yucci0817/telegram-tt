@@ -54,3 +54,4 @@
 "HoursAgo_other" = "{count}시간 전";
 "MinutesAgo_one" = "{count}분 전";
 "MinutesAgo_other" = "{count}분 전";
+"AtDateAgo" = "{date}";

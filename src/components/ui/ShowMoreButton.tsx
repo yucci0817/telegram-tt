@@ -1,6 +1,6 @@
 import type { FC } from '../../lib/teact/teact';
 
-import useOldLang from '../../hooks/useOldLang';
+import useLang from '../../hooks/useLang';
 
 import Button from './Button';
 
@@ -17,7 +17,7 @@ const ShowMoreButton: FC<OwnProps> = ({
   isLoading,
   onClick,
 }) => {
-  const lang = useOldLang();
+  const lang = useLang();
 
   return (
     <Button

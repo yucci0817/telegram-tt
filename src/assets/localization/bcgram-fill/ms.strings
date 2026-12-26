@@ -54,3 +54,4 @@
 "HoursAgo_other" = "{count} jam yang lalu";
 "MinutesAgo_one" = "{count} minit yang lalu";
 "MinutesAgo_other" = "{count} minit yang lalu";
+"AtDateAgo" = "{date}";

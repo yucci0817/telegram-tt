@@ -157,8 +157,8 @@ const ALLOWED_SAME_AS_ENGLISH: Record<string, Set<string>> = {
   'Checkout.TotalAmount': new Set(['pt']),
   // "via" is the same spelling in Portuguese
   'Stars.Transaction.Via': new Set(['pt']),
-  // "spam" is the same spelling in Tetum
-  lng_report_reason_spam: new Set(['tet']),
+  // "spam" is the same spelling in Portuguese and Tetum
+  lng_report_reason_spam: new Set(['pt', 'tet']),
 };
 const ALL_SUBSTITUTE = {
   ...ENGLISH_SUBSTITUTE,

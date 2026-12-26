@@ -56,3 +56,4 @@
 "HoursAgo_other" = "{count} сағат бұрын";
 "MinutesAgo_one" = "{count} минут бұрын";
 "MinutesAgo_other" = "{count} минут бұрын";
+"AtDateAgo" = "{date}";
