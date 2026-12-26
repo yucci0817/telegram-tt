@@ -1464,3 +1464,11 @@
 "RichEditorFormula" = "公式";
 "FilterByUser" = "依据用户进行筛选";
 "BotUsers_other" = "{count} 名每月活跃用户";
+"VideoPlayerPictureInPicture" = "画中画";
+"JoinRequestDismissAll" = "全部拒绝";
+"DaysAgo_one" = "{count} 天前";
+"DaysAgo_other" = "{count} 天前";
+"HoursAgo_one" = "{count} 小时前";
+"HoursAgo_other" = "{count} 小时前";
+"MinutesAgo_one" = "{count} 分钟前";
+"MinutesAgo_other" = "{count} 分钟前";

@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "ไม่สามารถเล่นวิดีโอนี้บนอุปกรณ์นี้ได้";
 "BotUsers_one" = "ผู้ใช้รายเดือน {count} คน";
 "BotUsers_other" = "ผู้ใช้รายเดือน {count} คน";
+"Reset" = "รีเซ็ต";

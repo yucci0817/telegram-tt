@@ -28,6 +28,7 @@ import buildClassName from '../../util/buildClassName';
 import useAppLayout from '../../hooks/useAppLayout';
 import useFlag from '../../hooks/useFlag';
 import { useIsIntersecting } from '../../hooks/useIntersectionObserver';
+import useLang from '../../hooks/useLang';
 import useLastCallback from '../../hooks/useLastCallback';
 import useMediaTransitionDeprecated from '../../hooks/useMediaTransitionDeprecated';
 import useOldLang from '../../hooks/useOldLang';
@@ -136,6 +137,7 @@ const StickerSet = ({
   const sharedCanvasHqRef = useRef<HTMLCanvasElement>();
 
   const lang = useOldLang();
+  const newLang = useLang();
   const { width: windowWidth } = useWindowSize();
   const [isConfirmModalOpen, openConfirmModal, closeConfirmModal] = useFlag();
   const { isMobile } = useAppLayout();
@@ -335,7 +337,7 @@ const StickerSet = ({
             onClick={handleDefaultTopicIconClick}
             key="default-topic-icon"
           >
-            <img src={grey} alt="Reset" className="sticker-media" draggable={false} />
+            <img src={grey} alt={newLang('Reset')} className="sticker-media" draggable={false} />
           </Button>
         )}
         {withDefaultStatusIcon && (

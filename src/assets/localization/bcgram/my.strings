@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "ဤဗီဒီယိုကို ဤစက်ပစ္စည်းတွင် ဖွင့်၍မရပါ။";
 "BotUsers_one" = "လစဉ်အသုံးပြုသူ {count} ဦး";
 "BotUsers_other" = "လစဉ်အသုံးပြုသူ {count} ဦး";
+"Reset" = "ပြန်လည်သတ်မှတ်ရန်";

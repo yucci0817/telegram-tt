@@ -219,7 +219,7 @@ const AttachMenu = ({
                 round
                 color="translucent"
                 onActivate={handleToggleAttachMenu}
-                ariaLabel="Replace an attachment"
+                ariaLabel={lang('AriaReplaceAttachment')}
                 ariaControls="replace-menu-controls"
                 hasPopup
               >

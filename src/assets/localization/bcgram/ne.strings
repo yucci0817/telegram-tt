@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "यो भिडियो यस डिभाइसमा प्ले गर्न सकिँदैन।";
 "BotUsers_one" = "{count} मासिक प्रयोगकर्ता";
 "BotUsers_other" = "{count} मासिक प्रयोगकर्ताहरू";
+"Reset" = "रिसेट गर्नुहोस्";

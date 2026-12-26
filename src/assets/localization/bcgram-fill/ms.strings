@@ -48,3 +48,9 @@
 "SettingsSendEnterDescription" = "Tekan Shift + Enter untuk baris baharu";
 "FilterByUser" = "Tapis ikut pengguna";
 "BotUsers_other" = "{count} pengguna bulanan";
+"DaysAgo_one" = "{count} hari lalu";
+"DaysAgo_other" = "{count} hari lalu";
+"HoursAgo_one" = "{count} jam yang lalu";
+"HoursAgo_other" = "{count} jam yang lalu";
+"MinutesAgo_one" = "{count} minit yang lalu";
+"MinutesAgo_other" = "{count} minit yang lalu";

@@ -14,28 +14,6 @@
       "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
     },
     {
-      "id": "hc:src/components/common/StickerSet.tsx:338:Reset",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/common/StickerSet.tsx",
-      "line": 338,
-      "textOrKey": "Reset",
-      "suggestedKey": "Todo_Reset",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (alt); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/components/left/settings/passcode/SettingsPasscodeEnabled.tsx:41:Local passcode is enabled.",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/left/settings/passcode/SettingsPasscodeEnabled.tsx",
-      "line": 41,
-      "textOrKey": "Local passcode is enabled.",
-      "suggestedKey": "Todo_LocalPasscodeIsEnabled",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (jsx-text); needs localization key and translations"
-    },
-    {
       "id": "hc:src/components/main/DownloadManager.tsx:65:Downloading files bigger than 2GB is not supported in your browser.",
       "kind": "hardcoded",
       "category": 2,
@@ -45,39 +23,6 @@
       "suggestedKey": "Todo_DownloadingFilesBiggerThan2GB",
       "missingLanguages": "all (26)",
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/components/main/DownloadManager.tsx:87:Download started. Please, do not close the app before it is finished.",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/main/DownloadManager.tsx",
-      "line": 87,
-      "textOrKey": "Download started. Please, do not close the app before it is finished.",
-      "suggestedKey": "Todo_DownloadStartedPleaseDoNot",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/components/mediaViewer/VideoPlayerControls.tsx:235:Picture in picture",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/mediaViewer/VideoPlayerControls.tsx",
-      "line": 235,
-      "textOrKey": "Picture in picture",
-      "suggestedKey": "Todo_PictureInPicture",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/components/middle/composer/AttachMenu.tsx:222:Replace an attachment",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/middle/composer/AttachMenu.tsx",
-      "line": 222,
-      "textOrKey": "Replace an attachment",
-      "suggestedKey": "Todo_ReplaceAnAttachment",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
     },
     {
       "id": "hc:src/components/middle/composer/BotMenuButton.tsx:51:Open bot command keyboard",
@@ -318,7 +263,7 @@
       "line": 83,
       "textOrKey": "JoinRequestDismissAll",
       "occurrences": 1,
-      "missingLanguages": "id,pt,tet,zh-hans",
+      "missingLanguages": "pt,tet",
       "officialLanguages": [
         "en",
         "ja",
@@ -330,7 +275,7 @@
         "uz",
         "zh-hant"
       ],
-      "reason": "Missing in 4 languages (new dictionary)"
+      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
     },
     {
       "id": "key:new:MediaSizeB",
@@ -1406,9 +1351,9 @@
       "line": 219,
       "textOrKey": "DaysAgo",
       "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
+      "missingLanguages": "pt,tet",
       "officialLanguages": [],
-      "reason": "Missing in 9 languages (new dictionary: id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant)"
+      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
     },
     {
       "id": "key:old:DiscussionLinkGroup",
@@ -1434,19 +1379,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:EmptyGroupInfo.Line3",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/middle/NoMessages.tsx",
-      "line": 105,
-      "textOrKey": "EmptyGroupInfo.Line3",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
     },
     {
       "id": "key:old:EnableSomeReactionsInfo",
@@ -1730,9 +1662,9 @@
       "line": 215,
       "textOrKey": "HoursAgo",
       "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
+      "missingLanguages": "pt,tet",
       "officialLanguages": [],
-      "reason": "Missing in 9 languages (new dictionary: id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant)"
+      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
     },
     {
       "id": "key:old:JustNowAgo",
@@ -1829,9 +1761,9 @@
       "line": 211,
       "textOrKey": "MinutesAgo",
       "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
+      "missingLanguages": "pt,tet",
       "officialLanguages": [],
-      "reason": "Missing in 9 languages (new dictionary: id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant)"
+      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
     },
     {
       "id": "key:old:Monetization.Intro.Split.Text",
@@ -2993,19 +2925,6 @@
       "reason": "Missing in 17 languages (old dictionary)"
     },
     {
-      "id": "key:old:VoiceMessagesRestrictedByPrivacy",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/common/Composer.tsx",
-      "line": 2292,
-      "textOrKey": "VoiceMessagesRestrictedByPrivacy",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:WebBot.Account.Desclaimer.Desc",
       "kind": "missing_key",
       "dict": "old",
@@ -3471,19 +3390,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:lng_subscribe_tag_link",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/middle/message/reactions/ReactionSelector.tsx",
-      "line": 167,
-      "textOrKey": "lng_subscribe_tag_link",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:lng_username_purchase_available",
       "kind": "missing_key",
       "dict": "old",
@@ -3521,6 +3427,115 @@
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
       "reason": "Missing in 25 languages (old dictionary)"
+    },
+    {
+      "id": "key:new:Reset",
+      "kind": "missing_key",
+      "dict": "new",
+      "category": 2,
+      "file": "src/components/common/StickerSet.tsx",
+      "line": 340,
+      "textOrKey": "Reset",
+      "occurrences": 1,
+      "missingLanguages": "pt,tet",
+      "officialLanguages": [
+        "en",
+        "kk",
+        "ko",
+        "ms",
+        "ru",
+        "ta",
+        "uz",
+        "vi",
+        "zh-hans",
+        "zh-hant"
+      ],
+      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
+    },
+    {
+      "id": "key:new:SettingsPasscodeEnabled",
+      "kind": "missing_key",
+      "dict": "new",
+      "category": 2,
+      "file": "src/components/left/settings/passcode/SettingsPasscodeEnabled.tsx",
+      "line": 43,
+      "textOrKey": "SettingsPasscodeEnabled",
+      "occurrences": 1,
+      "missingLanguages": "id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant",
+      "officialLanguages": [
+        "en",
+        "ja"
+      ],
+      "reason": "Missing in 9 languages (new dictionary)"
+    },
+    {
+      "id": "key:new:DownloadKeepAppOpen",
+      "kind": "missing_key",
+      "dict": "new",
+      "category": 2,
+      "file": "src/components/main/DownloadManager.tsx",
+      "line": 89,
+      "textOrKey": "DownloadKeepAppOpen",
+      "occurrences": 1,
+      "missingLanguages": "bn,hi,id,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur,vi,zh-hans",
+      "officialLanguages": [
+        "en",
+        "ja",
+        "kk",
+        "ko",
+        "ms",
+        "ru",
+        "ta",
+        "uz",
+        "zh-hant"
+      ],
+      "reason": "Missing in 17 languages (new dictionary)"
+    },
+    {
+      "id": "key:new:VideoPlayerPictureInPicture",
+      "kind": "missing_key",
+      "dict": "new",
+      "category": 2,
+      "file": "src/components/mediaViewer/VideoPlayerControls.tsx",
+      "line": 235,
+      "textOrKey": "VideoPlayerPictureInPicture",
+      "occurrences": 1,
+      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
+      "officialLanguages": [
+        "en",
+        "ja",
+        "kk",
+        "ko",
+        "ms",
+        "ru",
+        "ta",
+        "uz",
+        "zh-hant"
+      ],
+      "reason": "Missing in 14 languages (new dictionary)"
+    },
+    {
+      "id": "key:new:AriaReplaceAttachment",
+      "kind": "missing_key",
+      "dict": "new",
+      "category": 2,
+      "file": "src/components/middle/composer/AttachMenu.tsx",
+      "line": 222,
+      "textOrKey": "AriaReplaceAttachment",
+      "occurrences": 1,
+      "missingLanguages": "bn,hi,id,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur,vi,zh-hans",
+      "officialLanguages": [
+        "en",
+        "ja",
+        "kk",
+        "ko",
+        "ms",
+        "ru",
+        "ta",
+        "uz",
+        "zh-hant"
+      ],
+      "reason": "Missing in 17 languages (new dictionary)"
     }
   ],
   "category3_hidden_or_dev": [

@@ -3235,3 +3235,7 @@
 "FilterByUser" = "பயனரால் வடிகட்டு";
 "BotUsers_one" = "{count} மாதாந்திரப் பயனர்";
 "BotUsers_other" = "{count} மாதாந்திரப் பயனர்கள்";
+"Reset" = "மீட்டமை";
+"DownloadKeepAppOpen" = "பதிவிறக்கம் தொடங்கியது. முடியும்வரை செயலியை மூட வேண்டாம்.";
+"AriaReplaceAttachment" = "இணைப்பை மாற்று";
+"VideoPlayerPictureInPicture" = "படத்தில்-படம்";

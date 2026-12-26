@@ -3235,3 +3235,7 @@
 "VideoUnsupportedMobile" = "この動画はこの端末では再生できません。";
 "BotUsers_one" = "月間ユーザー {count}人";
 "BotUsers_other" = "月間ユーザー {count}人";
+"Reset" = "リセット";
+"DownloadKeepAppOpen" = "ダウンロードを開始しました。完了するまでアプリを閉じないでください。";
+"AriaReplaceAttachment" = "添付ファイルを置き換える";
+"VideoPlayerPictureInPicture" = "ピクチャー in ピクチャー";

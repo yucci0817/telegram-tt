@@ -49,3 +49,15 @@
 "SettingsSendEnterDescription" = "Нажмите Shift + Enter для новой строки";
 "FilterByUser" = "Фильтр по участнику";
 "BotUsers_one" = "{count} пользователь в месяц";
+"DaysAgo_one" = "{count} день назад";
+"DaysAgo_few" = "{count} дня назад";
+"DaysAgo_many" = "{count} дней назад";
+"DaysAgo_other" = "{count} дня назад";
+"HoursAgo_one" = "{count} час назад";
+"HoursAgo_few" = "{count} часа назад";
+"HoursAgo_many" = "{count} часов назад";
+"HoursAgo_other" = "{count} часа назад";
+"MinutesAgo_one" = "{count} минуту назад";
+"MinutesAgo_few" = "{count} мин. назад";
+"MinutesAgo_many" = "{count} мин. назад";
+"MinutesAgo_other" = "{count} мин. назад";

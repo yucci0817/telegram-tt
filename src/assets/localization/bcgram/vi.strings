@@ -3235,3 +3235,5 @@
 "BotUsers_one" = "{count} người dùng hằng tháng";
 "FilterByUser" = "Lọc bởi người dùng";
 "BotUsers_other" = "{count} người dùng mỗi tháng";
+"Reset" = "Đặt lại";
+"VideoPlayerPictureInPicture" = "Hình trong hình";

@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "Бул видеону бул түзмөктө ойнотууга болбойт.";
 "BotUsers_one" = "Айына {count} колдонуучу";
 "BotUsers_other" = "Айына {count} колдонуучу";
+"Reset" = "Баштапкы абалга кайтаруу";

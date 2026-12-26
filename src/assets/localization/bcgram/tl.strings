@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "Hindi mapatugtog ang video na ito sa device na ito.";
 "BotUsers_one" = "{count} buwanang user";
 "BotUsers_other" = "{count} buwanang user";
+"Reset" = "I-reset";

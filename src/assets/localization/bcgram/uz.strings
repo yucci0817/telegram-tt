@@ -3235,3 +3235,7 @@
 "FilterByUser" = "Foydalanuvchi boʻyicha filtrlash";
 "BotUsers_one" = "{count} oylik foydalanuvchi";
 "BotUsers_other" = "{count} oylik foydalanuvchi";
+"Reset" = "Tiklash";
+"DownloadKeepAppOpen" = "Yuklab olish boshlandi. U tugaguncha ilovani yopmang.";
+"AriaReplaceAttachment" = "Biriktirmani almashtirish";
+"VideoPlayerPictureInPicture" = "Tasvir ustida tasvir";

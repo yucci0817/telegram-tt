@@ -232,7 +232,7 @@ const VideoPlayerControls: FC<OwnProps> = ({
         </Button>
         {isPictureInPictureSupported && (
           <Button
-            ariaLabel="Picture in picture"
+            ariaLabel={newLang('VideoPlayerPictureInPicture')}
             size="tiny"
             color="translucent-white"
             className="fullscreen"

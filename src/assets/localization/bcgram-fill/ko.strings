@@ -48,3 +48,9 @@
 "SettingsSendEnterDescription" = "Shift + Enter로 줄바꿈";
 "FilterByUser" = "사용자로 필터링";
 "BotUsers_other" = "월간 사용자 {count}명";
+"DaysAgo_one" = "{count}일 전";
+"DaysAgo_other" = "{count}일 전";
+"HoursAgo_one" = "{count}시간 전";
+"HoursAgo_other" = "{count}시간 전";
+"MinutesAgo_one" = "{count}분 전";
+"MinutesAgo_other" = "{count}분 전";

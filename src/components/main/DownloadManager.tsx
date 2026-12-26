@@ -10,6 +10,7 @@ import download from '../../util/download';
 import generateUniqueId from '../../util/generateUniqueId';
 import * as mediaLoader from '../../util/mediaLoader';
 
+import useLang from '../../hooks/useLang';
 import useLastCallback from '../../hooks/useLastCallback';
 import useRunDebounced from '../../hooks/useRunDebounced';
 
@@ -26,6 +27,7 @@ const DownloadManager = ({
   activeDownloads,
 }: StateProps) => {
   const { cancelMediaHashDownloads, showNotification } = getActions();
+  const lang = useLang();
 
   const runDebounced = useRunDebounced(GLOBAL_UPDATE_DEBOUNCE, true);
 
@@ -85,7 +87,7 @@ const DownloadManager = ({
 
           downloadWindow?.addEventListener('beforeunload', () => {
             showNotification({
-              message: 'Download started. Please, do not close the app before it is finished.',
+              message: lang('DownloadKeepAppOpen'),
             });
           }, { once: true });
         } else if (result) {
@@ -95,7 +97,7 @@ const DownloadManager = ({
         handleMediaDownloaded(mediaHash);
       });
     });
-  }, [activeDownloads]);
+  }, [activeDownloads, lang]);
 
   return undefined;
 };

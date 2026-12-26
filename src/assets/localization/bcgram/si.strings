@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "මෙම වීඩියෝව මෙම උපාංගයේ වාදනය කළ නොහැක.";
 "BotUsers_one" = "මාසික පරිශීලක {count}";
 "BotUsers_other" = "මාසික පරිශීලකයින් {count}";
+"Reset" = "යළි පිහිටුවන්න";

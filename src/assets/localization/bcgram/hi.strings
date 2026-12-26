@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "यह वीडियो इस डिवाइस पर चलाया नहीं जा सकता।";
 "BotUsers_one" = "{count} मासिक उपयोगकर्ता";
 "BotUsers_other" = "{count} मासिक उपयोगकर्ता";
+"Reset" = "रीसेट करें";

@@ -2046,6 +2046,10 @@ export interface LangPair {
   'Undo': undefined;
   'Redo': undefined;
   'ResetCrop': undefined;
+  'Reset': undefined;
+  'DownloadKeepAppOpen': undefined;
+  'AriaReplaceAttachment': undefined;
+  'VideoPlayerPictureInPicture': undefined;
   'CustomColor': undefined;
   'Size': undefined;
   'Tool': undefined;

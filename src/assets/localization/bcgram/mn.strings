@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "Энэ видеог энэ төхөөрөмж дээр тоглуулах боломжгүй.";
 "BotUsers_one" = "Сарын {count} хэрэглэгч";
 "BotUsers_other" = "Сарын {count} хэрэглэгч";
+"Reset" = "Дахин тохируулах";

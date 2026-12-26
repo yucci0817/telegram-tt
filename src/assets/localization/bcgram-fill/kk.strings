@@ -50,3 +50,9 @@
 "FilterByUser" = "Қолданушы сүзгісі";
 "BotUsers_one" = "Айына {count} қолданушы";
 "BotUsers_other" = "Айына {count} қолданушы";
+"DaysAgo_one" = "{count} күн бұрын";
+"DaysAgo_other" = "{count} күн бұрын";
+"HoursAgo_one" = "{count} сағат бұрын";
+"HoursAgo_other" = "{count} сағат бұрын";
+"MinutesAgo_one" = "{count} минут бұрын";
+"MinutesAgo_other" = "{count} минут бұрын";

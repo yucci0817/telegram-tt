@@ -3235,3 +3235,4 @@
 "VideoUnsupportedMobile" = "ວິດີໂອນີ້ບໍ່ສາມາດຫຼິ້ນໃນອຸປະກອນນີ້ໄດ້.";
 "BotUsers_one" = "ຜູ້ໃຊ້ລາຍເດືອນ {count} ຄົນ";
 "BotUsers_other" = "ຜູ້ໃຊ້ລາຍເດືອນ {count} ຄົນ";
+"Reset" = "ຣີເຊັດ";

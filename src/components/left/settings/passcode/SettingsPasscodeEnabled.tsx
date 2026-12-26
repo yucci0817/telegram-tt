@@ -7,6 +7,7 @@ import { SettingsScreens } from '../../../../types';
 import { LOCAL_TGS_URLS } from '../../../common/helpers/animatedAssets';
 
 import useHistoryBack from '../../../../hooks/useHistoryBack';
+import useLang from '../../../../hooks/useLang';
 import useOldLang from '../../../../hooks/useOldLang';
 
 import AnimatedIconWithPreview from '../../../common/AnimatedIconWithPreview';
@@ -25,6 +26,7 @@ const SettingsPasscodeEnabled: FC<OwnProps> = ({
 }) => {
   const { openSettingsScreen } = getActions();
   const lang = useOldLang();
+  const newLang = useLang();
 
   useHistoryBack({ isActive, onBack: onReset });
 
@@ -39,7 +41,7 @@ const SettingsPasscodeEnabled: FC<OwnProps> = ({
         />
 
         <p className="settings-item-description mb-3" dir="auto">
-          Local passcode is enabled.
+          {newLang('SettingsPasscodeEnabled')}
         </p>
       </div>
 

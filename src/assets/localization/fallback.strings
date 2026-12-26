@@ -3235,3 +3235,7 @@
 "BotUsers_other" = "{count} monthly users";
 "VideoUnsupportedDesktop" = "This video cannot be played in your browser.";
 "VideoUnsupportedMobile" = "This video cannot be played on this device.";
+"Reset" = "Reset";
+"DownloadKeepAppOpen" = "Download started. Please, do not close the app before it is finished.";
+"AriaReplaceAttachment" = "Replace an attachment";
+"VideoPlayerPictureInPicture" = "Picture-in-Picture";

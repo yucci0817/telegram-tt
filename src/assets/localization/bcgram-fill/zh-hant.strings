@@ -48,3 +48,9 @@
 "ActionSuggestedVideoTitle" = "建議的影片";
 "FilterByUser" = "依用戶篩選";
 "BotUsers_other" = "月活躍用戶 {count} 人";
+"DaysAgo_one" = "{count} 天前";
+"DaysAgo_other" = "{count} 天前";
+"HoursAgo_one" = "{count} 小時以前";
+"HoursAgo_other" = "{count} 小時以前";
+"MinutesAgo_one" = "{count} 分鐘以前";
+"MinutesAgo_other" = "{count} 分鐘以前";

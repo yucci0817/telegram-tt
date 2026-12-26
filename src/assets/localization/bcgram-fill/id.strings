@@ -1561,3 +1561,12 @@
 "RichEditorFormula" = "Persamaan";
 "FilterByUser" = "Saring berdasarkan pengguna";
 "BotUsers_other" = "{count} pengguna bulanan";
+"Reset" = "Atur ulang";
+"VideoPlayerPictureInPicture" = "Gambar-dalam-Gambar";
+"JoinRequestDismissAll" = "Abaikan Semua";
+"DaysAgo_one" = "{count} hari yang lalu";
+"DaysAgo_other" = "{count} hari yang lalu";
+"HoursAgo_one" = "{count} jam yang lalu";
+"HoursAgo_other" = "{count} jam yang lalu";
+"MinutesAgo_one" = "{count} menit yang lalu";
+"MinutesAgo_other" = "{count} menit yang lalu";
