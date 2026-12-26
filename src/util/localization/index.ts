@@ -268,12 +268,15 @@ async function initBootLocalization(langCode: string, canLoadFromServer?: boolea
     langPack = cachedData.langPack;
     language = cachedData.language;
     createFormatters();
+    updateDocumentLanguage(language);
     updateFillPack(await loadFillPack(langCode));
 
     fetchDifference();
   } else if (canLoadFromServer) {
     // The official pack takes seconds to arrive, or never does: our file speaks until then
     updateFillPack(await loadFillPack(langCode));
+    // Screen readers pick the voice by this, so it has to follow the words on the page
+    if (fillLangPack) document.documentElement.lang = langCode;
     translationFn = createTranslationFn();
     scheduleCallbacks();
     bootStringsReady.resolve();

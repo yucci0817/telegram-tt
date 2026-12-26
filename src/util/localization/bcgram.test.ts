@@ -73,6 +73,34 @@ describe('BCGram localization', () => {
     expect(document.documentElement.lang).toBe('ur');
   });
 
+  it('names the language on the page while the official pack is still missing', async () => {
+    document.documentElement.lang = 'en';
+    mockServer([]);
+    const localization = await load();
+    await localization.initLocalization('ko', true);
+    expect(document.documentElement.lang).toBe('ko');
+  });
+
+  it('leaves the page in English when there are no words for the language', async () => {
+    document.documentElement.lang = 'en';
+    mockServer([]);
+    const localization = await load();
+    await localization.initLocalization('fr', true);
+    expect(document.documentElement.lang).toBe('en');
+  });
+
+  it('names the language on the page when it starts from the cached pack', async () => {
+    document.documentElement.lang = 'en';
+    mockServer([]);
+    const localization = await load();
+    const { MAIN_IDB_STORE } = await import('../browser/idb');
+    vi.mocked(MAIN_IDB_STORE.get).mockResolvedValueOnce({
+      langPack: { langCode: 'ko', version: 1, strings: { Back: 'server-back' } }, language: koreanLanguage,
+    });
+    await localization.initLocalization('ko', true);
+    expect(document.documentElement.lang).toBe('ko');
+  });
+
   it('marks Urdu, and only it among these, as right-to-left', async () => {
     const localization = await load();
     await localization.initLocalization('ur', true);
