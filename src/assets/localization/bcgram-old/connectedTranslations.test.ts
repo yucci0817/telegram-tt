@@ -149,6 +149,13 @@ const PARTIAL_CONNECTED: Array<{ key: string; english: string; langs: string[] }
 ];
 
 const CONNECTED_KEYS = Object.keys(ENGLISH_SUBSTITUTE);
+// Keys whose standard localized form legitimately equals the English text
+const ALLOWED_SAME_AS_ENGLISH: Record<string, Set<string>> = {
+  // Card security code acronym stays "CVC" across languages
+  lng_payments_card_cvc: new Set(LANGUAGES),
+  // "Total" is the standard Portuguese spelling as well
+  'Checkout.TotalAmount': new Set(['pt']),
+};
 const ALL_SUBSTITUTE = {
   ...ENGLISH_SUBSTITUTE,
   ...Object.fromEntries(PARTIAL_CONNECTED.map(({ key, english }) => [key, english])),
@@ -178,10 +185,12 @@ describe('connected translations through the old provider', () => {
 
       expect(rendered, `${langCode}:${key} should be non-empty`).toBeTruthy();
       expect(rendered, `${langCode}:${key} should not fall back to key`).not.toBe(key);
-      expect(
-        rendered.trim().toLowerCase(),
-        `${langCode}:${key} should not equal English`,
-      ).not.toBe(english.toLowerCase());
+      if (!ALLOWED_SAME_AS_ENGLISH[key]?.has(langCode)) {
+        expect(
+          rendered.trim().toLowerCase(),
+          `${langCode}:${key} should not equal English`,
+        ).not.toBe(english.toLowerCase());
+      }
       expect(viaHelper, `${langCode}:${key} oldTranslate should match getTranslationFn`).toBe(rendered);
     });
   });

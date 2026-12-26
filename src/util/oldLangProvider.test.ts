@@ -303,4 +303,57 @@ describe('the old provider with our bundled strings', () => {
 
     expect(stored.langCode).toBe('ja');
   });
+
+  it('uses otherValue when `one` is selected for a count other than 1 and omits a placeholder (tl)', async () => {
+    serve({
+      tl: {
+        'LastSeen.MinutesAgo': {
+          oneValue: 'one-fixed',
+          otherValue: '%@ other',
+        },
+      },
+    });
+    const lang = await load('tl');
+
+    expect(lang('LastSeen.MinutesAgo', 1)).toBe('one-fixed');
+    [0, 2, 3, 4, 5, 21].forEach((amount) => {
+      expect(lang('LastSeen.MinutesAgo', amount)).toBe(`${amount} other`);
+    });
+  });
+
+  it.each(['bn', 'hi', 'pt', 'si', 'vi'])(
+    'uses otherValue for 0 in %s when `one` omits a placeholder',
+    async (langCode) => {
+      serve({
+        [langCode]: {
+          'LastSeen.MinutesAgo': {
+            oneValue: 'one-fixed',
+            otherValue: '%@ other',
+          },
+        },
+      });
+      const lang = await load(langCode);
+
+      expect(lang('LastSeen.MinutesAgo', 0)).toBe('0 other');
+      expect(lang('LastSeen.MinutesAgo', 1)).toBe('one-fixed');
+      expect(lang('LastSeen.MinutesAgo', 2)).toBe('2 other');
+    },
+  );
+
+  it('keeps oneValue in Russian when it contains a placeholder for 1 and 21', async () => {
+    serve({
+      ru: {
+        Participants: {
+          oneValue: '%d one',
+          fewValue: '%d few',
+          manyValue: '%d many',
+          otherValue: '%d other',
+        },
+      },
+    });
+    const lang = await load('ru');
+
+    expect(lang('Participants', 1)).toBe('1 one');
+    expect(lang('Participants', 21)).toBe('21 one');
+  });
 });

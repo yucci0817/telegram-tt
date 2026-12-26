@@ -313,7 +313,19 @@ function resolveLangBindingInScope(scopeNode: ts.Node, sf: ts.SourceFile): DictK
     }
   }
 
-  const body = ts.isFunctionLike(scopeNode) ? scopeNode.body : scopeNode;
+  const body: ts.Node | undefined = ts.isFunctionLike(scopeNode)
+    ? (
+      ts.isFunctionDeclaration(scopeNode)
+      || ts.isFunctionExpression(scopeNode)
+      || ts.isArrowFunction(scopeNode)
+      || ts.isMethodDeclaration(scopeNode)
+      || ts.isGetAccessorDeclaration(scopeNode)
+      || ts.isSetAccessorDeclaration(scopeNode)
+      || ts.isConstructorDeclaration(scopeNode)
+        ? scopeNode.body
+        : undefined
+    )
+    : scopeNode;
   if (!body) return undefined;
 
   const statements = ts.isBlock(body)

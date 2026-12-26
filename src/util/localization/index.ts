@@ -49,6 +49,7 @@ import initialStrings from '../../assets/localization/initialStrings';
 const FALLBACK_LANG_CODE = 'en';
 const LANGPACK_STORE_PREFIX = 'langpack-';
 const FORMATTERS_FALLBACK_LANG = FALLBACK_LANG_CODE;
+const HAS_PLACEHOLDER_REGEX = /\{[^{}]+\}/;
 
 // BCGram: BridgeCore says `zh-hans`, the server's pack may only be known as `zh-hans-raw`. Tried in order.
 const SERVER_LANG_CODES: Record<string, string[]> = {
@@ -487,9 +488,18 @@ function getString(langKey: LangKey, count: number) {
 
   const pluralSuffix = formatters?.pluralRules.select(count) || 'other';
 
-  const string = isPluralLangString(langPackStringValue)
-    ? (langPackStringValue[pluralSuffix] || langPackStringValue.other)
-    : langPackStringValue;
+  let string: string | undefined;
+  if (isPluralLangString(langPackStringValue)) {
+    const picked = langPackStringValue[pluralSuffix];
+    // Locales such as tl (0, 2, 3, 5, ...) and bn/hi/pt/si/vi (0) select `one` for counts other than 1;
+    // when `one` has no placeholder and hardcodes "1", fall back to `other`.
+    string = (
+      pluralSuffix === 'one' && count !== 1
+      && picked && !HAS_PLACEHOLDER_REGEX.test(picked) && langPackStringValue.other
+    ) ? langPackStringValue.other : (picked || langPackStringValue.other);
+  } else {
+    string = langPackStringValue;
+  }
 
   return string;
 }

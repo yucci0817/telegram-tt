@@ -158,4 +158,62 @@ describe('BCGram localization', () => {
     expect(localization.getTranslationFn()('Back')).toBe('server-back');
     expect(localization.getTranslationFn().languageInfo.langCode).toBe(langCode);
   });
+
+  it.each([
+    ['tl', [0, 1, 2, 3, 4, 5, 21], { one: 'one-fixed', other: '{count} other' }],
+    ['bn', [0, 1, 2], { one: 'one-fixed', other: '{count} other' }],
+    ['hi', [0, 1, 2], { one: 'one-fixed', other: '{count} other' }],
+    ['pt', [0, 1, 2], { one: 'one-fixed', other: '{count} other' }],
+    ['si', [0, 1, 2], { one: 'one-fixed', other: '{count} other' }],
+    ['vi', [0, 1, 2], { one: 'one-fixed', other: '{count} other' }],
+  ])('falls back to other when %s selects `one` without a placeholder for counts other than 1', async (
+    langCode,
+    counts,
+    forms,
+  ) => {
+    vi.doMock('../../assets/localization/bcgram-fill', () => ({
+      loadBcgramFillData: vi.fn((code: string) => Promise.resolve(code === langCode ? {
+        langPack: { langCode, version: 1, strings: { TestMinutesAgo: forms } },
+        language: {
+          ...koreanLanguage, langCode, pluralCode: langCode,
+        },
+      } : undefined)),
+    }));
+    callApi.mockImplementation((method: string, { langCode: code }: { langCode: string }) => {
+      if (method === 'fetchLanguage') return Promise.resolve({ ...koreanLanguage, langCode: code, pluralCode: code });
+      if (method === 'fetchLangPack') return Promise.resolve({ version: 1, strings: {} });
+      return Promise.resolve(undefined);
+    });
+    const localization = await import('./index');
+    await localization.initLocalization(langCode, true);
+    const lang = localization.getTranslationFn();
+
+    counts.forEach((count) => {
+      const rendered = lang('TestMinutesAgo' as never, { count } as never, { pluralValue: count });
+      expect(rendered).toBe(count === 1 ? 'one-fixed' : `${count} other`);
+    });
+  });
+
+  it('keeps the one form in Russian when it contains a placeholder for 1 and 21', async () => {
+    const forms = {
+      one: '{count} one', few: '{count} few', many: '{count} many', other: '{count} other',
+    };
+    vi.doMock('../../assets/localization/bcgram-fill', () => ({
+      loadBcgramFillData: vi.fn((code: string) => Promise.resolve(code === 'ru' ? {
+        langPack: { langCode: 'ru', version: 1, strings: { TestMinutesAgo: forms } },
+        language: { ...koreanLanguage, langCode: 'ru', pluralCode: 'ru' },
+      } : undefined)),
+    }));
+    callApi.mockImplementation((method: string, { langCode: code }: { langCode: string }) => {
+      if (method === 'fetchLanguage') return Promise.resolve({ ...koreanLanguage, langCode: code, pluralCode: code });
+      if (method === 'fetchLangPack') return Promise.resolve({ version: 1, strings: {} });
+      return Promise.resolve(undefined);
+    });
+    const localization = await import('./index');
+    await localization.initLocalization('ru', true);
+    const lang = localization.getTranslationFn();
+
+    expect(lang('TestMinutesAgo' as never, { count: 1 } as never, { pluralValue: 1 })).toBe('1 one');
+    expect(lang('TestMinutesAgo' as never, { count: 21 } as never, { pluralValue: 21 })).toBe('21 one');
+  });
 });

@@ -30,6 +30,7 @@ export interface LangFn {
 }
 
 const SUBSTITUTION_REGEX = /%\d?\$?[sdf@]/g;
+const HAS_SUBSTITUTION_REGEX = /%\d?\$?[sdf@]/;
 // BCGram: the callers of the other strings pass values in the order of the English text, not by number
 const NUMBERED_KEYS = new Set(['Of', 'formatDateAtTime']);
 const PLURAL_OPTIONS = ['value', 'zeroValue', 'oneValue', 'twoValue', 'fewValue', 'manyValue', 'otherValue'] as const;
@@ -341,6 +342,24 @@ function processTemplate(template: string, value: any, isNumbered: boolean) {
   }, initialValue || '');
 }
 
+// BCGram: locales such as tl (0, 2, 3, 5, ...) and bn/hi/pt/si/vi (0) select `one` for counts other than 1;
+// when `one` has no placeholder and hardcodes "1", fall back to `other`.
+function pickPluralTemplate(
+  langString: Exclude<ApiOldLangString, string>,
+  option: (typeof PLURAL_OPTIONS)[number],
+  amount: number | undefined,
+) {
+  const picked = langString[option];
+  if (
+    option === 'oneValue' && amount !== 1
+    && picked && !HAS_SUBSTITUTION_REGEX.test(picked) && langString.otherValue
+  ) {
+    return langString.otherValue;
+  }
+
+  return picked || langString.otherValue;
+}
+
 function processTranslation(
   langString: ApiOldLangString | undefined, key: string, value?: any, format?: 'i', pluralValue?: number,
 ) {
@@ -357,7 +376,7 @@ function processTranslation(
   } else if (shouldUseIntl) {
     const option = amount !== undefined ? getIntlPluralOption(langCode, amount) : 'otherValue';
     // `value` is the form of older cached strings
-    template = langString && (langString[option] || langString.otherValue || (langString as any).value);
+    template = langString && (pickPluralTemplate(langString, option, amount) || (langString as any).value);
   } else {
     const option = amount !== undefined ? getPluralOption(amount) : 'value';
     template = option === 'value'
@@ -365,7 +384,7 @@ function processTranslation(
       // BCGram: server plural strings have no `value`, only the plural forms
       ? (typeof langString === 'object' ? (langString as any).value || langString.otherValue : langString)
       : typeof langString === 'object'
-        ? langString[option] || langString.otherValue
+        ? pickPluralTemplate(langString, option, amount)
         : undefined;
   }
 
