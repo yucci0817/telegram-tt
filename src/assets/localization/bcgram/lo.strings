@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "ຜູ້ໃຊ້ລາຍເດືອນ {count} ຄົນ";
 "BotUsers_other" = "ຜູ້ໃຊ້ລາຍເດືອນ {count} ຄົນ";
 "Reset" = "ຣີເຊັດ";
+"DownloadKeepAppOpen" = "ເລີ່ມດາວໂຫຼດແລ້ວ. ກະລຸນາຢ່າປິດແອັບກ່ອນການດາວໂຫຼດຈະສຳເລັດ.";
+"ErrorJoinVoiceChat" = "ບໍ່ສາມາດເຂົ້າຮ່ວມການສົນທະນາດ້ວຍສຽງໄດ້";
+"ErrorSetPasscode" = "ບໍ່ສາມາດຕັ້ງລະຫັດຜ່ານໄດ້";
+"AriaOpenBotCommands" = "ເປີດແປ້ນພິມຄຳສັ່ງບັອດ";
+"VideoPlayerPictureInPicture" = "ຮູບຊ້ອນຮູບ";
+"AriaReplaceAttachment" = "ປ່ຽນໄຟລ໌ແນບ";
+"ErrorVoiceChatInactive" = "ການສົນທະນາດ້ວຍສຽງນີ້ບໍ່ໄດ້ເປີດໃຊ້ງານຢູ່";
+"ErrorUserNotFound" = "ບໍ່ພົບຜູ້ໃຊ້ນີ້";

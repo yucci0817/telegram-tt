@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "អ្នកប្រើប្រាស់ប្រចាំខែ {count} នាក់";
 "BotUsers_other" = "អ្នកប្រើប្រាស់ប្រចាំខែ {count} នាក់";
 "Reset" = "កំណត់ឡើងវិញ";
+"DownloadKeepAppOpen" = "បានចាប់ផ្តើមទាញយក។ សូមកុំបិទកម្មវិធីមុនពេលការទាញយកបានបញ្ចប់។";
+"ErrorJoinVoiceChat" = "បរាជ័យក្នុងការចូលរួមការជជែកជាសំឡេង";
+"ErrorSetPasscode" = "បរាជ័យក្នុងការកំណត់លេខកូដសម្ងាត់";
+"AriaOpenBotCommands" = "បើកក្តារចុចពាក្យបញ្ជា Bot";
+"VideoPlayerPictureInPicture" = "រូបភាពក្នុងរូបភាព";
+"AriaReplaceAttachment" = "ជំនួសឯកសារភ្ជាប់";
+"ErrorVoiceChatInactive" = "ការជជែកជាសំឡេងនេះមិនកំពុងដំណើរការទេ";
+"ErrorUserNotFound" = "មិនមានអ្នកប្រើប្រាស់នេះទេ";

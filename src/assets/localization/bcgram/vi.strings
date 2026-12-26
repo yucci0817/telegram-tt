@@ -3237,3 +3237,10 @@
 "BotUsers_other" = "{count} người dùng mỗi tháng";
 "Reset" = "Đặt lại";
 "VideoPlayerPictureInPicture" = "Hình trong hình";
+"DownloadKeepAppOpen" = "Đã bắt đầu tải xuống. Vui lòng không đóng ứng dụng trước khi hoàn tất.";
+"ErrorJoinVoiceChat" = "Không thể tham gia cuộc trò chuyện thoại";
+"ErrorSetPasscode" = "Không thể thiết lập mã khóa";
+"AriaOpenBotCommands" = "Mở bàn phím lệnh của bot";
+"AriaReplaceAttachment" = "Thay thế tệp đính kèm";
+"ErrorVoiceChatInactive" = "Cuộc trò chuyện thoại này hiện không hoạt động";
+"ErrorUserNotFound" = "Người dùng không tồn tại";

@@ -62,3 +62,10 @@
 "MinutesAgo_many" = "{count} мин. назад";
 "MinutesAgo_other" = "{count} мин. назад";
 "AtDateAgo" = "{date}";
+"ProfilePlaylistEmpty" = "Музыка пока не добавлена";
+"ErrorJoinVoiceChat" = "Не удалось присоединиться к голосовому чату";
+"ErrorSetPasscode" = "Не удалось установить код-пароль";
+"SettingsPasscodeEnabled" = "Локальный код-пароль включён.";
+"AriaOpenBotCommands" = "Открыть клавиатуру команд бота";
+"ErrorVoiceChatInactive" = "Этот голосовой чат неактивен";
+"ErrorUserNotFound" = "Пользователь не существует";

@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "Айына {count} колдонуучу";
 "BotUsers_other" = "Айына {count} колдонуучу";
 "Reset" = "Баштапкы абалга кайтаруу";
+"DownloadKeepAppOpen" = "Жүктөп алуу башталды. Ал аяктаганга чейин колдонмону жаппаңыз.";
+"ErrorJoinVoiceChat" = "Үн чатына кошулуу мүмкүн болгон жок";
+"ErrorSetPasscode" = "Код-пароль орнотуу мүмкүн болгон жок";
+"AriaOpenBotCommands" = "Бот буйруктарынын баскычтобун ачуу";
+"VideoPlayerPictureInPicture" = "Сүрөт ичинде сүрөт";
+"AriaReplaceAttachment" = "Тиркемени алмаштыруу";
+"ErrorVoiceChatInactive" = "Бул үн чаты учурда иштебей турат";
+"ErrorUserNotFound" = "Колдонуучу жок";

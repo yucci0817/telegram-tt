@@ -25,7 +25,7 @@ const keys: Record<string, { plural: boolean; tokens: string[] }> = KEYS;
 describe('bundled strings of the old provider', () => {
   it('exist for exactly the languages that need them', () => {
     expect(Object.keys(PACKS).sort()).toEqual(LANGUAGES.map((code) => `./${code}.json`).sort());
-    expect(Object.keys(keys)).toHaveLength(1159);
+    expect(Object.keys(keys)).toHaveLength(1213);
   });
 
   it.each(LANGUAGES)('%s holds only known keys, with the expected placeholders in order', (code) => {
@@ -39,7 +39,7 @@ describe('bundled strings of the old provider', () => {
       }
 
       Object.entries(typeof value === 'string' ? { value } : value!).forEach(([form, text]: [string, string]) => {
-        if (key === 'lng_credits_box_out_about') {
+        if (key === 'lng_credits_box_out_about' || key === 'lng_mini_apps_disclaimer_button') {
           if (!text.trim() || /\\/.test(text) || (text.match(/\{link\}/g) || []).length !== 1) {
             wrong.push(key);
           }

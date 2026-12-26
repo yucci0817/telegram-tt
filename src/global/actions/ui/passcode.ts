@@ -65,7 +65,7 @@ addActionHandler('setPasscode', async (global, actions, payload): Promise<void> 
     setGlobal(global);
 
     actions.showNotification({
-      message: 'Failed to set passcode',
+      message: { key: 'ErrorSetPasscode' },
       tabId,
     });
     actions.openSettingsScreen({ screen: SettingsScreens.PasscodeDisabled, tabId });

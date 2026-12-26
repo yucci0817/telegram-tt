@@ -55,3 +55,10 @@
 "MinutesAgo_one" = "{count} minit yang lalu";
 "MinutesAgo_other" = "{count} minit yang lalu";
 "AtDateAgo" = "{date}";
+"ProfilePlaylistEmpty" = "Tiada muzik ditambah lagi";
+"ErrorJoinVoiceChat" = "Gagal menyertai sembang suara";
+"ErrorSetPasscode" = "Gagal menetapkan kod laluan";
+"SettingsPasscodeEnabled" = "Kod laluan tempatan didayakan.";
+"AriaOpenBotCommands" = "Buka papan kekunci arahan bot";
+"ErrorVoiceChatInactive" = "Sembang suara ini tidak aktif";
+"ErrorUserNotFound" = "Pengguna tidak wujud";

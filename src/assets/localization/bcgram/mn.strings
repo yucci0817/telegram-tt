@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "Сарын {count} хэрэглэгч";
 "BotUsers_other" = "Сарын {count} хэрэглэгч";
 "Reset" = "Дахин тохируулах";
+"DownloadKeepAppOpen" = "Татаж эхэллээ. Дуустал нь аппликейшнийг бүү хаана уу.";
+"ErrorJoinVoiceChat" = "Дуут чатад нэгдэж чадсангүй";
+"ErrorSetPasscode" = "Нууц код тохируулж чадсангүй";
+"AriaOpenBotCommands" = "Ботын командын гарыг нээх";
+"VideoPlayerPictureInPicture" = "Зураг доторх зураг";
+"AriaReplaceAttachment" = "Хавсралтыг солих";
+"ErrorVoiceChatInactive" = "Энэ дуут чат одоогоор идэвхгүй байна";
+"ErrorUserNotFound" = "Хэрэглэгч байхгүй байна";

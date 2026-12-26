@@ -1473,3 +1473,15 @@
 "MinutesAgo_one" = "{count} 分钟前";
 "MinutesAgo_other" = "{count} 分钟前";
 "AtDateAgo" = "{date}";
+"JoinRequestAcceptAll" = "全部接受";
+"ProfilePlaylistEmpty" = "尚未添加音乐";
+"ReplaceGuardBotTitle" = "替换守护机器人";
+"RichEditorFormulaPrompt" = "请输入公式...";
+"DownloadKeepAppOpen" = "已开始下载。下载完成前请勿关闭应用。";
+"ErrorJoinVoiceChat" = "加入语音聊天失败";
+"ErrorSetPasscode" = "设置密码失败";
+"SettingsPasscodeEnabled" = "本地密码已启用。";
+"AriaOpenBotCommands" = "打开机器人命令键盘";
+"AriaReplaceAttachment" = "替换附件";
+"ErrorVoiceChatInactive" = "此语音聊天当前未开启";
+"ErrorUserNotFound" = "用户不存在";

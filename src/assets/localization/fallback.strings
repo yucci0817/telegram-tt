@@ -3239,3 +3239,8 @@
 "DownloadKeepAppOpen" = "Download started. Please, do not close the app before it is finished.";
 "AriaReplaceAttachment" = "Replace an attachment";
 "VideoPlayerPictureInPicture" = "Picture-in-Picture";
+"ErrorJoinVoiceChat" = "Failed to join voice chat";
+"ErrorSetPasscode" = "Failed to set passcode";
+"ErrorVoiceChatInactive" = "This voice chat is not active";
+"ErrorUserNotFound" = "User does not exist";
+"AriaOpenBotCommands" = "Open bot command keyboard";

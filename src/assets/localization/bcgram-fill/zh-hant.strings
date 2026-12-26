@@ -55,3 +55,10 @@
 "MinutesAgo_one" = "{count} 分鐘以前";
 "MinutesAgo_other" = "{count} 分鐘以前";
 "AtDateAgo" = "{date}";
+"ProfilePlaylistEmpty" = "尚未新增音樂";
+"ErrorJoinVoiceChat" = "無法加入語音聊天";
+"ErrorSetPasscode" = "無法設定密碼鎖";
+"SettingsPasscodeEnabled" = "已啟用本機密碼鎖。";
+"AriaOpenBotCommands" = "開啟機器人指令鍵盤";
+"ErrorVoiceChatInactive" = "此語音聊天目前未開啟";
+"ErrorUserNotFound" = "使用者不存在";

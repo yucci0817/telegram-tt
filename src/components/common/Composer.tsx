@@ -2680,7 +2680,7 @@ const Composer = ({
                   disabled={botCommands === undefined}
                   color="translucent"
                   onActivate={handleActivateBotCommandMenu}
-                  ariaLabel="Open bot command keyboard"
+                  ariaLabel={lang('AriaOpenBotCommands')}
                 >
                   <Icon name="menu" />
                 </ResponsiveHoverButton>

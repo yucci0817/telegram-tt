@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "{count} ماہانہ صارف";
 "BotUsers_other" = "{count} ماہانہ صارفین";
 "Reset" = "ری سیٹ کریں";
+"DownloadKeepAppOpen" = "ڈاؤن لوڈ شروع ہو گیا ہے۔ براہ کرم مکمل ہونے سے پہلے ایپ بند نہ کریں۔";
+"ErrorJoinVoiceChat" = "وائس چیٹ میں شامل ہونے میں ناکامی";
+"ErrorSetPasscode" = "پاس کوڈ سیٹ کرنے میں ناکامی";
+"AriaOpenBotCommands" = "بوٹ کمانڈ کی بورڈ کھولیں";
+"VideoPlayerPictureInPicture" = "پکچر ان پکچر";
+"AriaReplaceAttachment" = "منسلکہ تبدیل کریں";
+"ErrorVoiceChatInactive" = "یہ وائس چیٹ فعال نہیں ہے";
+"ErrorUserNotFound" = "صارف موجود نہیں ہے";

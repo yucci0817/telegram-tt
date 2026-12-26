@@ -55,3 +55,10 @@
 "MinutesAgo_one" = "{count}분 전";
 "MinutesAgo_other" = "{count}분 전";
 "AtDateAgo" = "{date}";
+"ProfilePlaylistEmpty" = "아직 추가된 음악이 없습니다";
+"ErrorJoinVoiceChat" = "음성 채팅에 참여하지 못했습니다";
+"ErrorSetPasscode" = "암호를 설정하지 못했습니다";
+"SettingsPasscodeEnabled" = "로컬 암호가 활성화되어 있습니다.";
+"AriaOpenBotCommands" = "봇 명령어 키보드 열기";
+"ErrorVoiceChatInactive" = "이 음성 채팅은 현재 활성화되어 있지 않습니다";
+"ErrorUserNotFound" = "존재하지 않는 사용자입니다";

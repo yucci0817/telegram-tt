@@ -1571,3 +1571,15 @@
 "MinutesAgo_one" = "{count} menit yang lalu";
 "MinutesAgo_other" = "{count} menit yang lalu";
 "AtDateAgo" = "{date}";
+"JoinRequestAcceptAll" = "Terima semua";
+"ProfilePlaylistEmpty" = "Belum ada musik yang ditambahkan";
+"ReplaceGuardBotTitle" = "Ganti Guard Bot";
+"RichEditorFormulaPrompt" = "Masukkan persamaan...";
+"DownloadKeepAppOpen" = "Unduhan dimulai. Harap jangan menutup aplikasi sebelum selesai.";
+"ErrorJoinVoiceChat" = "Gagal bergabung ke obrolan suara";
+"ErrorSetPasscode" = "Gagal mengatur kode sandi";
+"SettingsPasscodeEnabled" = "Kode sandi lokal telah diaktifkan.";
+"AriaOpenBotCommands" = "Buka keyboard perintah bot";
+"AriaReplaceAttachment" = "Ganti lampiran";
+"ErrorVoiceChatInactive" = "Obrolan suara ini tidak aktif";
+"ErrorUserNotFound" = "Pengguna tidak ada";

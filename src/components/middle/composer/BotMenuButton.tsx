@@ -2,6 +2,7 @@ import type { FC } from '../../../lib/teact/teact';
 import { memo, useEffect, useRef } from '../../../lib/teact/teact';
 
 import { requestMutation } from '../../../lib/fasterdom/fasterdom';
+import useLang from '../../../hooks/useLang';
 import buildClassName from '../../../util/buildClassName';
 import renderText from '../../common/helpers/renderText';
 
@@ -21,6 +22,7 @@ const BotMenuButton: FC<OwnProps> = ({
   text,
   isDisabled,
 }) => {
+  const lang = useLang();
   const textRef = useRef<HTMLSpanElement>();
 
   useEffect(() => {
@@ -48,7 +50,7 @@ const BotMenuButton: FC<OwnProps> = ({
       color="translucent"
       disabled={isDisabled}
       onClick={onClick}
-      ariaLabel="Open bot command keyboard"
+      ariaLabel={lang('AriaOpenBotCommands')}
     >
       <Icon name="webapp" className={buildClassName('bot-menu-icon', isOpen && 'open')} />
       <span ref={textRef} className="bot-menu-text">{renderText(text)}</span>

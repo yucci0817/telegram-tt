@@ -3239,3 +3239,8 @@
 "DownloadKeepAppOpen" = "Yuklab olish boshlandi. U tugaguncha ilovani yopmang.";
 "AriaReplaceAttachment" = "Biriktirmani almashtirish";
 "VideoPlayerPictureInPicture" = "Tasvir ustida tasvir";
+"ErrorJoinVoiceChat" = "Ovozli chatga qoʻshilib boʻlmadi";
+"ErrorSetPasscode" = "Kod-parolni oʻrnatib boʻlmadi";
+"AriaOpenBotCommands" = "Bot buyruqlari klaviaturasini ochish";
+"ErrorVoiceChatInactive" = "Bu ovozli chat faol emas";
+"ErrorUserNotFound" = "Foydalanuvchi mavjud emas";

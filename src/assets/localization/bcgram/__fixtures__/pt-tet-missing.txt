@@ -62,7 +62,6 @@ CropperApply
 CustomShareGiftsInfo
 DataAndStorageAutoplayVideos
 DaysAgo_one
-DaysAgo_other
 DeleteForEveryoneDescription
 DeleteForMeDescription
 DeleteSingleMessagesTitle
@@ -100,12 +99,8 @@ GiftTransferTONBlocked
 GramModalHint
 GroupRemovedRemove
 HideGiftsButton
-HoursAgo_one
-HoursAgo_other
 ImageCropTitle
 InputPlaceholderGiftResalePrice
-JoinRequestAcceptAll
-JoinRequestDismissAll
 LeaveGroupJoinedDate
 LoopAnimatedStickers
 ManagementRemoveAdminConfirm
@@ -115,8 +110,6 @@ MessageActionTodoCompletionsAsDoneMultiple
 MessageActionTodoCompletionsAsDoneMultipleYou
 MessageActionTodoCompletionsAsNotDoneMultiple
 MessageActionTodoCompletionsAsNotDoneMultipleYou
-MinutesAgo_one
-MinutesAgo_other
 Nothing
 OnlyAcceptGramDescription
 PaymentCheckoutAcceptRecurrent
@@ -147,17 +140,12 @@ PrivacyEnableUniqueStarGifts
 PrivacyEnableUnlimitedStarGifts
 PrizeCredits2_one
 PrizeCredits2_other
-ProfilePlaylistEmpty
 ProfileTabPlaylist
 ProfileTabSubscribers
 RankOwnerTag
 RecentChatsClear
-ReplaceGuardBotTitle
 ReportChat
 ReportMessageTitle
-Reset
-ResetCrop
-RichEditorFormulaPrompt
 RichEditorFormulaToBlock
 RichEditorFormulaToInline
 RichEditorParagraph
@@ -181,7 +169,6 @@ SecretChat
 SettingsDisableNightTheme
 SettingsEnableNightTheme
 SettingsExperimentalAbout
-SettingsPasscodeEnabled
 SettingsTipsUsername
 SettingsTray
 SponsoredMessageAlertLearnMoreUrl

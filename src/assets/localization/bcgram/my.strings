@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "လစဉ်အသုံးပြုသူ {count} ဦး";
 "BotUsers_other" = "လစဉ်အသုံးပြုသူ {count} ဦး";
 "Reset" = "ပြန်လည်သတ်မှတ်ရန်";
+"DownloadKeepAppOpen" = "ဒေါင်းလုဒ် စတင်နေပါပြီ။ မပြီးမချင်း အက်ပ်ကို မပိတ်ပါနှင့်။";
+"ErrorJoinVoiceChat" = "အသံစကားပြောခန်းသို့ ဝင်ရောက်၍ မရပါ";
+"ErrorSetPasscode" = "လျှို့ဝှက်ကုဒ် လော့ခ်ကို သတ်မှတ်၍ မရပါ";
+"AriaOpenBotCommands" = "ဘော့တ် ညွှန်ကြားချက် ကီးဘုတ်ကို ဖွင့်ရန်";
+"VideoPlayerPictureInPicture" = "မျက်နှာပြင်ငယ်ဖြင့် ကြည့်ရှုခြင်း";
+"AriaReplaceAttachment" = "ပူးတွဲဖိုင်ကို အစားထိုးရန်";
+"ErrorVoiceChatInactive" = "ဤအသံစကားပြောခန်းသည် လက်ရှိတွင် ဖွင့်ထားခြင်း မရှိပါ";
+"ErrorUserNotFound" = "အသုံးပြုသူ မရှိပါ";

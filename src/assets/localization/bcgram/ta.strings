@@ -3239,3 +3239,8 @@
 "DownloadKeepAppOpen" = "பதிவிறக்கம் தொடங்கியது. முடியும்வரை செயலியை மூட வேண்டாம்.";
 "AriaReplaceAttachment" = "இணைப்பை மாற்று";
 "VideoPlayerPictureInPicture" = "படத்தில்-படம்";
+"ErrorJoinVoiceChat" = "குரல் அரட்டையில் சேர முடியவில்லை";
+"ErrorSetPasscode" = "பாஸ்கோடை அமைக்க முடியவில்லை";
+"AriaOpenBotCommands" = "bot கட்டளை விசைப்பலகையைத் திற";
+"ErrorVoiceChatInactive" = "இந்தக் குரல் அரட்டை செயல்பாட்டில் இல்லை";
+"ErrorUserNotFound" = "பயனர் இல்லை";

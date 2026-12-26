@@ -4933,5 +4933,249 @@
  "lng_subscribe_tag_link": {
   "plural": false,
   "tokens": []
+ },
+ "BotWebViewStartPermission": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelReactions.MaxCount.Info": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelSignProfilesInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelVisibility.Confirm.MakePrivate.Channel": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "Chat.DeleteMessagesConfirmation": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "Chat.Voice.Single.DeleteAndClose": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChatList.DeleteChatConfirmation": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "ChatList.Filter.InviteLink.IncludeExcludeError": {
+  "plural": false,
+  "tokens": []
+ },
+ "CloseFriends": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.StoryForwardTooltip.SavedMessages.One": {
+  "plural": false,
+  "tokens": []
+ },
+ "CreateGroup.PeersTitleLastDelimeter": {
+  "plural": false,
+  "tokens": []
+ },
+ "CustomHelp": {
+  "plural": false,
+  "tokens": []
+ },
+ "EnableSomeReactionsInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "FactCheckFooter": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkScreen.AlertTextUnavailablePublicChannel": {
+  "plural": false,
+  "tokens": []
+ },
+ "FolderLinkScreen.AlertTextUnavailablePublicGroup": {
+  "plural": false,
+  "tokens": []
+ },
+ "GroupInfo.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "MessageTimer.ShortMinutes": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "PollResults": {
+  "plural": false,
+  "tokens": []
+ },
+ "Preview.DeletePhoto": {
+  "plural": false,
+  "tokens": []
+ },
+ "ReplyToQuote": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "ShowTranslateChatButton": {
+  "plural": false,
+  "tokens": []
+ },
+ "Story.ToastRemovedFromProfileText": {
+  "plural": false,
+  "tokens": []
+ },
+ "Story.ToastSavedToProfileText": {
+  "plural": false,
+  "tokens": []
+ },
+ "Story.TooltipVideoHasNoSound": {
+  "plural": false,
+  "tokens": []
+ },
+ "Story.ViewList.EmptyTextSearch": {
+  "plural": false,
+  "tokens": []
+ },
+ "Story.ViewList.NotFullyRecorded": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryCloseFriendsHint": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StoryList.ArchivedEmptyState.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryList.SaveToProfile": {
+  "plural": false,
+  "tokens": []
+ },
+ "StoryList.SavedEmptyState.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "StorySelectedContactsHint": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "SupportStatus": {
+  "plural": false,
+  "tokens": []
+ },
+ "Time.TodayAt": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "Time.YesterdayAt": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "TopicClosedByAdmin": {
+  "plural": false,
+  "tokens": []
+ },
+ "UserInfo.CustomPhotoInfo": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "UserInfo.ResetCustomPhoto": {
+  "plural": false,
+  "tokens": []
+ },
+ "UserInfo.ResetToOriginalAlertText": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "UserInfo.SetCustomPhoto": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "UserInfo.SuggestPhoto": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "VerifyChatInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "WebBot.Account.Desclaimer.Desc": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "lng_custom_emoji_used_sets": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_forum_replies_only": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_forum_topic_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_info_user_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_media_gif_empty": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_mini_apps_disclaimer_button": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_mini_apps_disclaimer_link": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_mini_apps_disclaimer_text": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_report_story": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_usernames_description": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_usernames_subtitle": {
+  "plural": false,
+  "tokens": []
  }
 }

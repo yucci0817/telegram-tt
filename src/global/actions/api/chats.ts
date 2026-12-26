@@ -4055,7 +4055,7 @@ async function openChatByUsername<T extends GlobalState>(
   if (!chat) {
     if (!isCurrentChat) {
       actions.openPreviousChat({ tabId });
-      actions.showNotification({ message: 'User does not exist', tabId });
+      actions.showNotification({ message: { key: 'ErrorUserNotFound' }, tabId });
     }
 
     return;

@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "{count} জন মাসিক ব্যবহারকারী";
 "BotUsers_other" = "{count} জন মাসিক ব্যবহারকারী";
 "Reset" = "রিসেট করুন";
+"DownloadKeepAppOpen" = "ডাউনলোড শুরু হয়েছে। এটি শেষ না হওয়া পর্যন্ত অনুগ্রহ করে অ্যাপটি বন্ধ করবেন না।";
+"ErrorJoinVoiceChat" = "ভয়েস চ্যাটে যোগ দেওয়া যায়নি";
+"ErrorSetPasscode" = "পাসকোড সেট করা যায়নি";
+"AriaOpenBotCommands" = "বট কমান্ড কিবোর্ড খুলুন";
+"VideoPlayerPictureInPicture" = "পিকচার ইন পিকচার";
+"AriaReplaceAttachment" = "সংযুক্তি প্রতিস্থাপন করুন";
+"ErrorVoiceChatInactive" = "এই ভয়েস চ্যাটটি বর্তমানে সক্রিয় নেই";
+"ErrorUserNotFound" = "ব্যবহারকারী বিদ্যমান নেই";

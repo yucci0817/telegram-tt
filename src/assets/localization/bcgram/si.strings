@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "මාසික පරිශීලක {count}";
 "BotUsers_other" = "මාසික පරිශීලකයින් {count}";
 "Reset" = "යළි පිහිටුවන්න";
+"DownloadKeepAppOpen" = "බාගැනීම ආරම්භ විය. එය අවසන් වන තුරු කරුණාකර යෙදුම වසන්න එපා.";
+"ErrorJoinVoiceChat" = "හඬ කතාබහට සම්බන්ධ වීමට නොහැකි විය";
+"ErrorSetPasscode" = "මුර කේත අගුල සැකසීමට නොහැකි විය";
+"AriaOpenBotCommands" = "බොට් විධාන යතුරුපුවරුව විවෘත කරන්න";
+"VideoPlayerPictureInPicture" = "රූපය තුළ රූපය";
+"AriaReplaceAttachment" = "ඇමුණුමක් ප්‍රතිස්ථාපනය කරන්න";
+"ErrorVoiceChatInactive" = "මෙම හඬ කතාබහ දැනට සක්‍රීය නැත";
+"ErrorUserNotFound" = "පරිශීලකයා නොපවතී";

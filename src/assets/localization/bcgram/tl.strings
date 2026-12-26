@@ -3236,3 +3236,11 @@
 "BotUsers_one" = "{count} buwanang user";
 "BotUsers_other" = "{count} buwanang user";
 "Reset" = "I-reset";
+"DownloadKeepAppOpen" = "Nagsimula na ang pag-download. Pakiusap, huwag isara ang app bago ito matapos.";
+"ErrorJoinVoiceChat" = "Hindi makasali sa voice chat";
+"ErrorSetPasscode" = "Hindi maitakda ang passcode";
+"AriaOpenBotCommands" = "Buksan ang command keyboard ng bot";
+"VideoPlayerPictureInPicture" = "Larawan sa loob ng larawan";
+"AriaReplaceAttachment" = "Palitan ang isang attachment";
+"ErrorVoiceChatInactive" = "Hindi aktibo ang voice chat na ito";
+"ErrorUserNotFound" = "Hindi umiiral ang user";

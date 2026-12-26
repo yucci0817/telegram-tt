@@ -57,3 +57,10 @@
 "MinutesAgo_one" = "{count} минут бұрын";
 "MinutesAgo_other" = "{count} минут бұрын";
 "AtDateAgo" = "{date}";
+"ProfilePlaylistEmpty" = "Әзірше музыка қосылмаған";
+"ErrorJoinVoiceChat" = "Дауыстық чатқа қосылу мүмкін болмады";
+"ErrorSetPasscode" = "Құпия кодты орнату мүмкін болмады";
+"SettingsPasscodeEnabled" = "Жергілікті құпия код қосылған.";
+"AriaOpenBotCommands" = "Бот пәрмендерінің пернетақтасын ашу";
+"ErrorVoiceChatInactive" = "Бұл дауыстық чат белсенді емес";
+"ErrorUserNotFound" = "Пайдаланушы жоқ";

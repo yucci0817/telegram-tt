@@ -2373,6 +2373,11 @@ export interface LangPair {
   'FilterByUser': undefined;
   'VideoUnsupportedDesktop': undefined;
   'VideoUnsupportedMobile': undefined;
+  'ErrorJoinVoiceChat': undefined;
+  'ErrorSetPasscode': undefined;
+  'ErrorVoiceChatInactive': undefined;
+  'ErrorUserNotFound': undefined;
+  'AriaOpenBotCommands': undefined;
 }
 
 export interface LangPairWithVariables<V = LangVariable> {

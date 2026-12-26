@@ -3,17 +3,6 @@
   "description": "Known untranslated UI strings and localization key gaps. Remove entries once translated or migrated.",
   "category2_missing_translation": [
     {
-      "id": "hc:src/components/common/Composer.tsx:Open bot command keyboard",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/common/Composer.tsx",
-      "line": 2683,
-      "textOrKey": "Open bot command keyboard",
-      "suggestedKey": "Todo_OpenBotCommandKeyboard",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
-    },
-    {
       "id": "hc:src/components/main/DownloadManager.tsx:Downloading files bigger than 2GB is not supported in your browser.",
       "kind": "hardcoded",
       "category": 2,
@@ -23,17 +12,6 @@
       "suggestedKey": "Todo_DownloadingFilesBiggerThan2GB",
       "missingLanguages": "all (26)",
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/components/middle/composer/BotMenuButton.tsx:Open bot command keyboard",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/middle/composer/BotMenuButton.tsx",
-      "line": 51,
-      "textOrKey": "Open bot command keyboard",
-      "suggestedKey": "Todo_OpenBotCommandKeyboard",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
     },
     {
       "id": "hc:src/components/modals/browser/hooks/useWebAppFrame.ts:Scanning QR code is not supported in this client yet",
@@ -58,40 +36,6 @@
       "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
     },
     {
-      "id": "hc:src/global/actions/api/calls.async.ts:This voice chat is not active",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/global/actions/api/calls.async.ts",
-      "line": 202,
-      "textOrKey": "This voice chat is not active",
-      "suggestedKey": "Todo_ThisVoiceChatIsNot",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/global/actions/api/calls.async.ts:Failed to join voice chat",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/global/actions/api/calls.async.ts",
-      "line": 223,
-      "textOrKey": "Failed to join voice chat",
-      "suggestedKey": "Todo_FailedToJoinVoiceChat",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations",
-      "occurrences": 2
-    },
-    {
-      "id": "hc:src/global/actions/api/chats.ts:User does not exist",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/global/actions/api/chats.ts",
-      "line": 4058,
-      "textOrKey": "User does not exist",
-      "suggestedKey": "Todo_UserDoesNotExist",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
-    },
-    {
       "id": "hc:src/global/actions/apiUpdaters/calls.async.ts:Big live streams are not yet supported",
       "kind": "hardcoded",
       "category": 2,
@@ -110,17 +54,6 @@
       "line": 239,
       "textOrKey": "Sorry, your browser doesn\\'t support group calls",
       "suggestedKey": "Todo_SorryYourBrowserDoesnT",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/global/actions/ui/passcode.ts:Failed to set passcode",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/global/actions/ui/passcode.ts",
-      "line": 67,
-      "textOrKey": "Failed to set passcode",
-      "suggestedKey": "Todo_FailedToSetPasscode",
       "missingLanguages": "all (26)",
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
     },
@@ -187,52 +120,6 @@
       "missingLanguages": "id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant",
       "officialLanguages": [],
       "reason": "Missing in 9 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:JoinRequestAcceptAll",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/right/management/ManageJoinRequests.tsx",
-      "line": 80,
-      "textOrKey": "JoinRequestAcceptAll",
-      "occurrences": 1,
-      "missingLanguages": "id,pt,tet,zh-hans",
-      "officialLanguages": [
-        "en",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 4 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:JoinRequestDismissAll",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/right/management/ManageJoinRequests.tsx",
-      "line": 83,
-      "textOrKey": "JoinRequestDismissAll",
-      "occurrences": 1,
-      "missingLanguages": "pt,tet",
-      "officialLanguages": [
-        "en",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
     },
     {
       "id": "key:new:MediaSizeB",
@@ -340,66 +227,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 3 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:ProfilePlaylistEmpty",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/right/Profile.tsx",
-      "line": 1049,
-      "textOrKey": "ProfilePlaylistEmpty",
-      "occurrences": 1,
-      "missingLanguages": "id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant",
-      "officialLanguages": [],
-      "reason": "Missing in 9 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:ReplaceGuardBotTitle",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/right/management/GuardReplaceBotModal.tsx",
-      "line": 44,
-      "textOrKey": "ReplaceGuardBotTitle",
-      "occurrences": 1,
-      "missingLanguages": "id,pt,tet,zh-hans",
-      "officialLanguages": [
-        "en",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hant"
-      ],
-      "reason": "Missing in 4 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:RichEditorFormulaPrompt",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/util/tiptap/extensions/mathBlock.tsx",
-      "line": 336,
-      "textOrKey": "RichEditorFormulaPrompt",
-      "occurrences": 2,
-      "missingLanguages": "id,pt,tet,zh-hans",
-      "officialLanguages": [
-        "en",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 4 languages (new dictionary)"
     },
     {
       "id": "key:old:ALongTimeAgo",
@@ -776,19 +603,6 @@
       "reason": "Missing in 16 languages (old dictionary)"
     },
     {
-      "id": "key:old:BotWebViewStartPermission",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/main/BotTrustModal.tsx",
-      "line": 49,
-      "textOrKey": "BotWebViewStartPermission",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:Channel.TitleInfo",
       "kind": "missing_key",
       "dict": "old",
@@ -905,55 +719,6 @@
       "reason": "Missing in 14 languages (old dictionary)"
     },
     {
-      "id": "key:old:ChannelReactions.MaxCount.Info",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageReactions.tsx",
-      "line": 207,
-      "textOrKey": "ChannelReactions.MaxCount.Info",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:ChannelSignProfilesInfo",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageChatAdministrators.tsx",
-      "line": 174,
-      "textOrKey": "ChannelSignProfilesInfo",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hant"
-      ],
-      "reason": "Missing in 16 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:ChannelVisibility.Confirm.MakePrivate.Channel",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageChatPrivacyType.tsx",
-      "line": 380,
-      "textOrKey": "ChannelVisibility.Confirm.MakePrivate.Channel",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:Chat.DeleteMessagesConfirmation",
       "kind": "missing_key",
       "dict": "old",
@@ -962,7 +727,7 @@
       "line": 454,
       "textOrKey": "Chat.DeleteMessagesConfirmation",
       "occurrences": 1,
-      "missingLanguages": "bn,hi,id,ja,kk,km,ko,ky,lo,mn,ms,my,ne,pt,si,ta,tet,th,tl,ur,uz,vi,zh-hans,zh-hant",
+      "missingLanguages": "id,ja,kk,ko,ms,ta,uz,vi,zh-hans,zh-hant",
       "officialLanguages": [],
       "reason": "Missing in 14 languages (old dictionary: bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur; 11 official languages covered via plural suffix _any/_1/_3_10/_many)"
     },
@@ -1123,19 +888,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:Chat.Voice.Single.DeleteAndClose",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/modals/oneTimeMedia/OneTimeMediaModal.tsx",
-      "line": 55,
-      "textOrKey": "Chat.Voice.Single.DeleteAndClose",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:ChatHistory",
       "kind": "missing_key",
       "dict": "old",
@@ -1161,32 +913,6 @@
       "reason": "Missing in 14 languages (old dictionary)"
     },
     {
-      "id": "key:old:ChatList.DeleteChatConfirmation",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/common/DeleteChatModal.tsx",
-      "line": 181,
-      "textOrKey": "ChatList.DeleteChatConfirmation",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:ChatList.Filter.InviteLink.IncludeExcludeError",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/settings/folders/SettingsFoldersEdit.tsx",
-      "line": 259,
-      "textOrKey": "ChatList.Filter.InviteLink.IncludeExcludeError",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:Checkout.PasswordEntry.Title",
       "kind": "missing_key",
       "dict": "old",
@@ -1200,19 +926,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:CloseFriends",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/StorySettings.tsx",
-      "line": 252,
-      "textOrKey": "CloseFriends",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:Conversation.ContextMenuSendGiftTo",
       "kind": "missing_key",
       "dict": "old",
@@ -1220,19 +933,6 @@
       "file": "src/components/middle/message/MessageContextMenu.tsx",
       "line": 461,
       "textOrKey": "Conversation.ContextMenuSendGiftTo",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Conversation.StoryForwardTooltip.SavedMessages.One",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/main/ForwardRecipientPicker.tsx",
-      "line": 155,
-      "textOrKey": "Conversation.StoryForwardTooltip.SavedMessages.One",
       "occurrences": 1,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
@@ -1262,42 +962,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:CreateGroup.PeersTitleLastDelimeter",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/newChat/NewChatStep2.tsx",
-      "line": 86,
-      "textOrKey": "CreateGroup.PeersTitleLastDelimeter",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:CustomHelp",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/settings/SettingsPrivacyVisibility.tsx",
-      "line": 211,
-      "textOrKey": "CustomHelp",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hant"
-      ],
-      "reason": "Missing in 16 languages (old dictionary)"
     },
     {
       "id": "key:new:DaysAgo",
@@ -1336,76 +1000,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:EnableSomeReactionsInfo",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageReactions.tsx",
-      "line": 224,
-      "textOrKey": "EnableSomeReactionsInfo",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:FactCheckFooter",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/middle/message/FactCheck.tsx",
-      "line": 74,
-      "textOrKey": "FactCheckFooter",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:FolderLinkScreen.AlertTextUnavailablePublicChannel",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/settings/folders/SettingsShareChatlist.tsx",
-      "line": 126,
-      "textOrKey": "FolderLinkScreen.AlertTextUnavailablePublicChannel",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:FolderLinkScreen.AlertTextUnavailablePublicGroup",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/settings/folders/SettingsShareChatlist.tsx",
-      "line": 130,
-      "textOrKey": "FolderLinkScreen.AlertTextUnavailablePublicGroup",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
     },
     {
       "id": "key:old:FormatDateAtTime",
@@ -1573,19 +1167,6 @@
       "reason": "Missing in 14 languages (old dictionary)"
     },
     {
-      "id": "key:old:GroupInfo.Title",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/RightHeader.tsx",
-      "line": 352,
-      "textOrKey": "GroupInfo.Title",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:HiddenName",
       "kind": "missing_key",
       "dict": "old",
@@ -1609,19 +1190,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:new:HoursAgo",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 215,
-      "textOrKey": "HoursAgo",
-      "occurrences": 1,
-      "missingLanguages": "pt,tet",
-      "officialLanguages": [],
-      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
     },
     {
       "id": "key:old:JustNowAgo",
@@ -1695,32 +1263,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:MessageTimer.ShortMinutes",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 362,
-      "textOrKey": "MessageTimer.ShortMinutes",
-      "occurrences": 3,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:new:MinutesAgo",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 211,
-      "textOrKey": "MinutesAgo",
-      "occurrences": 1,
-      "missingLanguages": "pt,tet",
-      "officialLanguages": [],
-      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
     },
     {
       "id": "key:old:Monetization.Intro.Split.Text",
@@ -1912,31 +1454,6 @@
       "reason": "Missing in 17 languages (old dictionary)"
     },
     {
-      "id": "key:old:PollResults",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/RightHeader.tsx",
-      "line": 397,
-      "textOrKey": "PollResults",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "id",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hans",
-        "zh-hant"
-      ],
-      "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
       "id": "key:old:PremiumNeeded",
       "kind": "missing_key",
       "dict": "old",
@@ -1944,41 +1461,6 @@
       "file": "src/components/modals/boost/BoostModal.tsx",
       "line": 327,
       "textOrKey": "PremiumNeeded",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Preview.DeletePhoto",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/common/DeleteProfilePhotoModal.tsx",
-      "line": 59,
-      "textOrKey": "Preview.DeletePhoto",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:ReplyToQuote",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/common/embedded/EmbeddedMessage.tsx",
-      "line": 265,
-      "textOrKey": "ReplyToQuote",
       "occurrences": 1,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [
@@ -2145,28 +1627,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:ShowTranslateChatButton",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/settings/SettingsLanguage.tsx",
-      "line": 150,
-      "textOrKey": "ShowTranslateChatButton",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (old dictionary)"
     },
     {
       "id": "key:old:SponsoredMessageAlertLearnMoreUrl",
@@ -2523,179 +1983,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:Story.ToastRemovedFromProfileText",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/MediaStory.tsx",
-      "line": 113,
-      "textOrKey": "Story.ToastRemovedFromProfileText",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Story.ToastSavedToProfileText",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/MediaStory.tsx",
-      "line": 103,
-      "textOrKey": "Story.ToastSavedToProfileText",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Story.TooltipVideoHasNoSound",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/Story.tsx",
-      "line": 526,
-      "textOrKey": "Story.TooltipVideoHasNoSound",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Story.ViewList.EmptyTextSearch",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/StoryViewModal.tsx",
-      "line": 210,
-      "textOrKey": "Story.ViewList.EmptyTextSearch",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Story.ViewList.NotFullyRecorded",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/StoryViewModal.tsx",
-      "line": 236,
-      "textOrKey": "Story.ViewList.NotFullyRecorded",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:StoryCloseFriendsHint",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/Story.tsx",
-      "line": 515,
-      "textOrKey": "StoryCloseFriendsHint",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:StoryList.ArchivedEmptyState.Title",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/Profile.tsx",
-      "line": 1043,
-      "textOrKey": "StoryList.ArchivedEmptyState.Title",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:StoryList.SaveToProfile",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/MediaStory.tsx",
-      "line": 174,
-      "textOrKey": "StoryList.SaveToProfile",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:StoryList.SavedEmptyState.Title",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/Profile.tsx",
-      "line": 1040,
-      "textOrKey": "StoryList.SavedEmptyState.Title",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:StorySelectedContactsHint",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/Story.tsx",
-      "line": 509,
-      "textOrKey": "StorySelectedContactsHint",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:SupportStatus",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/global/helpers/users.ts",
-      "line": 77,
-      "textOrKey": "SupportStatus",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "id",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hans",
-        "zh-hant"
-      ],
-      "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
       "id": "key:old:TelegramPremiumUserStatusDialogSubtitle",
       "kind": "missing_key",
       "dict": "old",
@@ -2725,170 +2012,6 @@
       "file": "src/util/dates/oldDateFormat.ts",
       "line": 197,
       "textOrKey": "Time.AtDate",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Time.MinutesAgo",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 182,
-      "textOrKey": "Time.MinutesAgo",
-      "occurrences": 1,
-      "missingLanguages": "pt,tet",
-      "officialLanguages": [],
-      "reason": "Missing in 2 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Time.TodayAt",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 188,
-      "textOrKey": "Time.TodayAt",
-      "occurrences": 2,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Time.YesterdayAt",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 194,
-      "textOrKey": "Time.YesterdayAt",
-      "occurrences": 2,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:TopicClosedByAdmin",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/global/helpers/chats.ts",
-      "line": 301,
-      "textOrKey": "TopicClosedByAdmin",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "id",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hans",
-        "zh-hant"
-      ],
-      "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:UserInfo.CustomPhotoInfo",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageUser.tsx",
-      "line": 315,
-      "textOrKey": "UserInfo.CustomPhotoInfo",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:UserInfo.ResetCustomPhoto",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageUser.tsx",
-      "line": 311,
-      "textOrKey": "UserInfo.ResetCustomPhoto",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:UserInfo.ResetToOriginalAlertText",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageUser.tsx",
-      "line": 350,
-      "textOrKey": "UserInfo.ResetToOriginalAlertText",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:UserInfo.SetCustomPhoto",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageUser.tsx",
-      "line": 295,
-      "textOrKey": "UserInfo.SetCustomPhoto",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:UserInfo.SuggestPhoto",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/management/ManageUser.tsx",
-      "line": 292,
-      "textOrKey": "UserInfo.SuggestPhoto",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:VerifyChatInfo",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/middle/MessageListAccountInfo.tsx",
-      "line": 216,
-      "textOrKey": "VerifyChatInfo",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:WebBot.Account.Desclaimer.Desc",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/modals/attachBotInstall/AttachBotInstallModal.tsx",
-      "line": 70,
-      "textOrKey": "WebBot.Account.Desclaimer.Desc",
       "occurrences": 1,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
@@ -3100,19 +2223,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:lng_custom_emoji_used_sets",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/common/CustomEmojiSetsModal.tsx",
-      "line": 65,
-      "textOrKey": "lng_custom_emoji_used_sets",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:lng_emoji_premium_restore",
       "kind": "missing_key",
       "dict": "old",
@@ -3121,32 +2231,6 @@
       "line": 270,
       "textOrKey": "lng_emoji_premium_restore",
       "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_forum_replies_only",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/global/helpers/chats.ts",
-      "line": 292,
-      "textOrKey": "lng_forum_replies_only",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_forum_topic_title",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/CreateTopic.tsx",
-      "line": 137,
-      "textOrKey": "lng_forum_topic_title",
-      "occurrences": 2,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
       "reason": "Missing in 25 languages (old dictionary)"
@@ -3178,32 +2262,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:lng_info_user_title",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/RightHeader.tsx",
-      "line": 349,
-      "textOrKey": "lng_info_user_title",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_media_gif_empty",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/right/Profile.tsx",
-      "line": 1046,
-      "textOrKey": "lng_media_gif_empty",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:lng_messages_privacy_premium_about",
       "kind": "missing_key",
       "dict": "old",
@@ -3211,45 +2269,6 @@
       "file": "src/components/left/settings/PremiumStatusItem.tsx",
       "line": 33,
       "textOrKey": "lng_messages_privacy_premium_about",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_mini_apps_disclaimer_button",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/modals/attachBotInstall/AttachBotInstallModal.tsx",
-      "line": 45,
-      "textOrKey": "lng_mini_apps_disclaimer_button",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_mini_apps_disclaimer_link",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/modals/attachBotInstall/AttachBotInstallModal.tsx",
-      "line": 47,
-      "textOrKey": "lng_mini_apps_disclaimer_link",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_mini_apps_disclaimer_text",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/modals/attachBotInstall/AttachBotInstallModal.tsx",
-      "line": 63,
-      "textOrKey": "lng_mini_apps_disclaimer_text",
       "occurrences": 1,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
@@ -3321,19 +2340,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:lng_report_story",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/story/Story.tsx",
-      "line": 747,
-      "textOrKey": "lng_report_story",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
       "id": "key:old:lng_subscribe_tag_about",
       "kind": "missing_key",
       "dict": "old",
@@ -3358,141 +2364,6 @@
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
       "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_usernames_description",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/common/ManageUsernames.tsx",
-      "line": 207,
-      "textOrKey": "lng_usernames_description",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:lng_usernames_subtitle",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/common/ManageUsernames.tsx",
-      "line": 152,
-      "textOrKey": "lng_usernames_subtitle",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:new:Reset",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/common/StickerSet.tsx",
-      "line": 340,
-      "textOrKey": "Reset",
-      "occurrences": 1,
-      "missingLanguages": "pt,tet",
-      "officialLanguages": [
-        "en",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hans",
-        "zh-hant"
-      ],
-      "reason": "Missing in 2 languages (new dictionary: pt,tet)"
-    },
-    {
-      "id": "key:new:SettingsPasscodeEnabled",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/left/settings/passcode/SettingsPasscodeEnabled.tsx",
-      "line": 43,
-      "textOrKey": "SettingsPasscodeEnabled",
-      "occurrences": 1,
-      "missingLanguages": "id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant",
-      "officialLanguages": [
-        "en",
-        "ja"
-      ],
-      "reason": "Missing in 9 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:DownloadKeepAppOpen",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/main/DownloadManager.tsx",
-      "line": 89,
-      "textOrKey": "DownloadKeepAppOpen",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,id,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur,vi,zh-hans",
-      "officialLanguages": [
-        "en",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:VideoPlayerPictureInPicture",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/mediaViewer/VideoPlayerControls.tsx",
-      "line": 235,
-      "textOrKey": "VideoPlayerPictureInPicture",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "en",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 14 languages (new dictionary)"
-    },
-    {
-      "id": "key:new:AriaReplaceAttachment",
-      "kind": "missing_key",
-      "dict": "new",
-      "category": 2,
-      "file": "src/components/middle/composer/AttachMenu.tsx",
-      "line": 222,
-      "textOrKey": "AriaReplaceAttachment",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,id,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur,vi,zh-hans",
-      "officialLanguages": [
-        "en",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "zh-hant"
-      ],
-      "reason": "Missing in 17 languages (new dictionary)"
     }
   ],
   "category3_hidden_or_dev": [
