@@ -3,6 +3,7 @@ import { memo, useCallback } from '../../../../lib/teact/teact';
 
 import { STICKER_SIZE_PASSCODE } from '../../../../config';
 import { LOCAL_TGS_URLS } from '../../../common/helpers/animatedAssets';
+import renderText from '../../../common/helpers/renderText';
 
 import useHistoryBack from '../../../../hooks/useHistoryBack';
 import useLang from '../../../../hooks/useLang';
@@ -38,7 +39,7 @@ const SettingsPasscodeCongratulations: FC<OwnProps> = ({
         />
 
         <p className="settings-item-description mb-3" dir="auto">
-          {newLang('SettingsPasscodeSuccess')}
+          {renderText(newLang('SettingsPasscodeSuccess'), ['br'])}
         </p>
       </div>
 
