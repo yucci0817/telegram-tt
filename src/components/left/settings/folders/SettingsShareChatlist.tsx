@@ -199,7 +199,7 @@ const SettingsShareChatlist: FC<OwnProps & StateProps> = ({
         isShown={isLoading || isTouched}
         disabled={isDisabled}
         onClick={handleSubmit}
-        ariaLabel="Save changes"
+        ariaLabel={lang('SettingsSaveChanges')}
         iconName="check"
         isLoading={isLoading}
       />

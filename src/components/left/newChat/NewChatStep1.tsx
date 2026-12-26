@@ -9,6 +9,7 @@ import { unique } from '../../../util/iteratees';
 import sortChatIds from '../../common/helpers/sortChatIds';
 
 import useHistoryBack from '../../../hooks/useHistoryBack';
+import useLang from '../../../hooks/useLang';
 import useOldLang from '../../../hooks/useOldLang';
 
 import PeerPicker from '../../common/pickers/PeerPicker';
@@ -50,6 +51,7 @@ const NewChatStep1: FC<OwnProps & StateProps> = ({
   } = getActions();
 
   const lang = useOldLang();
+  const newLang = useLang();
 
   useHistoryBack({
     isActive,
@@ -94,7 +96,7 @@ const NewChatStep1: FC<OwnProps & StateProps> = ({
           size="smaller"
           color="translucent"
           onClick={onReset}
-          ariaLabel="Return to Chat List"
+          ariaLabel={newLang('AriaBackToChatList')}
           iconName="arrow-left"
         />
         <h3>{lang('GroupAddMembers')}</h3>
@@ -119,7 +121,7 @@ const NewChatStep1: FC<OwnProps & StateProps> = ({
         <FloatingActionButton
           isShown
           onClick={handleNextStep}
-          ariaLabel={isChannel ? 'Continue To Channel Info' : 'Continue To Group Info'}
+          ariaLabel={isChannel ? newLang('AriaNewChannelContinue') : newLang('AriaNewGroupContinue')}
           iconName="arrow-right"
         />
       </div>

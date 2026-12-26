@@ -3,6 +3,7 @@ import { memo } from '../../../lib/teact/teact';
 
 import buildClassName from '../../../util/buildClassName';
 
+import useLang from '../../../hooks/useLang';
 import useOldLang from '../../../hooks/useOldLang';
 
 import Button from '../../ui/Button';
@@ -37,6 +38,7 @@ const SymbolMenuFooter: FC<OwnProps> = ({
   activeTab, onSwitchTab, onRemoveSymbol, isAttachmentModal, canSendPlainText,
 }) => {
   const lang = useOldLang();
+  const newLang = useLang();
 
   function renderTabButton(tab: SymbolMenuTabs) {
     return (
@@ -68,7 +70,7 @@ const SymbolMenuFooter: FC<OwnProps> = ({
         <Button
           className="symbol-delete-button"
           onClick={onRemoveSymbol}
-          ariaLabel="Remove Symbol"
+          ariaLabel={newLang('RemoveSymbol')}
           round
           faded
           color="translucent"

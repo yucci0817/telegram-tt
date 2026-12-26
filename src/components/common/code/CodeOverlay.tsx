@@ -8,6 +8,7 @@ import buildClassName from '../../../util/buildClassName';
 import { copyTextToClipboard } from '../../../util/clipboard';
 import { areLinesWrapping } from '../helpers/renderText';
 
+import useLang from '../../../hooks/useLang';
 import useOldLang from '../../../hooks/useOldLang';
 import useWindowSize from '../../../hooks/window/useWindowSize';
 
@@ -29,6 +30,7 @@ const CodeOverlay: FC<OwnProps> = ({
   const ref = useRef<HTMLDivElement>();
   const windowSize = useWindowSize();
   const lang = useOldLang();
+  const newLang = useLang();
   const [isWordWrap, setIsWordWrap] = useState(true);
   const [withWordWrapButton, setWithWordWrapButton] = useState(false);
 
@@ -63,7 +65,7 @@ const CodeOverlay: FC<OwnProps> = ({
     <div className={overlayClass} ref={ref}>
       <div className={contentClass}>
         {withWordWrapButton && (
-          <div className={wrapClass} onClick={handleWordWrapClick} title="Word Wrap">
+          <div className={wrapClass} onClick={handleWordWrapClick} title={newLang('AriaCodeWordWrap')}>
             <Icon name="word-wrap" />
           </div>
         )}

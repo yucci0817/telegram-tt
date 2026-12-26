@@ -89,7 +89,7 @@ const PrivacySettingsNoticeModal = ({ isOpen, isReadDate, user }: OwnProps & Sta
           round
           size="tiny"
           onClick={handleClose}
-          ariaLabel="Close"
+          ariaLabel={lang('Close')}
           iconName="close"
         />
         <AnimatedIconWithPreview

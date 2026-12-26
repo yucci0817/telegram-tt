@@ -11,6 +11,7 @@ import { ANIMATION_DURATION } from '../story/helpers/ribbonAnimation';
 import useForumPanelRender from '../../hooks/useForumPanelRender';
 import useHistoryBack from '../../hooks/useHistoryBack';
 import useLastCallback from '../../hooks/useLastCallback';
+import useLang from '../../hooks/useLang';
 import useOldLang from '../../hooks/useOldLang';
 import useScrolledState from '../../hooks/useScrolledState';
 import useShowTransitionDeprecated from '../../hooks/useShowTransitionDeprecated';
@@ -48,6 +49,7 @@ const ArchivedChats = ({
   const { updateArchiveSettings } = getActions();
   const containerRef = useRef<HTMLDivElement>();
   const lang = useOldLang();
+  const newLang = useLang();
   const { isAtBeginning, handleScroll, updateScrollState } = useScrolledState();
   const isScrolled = !isAtBeginning;
 
@@ -106,7 +108,7 @@ const ArchivedChats = ({
           color="translucent"
           onClick={onReset}
           onFileHoverOpen={onReset}
-          ariaLabel="Return to chat list"
+          ariaLabel={newLang('AriaBackToChatList')}
           className={buildClassName(
             lang.isRtl && 'rtl',
             isForumPanelVisible && lang.isRtl && 'right-aligned',

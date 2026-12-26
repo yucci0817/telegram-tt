@@ -415,7 +415,7 @@ const Audio = ({
           size="smaller"
           className="toggle-play"
           color={coverBlobUrl ? 'translucent-white' : 'primary'}
-          ariaLabel={isPlaying ? 'Pause audio' : 'Play audio'}
+          ariaLabel={isPlaying ? lang('AudioPause') : lang('AudioPlay')}
           onClick={handleButtonClick}
           isRtl={lang.isRtl}
           backgroundImage={coverBlobUrl}
@@ -482,7 +482,7 @@ const Audio = ({
           round
           size="tiny"
           className="download-button"
-          ariaLabel={isDownloading ? 'Cancel download' : 'Download'}
+          ariaLabel={isDownloading ? lang('ContextCancelDownload') : lang('MediaDownload')}
           onClick={handleDownloadClick}
           iconName={isDownloading ? 'close' : 'arrow-down'}
         />

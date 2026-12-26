@@ -61,6 +61,9 @@ const SettingsHeader: FC<OwnProps> = ({
     signOut({ forceInitApi: true });
   }, [closeSignOutConfirmation, signOut]);
 
+  const oldLang = useOldLang();
+  const lang = useLang();
+
   const SettingsMenuButton: FC<{ onTrigger: () => void; isOpen?: boolean }> = useMemo(() => {
     return ({ onTrigger, isOpen }) => (
       <Button
@@ -70,14 +73,11 @@ const SettingsHeader: FC<OwnProps> = ({
         color="translucent"
         className={isOpen ? 'active' : ''}
         onClick={onTrigger}
-        ariaLabel="More actions"
+        ariaLabel={lang('AriaMoreButton')}
         iconName="more"
       />
     );
-  }, [isMobile]);
-
-  const oldLang = useOldLang();
-  const lang = useLang();
+  }, [isMobile, lang]);
 
   function renderHeaderContent() {
     switch (currentScreen) {

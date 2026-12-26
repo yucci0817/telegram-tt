@@ -561,11 +561,11 @@ const AttachmentModal = ({
         color="translucent"
         className={isMenuOpen ? 'active' : ''}
         onClick={onTrigger}
-        ariaLabel="More actions"
+        ariaLabel={lang('AriaMoreButton')}
         iconName="more"
       />
     );
-  }, [isMobile]);
+  }, [isMobile, lang]);
 
   const isQuickGallery = isSendingCompressed && hasOnlyMedia;
 
@@ -660,7 +660,7 @@ const AttachmentModal = ({
           round
           color="translucent"
           size="tiny"
-          ariaLabel="Cancel attachments"
+          ariaLabel={lang('AriaCloseAttachmentModal')}
           onClick={onClear}
           iconName="close"
         />

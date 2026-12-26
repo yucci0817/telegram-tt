@@ -187,7 +187,7 @@ const MessageListAccountInfo: FC<OwnProps & StateProps> = ({
               src={botInfoPhotoUrl}
               width={width}
               height={height}
-              alt="Bot info"
+              alt={lang('BotInfoImageAlt')}
             />
           )}
           {botInfoGifUrl && (

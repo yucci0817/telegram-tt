@@ -24,6 +24,7 @@ import useTimeout from '../../../hooks/schedulers/useTimeout';
 import useForceUpdate from '../../../hooks/useForceUpdate';
 import useLastCallback from '../../../hooks/useLastCallback';
 import useMedia from '../../../hooks/useMedia';
+import useLang from '../../../hooks/useLang';
 import useOldLang from '../../../hooks/useOldLang';
 import usePreviousDeprecated from '../../../hooks/usePreviousDeprecated';
 import useDevicePixelRatio from '../../../hooks/window/useDevicePixelRatio';
@@ -60,6 +61,7 @@ const Location = ({
   const ref = useRef<HTMLDivElement>();
   const countdownRef = useRef<HTMLDivElement>();
   const lang = useOldLang();
+  const newLang = useLang();
   const forceUpdate = useForceUpdate();
 
   const location = getMessageLocation(message)!;
@@ -188,7 +190,7 @@ const Location = ({
       <img
         className="full-media map"
         src={mapBlobUrl}
-        alt="Location on a map"
+        alt={newLang('MediaLocaltionImageAlt')}
         draggable={false}
       />
     );

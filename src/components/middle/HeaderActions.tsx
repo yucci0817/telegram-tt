@@ -395,7 +395,7 @@ const HeaderActions: FC<OwnProps & StateProps> = ({
               color="translucent"
               size="smaller"
               onClick={handleRequestCall}
-              ariaLabel="Call"
+              ariaLabel={lang('Call')}
               iconName="phone"
             />
           )}
@@ -423,7 +423,7 @@ const HeaderActions: FC<OwnProps & StateProps> = ({
         size="smaller"
         color="translucent"
         disabled={noMenu}
-        ariaLabel="More actions"
+        ariaLabel={lang('AriaMoreButton')}
         onClick={handleHeaderMenuOpen}
         iconName="more"
       />

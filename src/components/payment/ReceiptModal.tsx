@@ -64,7 +64,7 @@ const ReceiptModal: FC<OwnProps & StateProps> = ({
               round
               size="smaller"
               onClick={closeModal}
-              ariaLabel="Close"
+              ariaLabel={lang('Close')}
               iconName="close"
             />
             <h3>

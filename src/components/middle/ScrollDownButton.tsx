@@ -2,6 +2,7 @@ import type { FC } from '../../lib/teact/teact';
 import { memo, useRef } from '../../lib/teact/teact';
 
 import type { IconName } from '../../types/icons';
+import type { RegularLangKey } from '../../types/language';
 
 import buildClassName from '../../util/buildClassName';
 import { formatIntegerCompact } from '../../util/textFormat';
@@ -18,7 +19,7 @@ import styles from './ScrollDownButton.module.scss';
 
 type OwnProps = {
   icon: IconName;
-  ariaLabelLang: string;
+  ariaLabelLang: RegularLangKey;
   unreadCount?: number;
   onClick: VoidFunction;
   onReadAll?: VoidFunction;
@@ -52,7 +53,7 @@ const ScrollDownButton: FC<OwnProps> = ({
         className={styles.button}
         onClick={onClick}
         onContextMenu={handleContextMenu}
-        ariaLabel={oldLang(ariaLabelLang)}
+        ariaLabel={lang(ariaLabelLang)}
         iconName={icon}
         iconClassName={styles.icon}
       />

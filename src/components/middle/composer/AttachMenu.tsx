@@ -233,7 +233,7 @@ const AttachMenu = ({
                 round
                 color="translucent"
                 onActivate={handleToggleAttachMenu}
-                ariaLabel="Add an attachment"
+                ariaLabel={lang('AriaAddAttachment')}
                 ariaControls="attach-menu-controls"
                 hasPopup
               >

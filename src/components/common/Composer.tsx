@@ -2340,19 +2340,19 @@ const Composer = ({
     mainButtonContextMenuHandler = canSwitchRecordMode ? handleRecordModeContextMenu : stopEvent;
   }
 
-  let sendButtonAriaLabel = 'SendMessage';
+  let sendButtonAriaLabel = lang('SendMessage');
   switch (mainButtonState) {
     case MainButtonState.Forward:
-      sendButtonAriaLabel = 'Forward';
+      sendButtonAriaLabel = lang('Forward');
       break;
     case MainButtonState.Edit:
-      sendButtonAriaLabel = 'Save edited message';
+      sendButtonAriaLabel = oldLang('Save edited message');
       break;
     case MainButtonState.Record:
       if (!canAttachMedia) {
-        sendButtonAriaLabel = 'Conversation.DefaultRestrictedMedia';
+        sendButtonAriaLabel = oldLang('Conversation.DefaultRestrictedMedia');
       } else {
-        sendButtonAriaLabel = isRecordingVideoMode ? 'AccDescrVideoMessage' : 'AccDescrVoiceMessage';
+        sendButtonAriaLabel = lang(isRecordingVideoMode ? 'AccDescrVideoMessage' : 'AccDescrVoiceMessage');
       }
   }
 
@@ -3024,7 +3024,7 @@ const Composer = ({
         disabled={areRecordingsNotAllowed}
         allowDisabledClick
         noFastClick
-        ariaLabel={oldLang(sendButtonAriaLabel)}
+        ariaLabel={sendButtonAriaLabel}
         onClick={mainButtonHandler}
         onContextMenu={mainButtonContextMenuHandler}
       >

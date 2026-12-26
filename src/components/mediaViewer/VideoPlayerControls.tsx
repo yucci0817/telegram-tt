@@ -19,6 +19,7 @@ import useCurrentTimeSignal from '../../hooks/useCurrentTimeSignal';
 import useDerivedState from '../../hooks/useDerivedState';
 import useFlag from '../../hooks/useFlag';
 import useLastCallback from '../../hooks/useLastCallback';
+import useLang from '../../hooks/useLang';
 import useOldLang from '../../hooks/useOldLang';
 import useControlsSignal, { isMouseInsideControls, registerControlsElement } from './hooks/useControlsSignal';
 
@@ -152,6 +153,7 @@ const VideoPlayerControls: FC<OwnProps> = ({
   }, [closePlaybackMenu, isVisible]);
 
   const lang = useOldLang();
+  const newLang = useLang();
 
   const handleSeek = useLastCallback((position: number) => {
     setIsSeeking(false);
@@ -200,7 +202,7 @@ const VideoPlayerControls: FC<OwnProps> = ({
           iconName={isPlaying ? 'pause' : 'play'}
         />
         <Button
-          ariaLabel="Volume"
+          ariaLabel={newLang('PlayerVolume')}
           size="tiny"
           color="translucent-white"
           className="volume"
@@ -219,7 +221,7 @@ const VideoPlayerControls: FC<OwnProps> = ({
         )}
         <div className="spacer" />
         <Button
-          ariaLabel="Playback rate"
+          ariaLabel={newLang('PlayerPlaybackRate')}
           size="tiny"
           color="translucent-white"
           className="playback-rate"
@@ -241,7 +243,7 @@ const VideoPlayerControls: FC<OwnProps> = ({
         )}
         {isFullscreenSupported && (
           <Button
-            ariaLabel="Fullscreen"
+            ariaLabel={newLang('VideoPlayerFullscreen')}
             size="tiny"
             color="translucent-white"
             className="fullscreen"

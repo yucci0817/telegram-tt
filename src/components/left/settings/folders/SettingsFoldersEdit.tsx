@@ -573,7 +573,7 @@ const SettingsFoldersEdit: FC<OwnProps & StateProps> = ({
         isShown={Boolean(state.isTouched)}
         disabled={state.isLoading}
         onClick={handleSubmit}
-        ariaLabel={state.mode === 'edit' ? 'Save changes' : 'Create folder'}
+        ariaLabel={state.mode === 'edit' ? lang('SettingsSaveChanges') : lang('SettingsFolderCreate')}
         iconName="check"
         isLoading={state.isLoading}
       />

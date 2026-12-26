@@ -11,6 +11,7 @@ import { getUserFirstOrLastName } from '../../../global/helpers';
 import { selectTabState } from '../../../global/selectors';
 
 import useHistoryBack from '../../../hooks/useHistoryBack';
+import useLang from '../../../hooks/useLang';
 import useOldLang from '../../../hooks/useOldLang';
 
 import PrivateChatInfo from '../../common/PrivateChatInfo';
@@ -50,6 +51,7 @@ const NewChatStep2: FC<OwnProps & StateProps> = ({
   } = getActions();
 
   const lang = useOldLang();
+  const newLang = useLang();
 
   useHistoryBack({
     isActive,
@@ -154,7 +156,7 @@ const NewChatStep2: FC<OwnProps & StateProps> = ({
           size="smaller"
           color="translucent"
           onClick={() => onReset()}
-          ariaLabel="Return to member selection"
+          ariaLabel={newLang('NewChatReturnBackAria')}
           iconName="arrow-left"
         />
         <h3>{lang(isChannel ? 'NewChannel' : 'NewGroup')}</h3>
@@ -204,7 +206,7 @@ const NewChatStep2: FC<OwnProps & StateProps> = ({
         isShown={title.length !== 0}
         onClick={isChannel ? handleCreateChannel : handleCreateGroup}
         disabled={isLoading}
-        ariaLabel={isChannel ? lang('ChannelIntro.CreateChannel') : 'Create Group'}
+        ariaLabel={isChannel ? lang('ChannelIntro.CreateChannel') : newLang('AriaCreateGroup')}
         iconName="arrow-right"
         isLoading={isLoading}
       />

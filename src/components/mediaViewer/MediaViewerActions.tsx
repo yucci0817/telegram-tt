@@ -33,6 +33,7 @@ import useAppLayout from '../../hooks/useAppLayout';
 import useFlag from '../../hooks/useFlag';
 import useLastCallback from '../../hooks/useLastCallback';
 import useMediaWithLoadProgress from '../../hooks/useMediaWithLoadProgress';
+import useLang from '../../hooks/useLang';
 import useOldLang from '../../hooks/useOldLang';
 import useZoomChange from './hooks/useZoomChangeSignal';
 
@@ -199,6 +200,7 @@ const MediaViewerActions: FC<OwnProps & StateProps> = ({
   });
 
   const lang = useOldLang();
+  const newLang = useLang();
 
   const MenuButton: FC<{ onTrigger: () => void; isOpen?: boolean }> = useMemo(() => {
     return ({ onTrigger, isOpen }) => (
@@ -208,11 +210,11 @@ const MediaViewerActions: FC<OwnProps & StateProps> = ({
         color="translucent"
         className={isOpen ? 'active' : undefined}
         onClick={onTrigger}
-        ariaLabel="More actions"
+        ariaLabel={newLang('AriaMoreButton')}
         iconName="more"
       />
     );
-  }, []);
+  }, [newLang]);
 
   function renderDeleteModal() {
     return (item?.type === 'avatar') ? (

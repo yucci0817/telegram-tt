@@ -32,6 +32,7 @@ import useFrozenProps from '../../../hooks/useFrozenProps';
 import useLastCallback from '../../../hooks/useLastCallback';
 import useMedia from '../../../hooks/useMedia';
 import useMessageMediaMetadata from '../../../hooks/useMessageMediaMetadata';
+import useLang from '../../../hooks/useLang';
 import useOldLang from '../../../hooks/useOldLang';
 import useHeaderPane, { type PaneState } from '../hooks/useHeaderPane';
 
@@ -109,6 +110,7 @@ const AudioPlayer = ({
   } = getActions();
 
   const lang = useOldLang();
+  const newLang = useLang();
 
   const { isMobile } = useAppLayout();
 
@@ -269,7 +271,7 @@ const AudioPlayer = ({
           )}
           color="translucent"
           size="smaller"
-          ariaLabel="Playback Rate"
+          ariaLabel={newLang('PlayerPlaybackRate')}
           ripple={!isMobile}
           onMouseEnter={handleContextMenu}
           onClick={handlePlaybackClick}
@@ -383,7 +385,7 @@ const AudioPlayer = ({
         className="player-button"
         disabled={isFirst?.()}
         onClick={requestPreviousTrack}
-        ariaLabel="Previous track"
+        ariaLabel={newLang('AudioPlayerPrevious')}
         iconName="skip-previous"
       />
       <Button
@@ -393,7 +395,7 @@ const AudioPlayer = ({
         size="smaller"
         className={buildClassName('toggle-play', 'player-button', isPlaying ? 'pause' : 'play')}
         onClick={playPause}
-        ariaLabel={isPlaying ? 'Pause audio' : 'Play audio'}
+        ariaLabel={isPlaying ? newLang('AudioPause') : newLang('AudioPlay')}
       >
         <Icon name="play" />
         <Icon name="pause" />
@@ -406,7 +408,7 @@ const AudioPlayer = ({
         className="player-button"
         disabled={isLast?.()}
         onClick={requestNextTrack}
-        ariaLabel="Next track"
+        ariaLabel={newLang('AudioPlayerNext')}
         iconName="skip-next"
       />
 
@@ -416,7 +418,7 @@ const AudioPlayer = ({
           className="player-button volume-button"
           color="translucent"
           size="smaller"
-          ariaLabel="Volume"
+          ariaLabel={newLang('PlayerVolume')}
           onClick={handleVolumeClick}
           ripple={!isMobile}
           iconName={volumeIcon}
@@ -455,7 +457,7 @@ const AudioPlayer = ({
         color="translucent"
         size="smaller"
         onClick={handleClose}
-        ariaLabel="Close player"
+        ariaLabel={newLang('AudioPlayerClose')}
         iconName="close"
       />
     </div>

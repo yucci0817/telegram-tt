@@ -29,6 +29,7 @@ import renderText from './helpers/renderText';
 
 import useAppLayout from '../../hooks/useAppLayout';
 import { useIntersectionObserver } from '../../hooks/useIntersectionObserver';
+import useLang from '../../hooks/useLang';
 import useOldLang from '../../hooks/useOldLang';
 import usePreviousDeprecated from '../../hooks/usePreviousDeprecated';
 import useSchedule from '../../hooks/useSchedule';
@@ -88,6 +89,7 @@ const StickerSetModal: FC<OwnProps & StateProps> = ({
   const sharedCanvasRef = useRef<HTMLCanvasElement>();
 
   const lang = useOldLang();
+  const newLang = useLang();
 
   const { isMobile } = useAppLayout();
 
@@ -177,11 +179,11 @@ const StickerSetModal: FC<OwnProps & StateProps> = ({
         color="translucent"
         className={isMenuOpen ? 'active' : ''}
         onClick={onTrigger}
-        ariaLabel="More actions"
+        ariaLabel={newLang('AriaMoreButton')}
         iconName="more"
       />
     );
-  }, [isMobile]);
+  }, [isMobile, newLang]);
 
   function renderHeader() {
     const fullClassName = buildClassName('modal-header', !shouldHideTopBorder && 'with-top-border');
