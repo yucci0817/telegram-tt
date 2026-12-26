@@ -62,3 +62,8 @@
 "AriaOpenBotCommands" = "開啟機器人指令鍵盤";
 "ErrorVoiceChatInactive" = "此語音聊天目前未開啟";
 "ErrorUserNotFound" = "使用者不存在";
+"AriaDeleteOriginalDetails" = "刪除原始詳情";
+"GiftSortByNumber" = "依編號排序";
+"GiftSortByPrice" = "依價格排序";
+"GramModalHint" = "您可以使用 Fragment 為 Gram 儲值。";
+"MenuGram" = "我的 Gram";

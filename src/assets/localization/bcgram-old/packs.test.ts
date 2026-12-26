@@ -20,12 +20,22 @@ const ONE_NO_TOKEN_KEYS = new Set([
   'Time.MinutesAgo',
 ]);
 
+// These are split by name in the component, not by the provider
+const NAMED_TOKENS: Record<string, string[]> = {
+  lng_credits_box_out_about: ['{link}'],
+  lng_credits_summary_options_about: ['{link}'],
+  lng_mini_apps_disclaimer_button: ['{link}'],
+  lng_premium_emoji_status_title: ['{link}', '{user}'],
+  lng_report_sponsored_reported_learn: ['{link}'],
+  lng_username_purchase_available: ['{link}'],
+};
+
 const keys: Record<string, { plural: boolean; tokens: string[] }> = KEYS;
 
 describe('bundled strings of the old provider', () => {
   it('exist for exactly the languages that need them', () => {
     expect(Object.keys(PACKS).sort()).toEqual(LANGUAGES.map((code) => `./${code}.json`).sort());
-    expect(Object.keys(keys)).toHaveLength(1213);
+    expect(Object.keys(keys)).toHaveLength(1300);
   });
 
   it.each(LANGUAGES)('%s holds only known keys, with the expected placeholders in order', (code) => {
@@ -39,8 +49,9 @@ describe('bundled strings of the old provider', () => {
       }
 
       Object.entries(typeof value === 'string' ? { value } : value!).forEach(([form, text]: [string, string]) => {
-        if (key === 'lng_credits_box_out_about' || key === 'lng_mini_apps_disclaimer_button') {
-          if (!text.trim() || /\\/.test(text) || (text.match(/\{link\}/g) || []).length !== 1) {
+        if (NAMED_TOKENS[key]) {
+          const named = (text.match(/\{\w+\}/g) || []).sort();
+          if (!text.trim() || /[\\%]/.test(text) || named.join() !== NAMED_TOKENS[key].join()) {
             wrong.push(key);
           }
           return;

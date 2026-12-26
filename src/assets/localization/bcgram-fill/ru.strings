@@ -69,3 +69,8 @@
 "AriaOpenBotCommands" = "Открыть клавиатуру команд бота";
 "ErrorVoiceChatInactive" = "Этот голосовой чат неактивен";
 "ErrorUserNotFound" = "Пользователь не существует";
+"AriaDeleteOriginalDetails" = "Удалить исходные данные";
+"GiftSortByNumber" = "Сортировать по номеру";
+"GiftSortByPrice" = "Сортировать по цене";
+"GramModalHint" = "Вы можете пополнить баланс Gram через Fragment.";
+"MenuGram" = "Мой Gram";

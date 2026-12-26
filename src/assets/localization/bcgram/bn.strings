@@ -3244,3 +3244,4 @@
 "AriaReplaceAttachment" = "সংযুক্তি প্রতিস্থাপন করুন";
 "ErrorVoiceChatInactive" = "এই ভয়েস চ্যাটটি বর্তমানে সক্রিয় নেই";
 "ErrorUserNotFound" = "ব্যবহারকারী বিদ্যমান নেই";
+"AriaDeleteOriginalDetails" = "মূল বিবরণ মুছে ফেলুন";

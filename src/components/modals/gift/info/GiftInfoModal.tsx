@@ -767,7 +767,7 @@ const GiftInfoModal = ({
                 className={styles.removeMessageButton}
                 size="smaller"
                 color="translucent"
-                ariaLabel="Delete original details"
+                ariaLabel={lang('AriaDeleteOriginalDetails')}
                 onClick={handleRemoveMessage}
                 iconName="delete"
               />

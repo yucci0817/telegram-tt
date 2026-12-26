@@ -69,7 +69,7 @@ const PremiumSubscriptionOption: FC<OwnProps> = ({
           {Boolean(discount) && (
             <span
               className={buildClassName(styles.giveawayDiscount, styles.discount)}
-              title={oldLang('GiftDiscount')}
+              title={lang('GiftDiscount', { percent: discount })}
             >
               {' '}
               &minus;

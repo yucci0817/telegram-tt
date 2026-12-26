@@ -3244,3 +3244,4 @@
 "AriaReplaceAttachment" = "ປ່ຽນໄຟລ໌ແນບ";
 "ErrorVoiceChatInactive" = "ການສົນທະນາດ້ວຍສຽງນີ້ບໍ່ໄດ້ເປີດໃຊ້ງານຢູ່";
 "ErrorUserNotFound" = "ບໍ່ພົບຜູ້ໃຊ້ນີ້";
+"AriaDeleteOriginalDetails" = "ລຶບລາຍລະອຽດຕົ້ນສະບັບ";

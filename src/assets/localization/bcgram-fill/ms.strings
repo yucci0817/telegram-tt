@@ -62,3 +62,8 @@
 "AriaOpenBotCommands" = "Buka papan kekunci arahan bot";
 "ErrorVoiceChatInactive" = "Sembang suara ini tidak aktif";
 "ErrorUserNotFound" = "Pengguna tidak wujud";
+"AriaDeleteOriginalDetails" = "Padam butiran asal";
+"GiftSortByNumber" = "Susun mengikut Nombor";
+"GiftSortByPrice" = "Susun mengikut Harga";
+"GramModalHint" = "Anda boleh tambah nilai Gram anda menggunakan Fragment.";
+"MenuGram" = "Gram Saya";

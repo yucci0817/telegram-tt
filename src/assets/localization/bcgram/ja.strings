@@ -3244,3 +3244,4 @@
 "ErrorVoiceChatInactive" = "このボイスチャットは、今は開かれていません";
 "ErrorUserNotFound" = "ユーザーが存在しません";
 "AriaOpenBotCommands" = "ボットのコマンドキーボードを開く";
+"AriaDeleteOriginalDetails" = "元の詳細を削除";

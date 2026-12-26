@@ -1,11 +1,12 @@
 {
-  "AudioPause": "Henti audio",
-  "AudioPlay": "Putar audio",
-  "AudioPlayerClose": "Tutup",
-  "AuthSessions.View.Browser": "Browser",
-  "Emoji": "Emoji",
-  "InputAttach.Popover.Video": "Video",
-  "New": "Baru",
-  "PrivacyBio": "Bio",
-  "UserBio": "Bio"
+ "AudioPause": "Henti audio",
+ "AudioPlay": "Putar audio",
+ "AudioPlayerClose": "Tutup",
+ "AuthSessions.View.Browser": "Browser",
+ "Emoji": "Emoji",
+ "InputAttach.Popover.Video": "Video",
+ "New": "Baru",
+ "PrivacyBio": "Bio",
+ "UserBio": "Bio",
+ "GroupBoost.BoostToUnrestrict.Times": "**%@** kali"
 }

@@ -67,7 +67,8 @@ const AboutMonetizationModal: FC<OwnProps> = ({
       ['channel', oldLang('lng_channel_earn_learn_in_subtitle'),
         renderText(oldLang('lng_channel_earn_learn_in_about'), ['simple_markdown'])],
       ['revenue-split', oldLang('lng_channel_earn_learn_split_subtitle'),
-        renderText(oldLang('Monetization.Intro.Split.Text'), ['simple_markdown'])],
+        // BCGram: some language packs have a stray `%@` after the number ("50%@")
+        renderText(oldLang('Monetization.Intro.Split.Text').replace('%@', '%'), ['simple_markdown'])],
       ['cash-circle', oldLang('lng_channel_earn_learn_out_subtitle'),
         renderText(oldLang('lng_channel_earn_learn_out_about'), ['simple_markdown'])],
     ] satisfies TableAboutData;

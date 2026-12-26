@@ -3237,10 +3237,11 @@
 "BotUsers_other" = "{count} मासिक उपयोगकर्ता";
 "Reset" = "रीसेट करें";
 "DownloadKeepAppOpen" = "डाउनलोड शुरू हो गया है। कृपया पूरा होने से पहले ऐप बंद न करें।";
-"ErrorJoinVoiceChat" = "वॉइस चैट में शामिल होने में विफल";
+"ErrorJoinVoiceChat" = "वॉयस चैट में शामिल होने में विफल";
 "ErrorSetPasscode" = "पासकोड सेट करने में विफल";
 "AriaOpenBotCommands" = "बॉट कमांड कीबोर्ड खोलें";
 "VideoPlayerPictureInPicture" = "पिक्चर इन पिक्चर";
 "AriaReplaceAttachment" = "अटैचमेंट बदलें";
-"ErrorVoiceChatInactive" = "यह वॉइस चैट सक्रिय नहीं है";
+"ErrorVoiceChatInactive" = "यह वॉयस चैट सक्रिय नहीं है";
 "ErrorUserNotFound" = "उपयोगकर्ता मौजूद नहीं है";
+"AriaDeleteOriginalDetails" = "मूल विवरण हटाएं";

@@ -66,7 +66,6 @@ DeleteForMeDescription
 DeleteSingleMessagesTitle
 DescriptionComposerGiftMinimumCurrencyPrice
 DescriptionComposerGiftResaleCurrencyPrice
-DescriptionPayInGram
 DisplayGiftsButton
 DlgSearchForMessages
 EditedDate
@@ -91,11 +90,8 @@ GiftInfoSent
 GiftInfoUpgradeBadge
 GiftInfoWithdraw
 GiftSellTitle
-GiftSortByNumber
-GiftSortByPrice
 GiftStarsOutgoing
 GiftTransferTONBlocked
-GramModalHint
 GroupRemovedRemove
 HideGiftsButton
 ImageCropTitle
@@ -110,7 +106,6 @@ MessageActionTodoCompletionsAsDoneMultipleYou
 MessageActionTodoCompletionsAsNotDoneMultiple
 MessageActionTodoCompletionsAsNotDoneMultipleYou
 Nothing
-OnlyAcceptGramDescription
 PaymentCheckoutAcceptRecurrent
 Permanent
 PersonalChannelAdd

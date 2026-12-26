@@ -1,6 +1,7 @@
 {
-  "AudioPause": "Аудионы тоқтату",
-  "AudioPlay": "Аудионы ойнату",
-  "AudioPlayerClose": "Жабу",
-  "New": "Жаңа"
+ "AudioPause": "Аудионы тоқтату",
+ "AudioPlay": "Аудионы ойнату",
+ "AudioPlayerClose": "Жабу",
+ "New": "Жаңа",
+ "GroupBoost.BoostToUnrestrict.Times": "**%@** рет"
 }

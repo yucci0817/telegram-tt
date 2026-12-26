@@ -64,3 +64,8 @@
 "AriaOpenBotCommands" = "Бот пәрмендерінің пернетақтасын ашу";
 "ErrorVoiceChatInactive" = "Бұл дауыстық чат белсенді емес";
 "ErrorUserNotFound" = "Пайдаланушы жоқ";
+"AriaDeleteOriginalDetails" = "Түпнұсқа мәліметтерді жою";
+"GiftSortByNumber" = "Нөмір бойынша сұрыптау";
+"GiftSortByPrice" = "Баға бойынша сұрыптау";
+"GramModalHint" = "Gram теңгеріміңізді Fragment арқылы толтыра аласыз.";
+"MenuGram" = "Менің Gram";

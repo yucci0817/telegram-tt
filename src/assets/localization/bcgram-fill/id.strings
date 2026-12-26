@@ -1583,3 +1583,8 @@
 "AriaReplaceAttachment" = "Ganti lampiran";
 "ErrorVoiceChatInactive" = "Obrolan suara ini tidak aktif";
 "ErrorUserNotFound" = "Pengguna tidak ada";
+"AriaDeleteOriginalDetails" = "Hapus detail asli";
+"GiftSortByNumber" = "Urutkan berdasarkan Nomor";
+"GiftSortByPrice" = "Urutkan berdasarkan Harga";
+"GramModalHint" = "Anda dapat mengisi ulang Gram menggunakan Fragment.";
+"MenuGram" = "Gram Saya";

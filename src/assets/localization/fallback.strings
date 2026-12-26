@@ -3244,3 +3244,4 @@
 "ErrorVoiceChatInactive" = "This voice chat is not active";
 "ErrorUserNotFound" = "User does not exist";
 "AriaOpenBotCommands" = "Open bot command keyboard";
+"AriaDeleteOriginalDetails" = "Delete original details";

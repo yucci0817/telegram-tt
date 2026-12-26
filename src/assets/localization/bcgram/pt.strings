@@ -3040,3 +3040,9 @@
 "ResetCrop" = "Repor";
 "ErrorVoiceChatInactive" = "Esta conversa de voz não está ativa";
 "ErrorUserNotFound" = "O utilizador não existe";
+"AriaDeleteOriginalDetails" = "Eliminar detalhes originais";
+"DescriptionPayInGram" = "Pague com Gram para evitar a espera de 21 dias antes de transferir o presente novamente.";
+"GiftSortByNumber" = "Ordenar por número";
+"GiftSortByPrice" = "Ordenar por preço";
+"GramModalHint" = "Pode carregar os seus Gram através do Fragment.";
+"OnlyAcceptGramDescription" = "Se o comprador lhe pagar em Gram, não existe risco de reembolso, ao contrário dos pagamentos em Stars.";

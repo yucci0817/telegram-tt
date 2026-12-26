@@ -1485,3 +1485,10 @@
 "AriaReplaceAttachment" = "替换附件";
 "ErrorVoiceChatInactive" = "此语音聊天当前未开启";
 "ErrorUserNotFound" = "用户不存在";
+"AriaDeleteOriginalDetails" = "删除原始详情";
+"DescriptionPayInGram" = "使用 Gram 支付，可跳过再次转让礼物前的 21 天等待期。";
+"GiftSortByNumber" = "按编号排序";
+"GiftSortByPrice" = "按价格排序";
+"GramModalHint" = "您可以通过 Fragment 为 Gram 充值。";
+"MenuGram" = "我的 Gram";
+"OnlyAcceptGramDescription" = "如果买家使用 Gram 向您付款，则与使用 Stars 付款不同，不存在退款风险。";

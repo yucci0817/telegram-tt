@@ -2378,6 +2378,7 @@ export interface LangPair {
   'ErrorVoiceChatInactive': undefined;
   'ErrorUserNotFound': undefined;
   'AriaOpenBotCommands': undefined;
+  'AriaDeleteOriginalDetails': undefined;
 }
 
 export interface LangPairWithVariables<V = LangVariable> {

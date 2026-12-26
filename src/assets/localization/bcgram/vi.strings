@@ -3244,3 +3244,4 @@
 "AriaReplaceAttachment" = "Thay thế tệp đính kèm";
 "ErrorVoiceChatInactive" = "Cuộc trò chuyện thoại này hiện không hoạt động";
 "ErrorUserNotFound" = "Người dùng không tồn tại";
+"AriaDeleteOriginalDetails" = "Xóa chi tiết gốc";

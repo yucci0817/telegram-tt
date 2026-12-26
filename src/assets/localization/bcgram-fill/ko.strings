@@ -62,3 +62,8 @@
 "AriaOpenBotCommands" = "봇 명령어 키보드 열기";
 "ErrorVoiceChatInactive" = "이 음성 채팅은 현재 활성화되어 있지 않습니다";
 "ErrorUserNotFound" = "존재하지 않는 사용자입니다";
+"AriaDeleteOriginalDetails" = "원본 상세 정보 삭제";
+"GiftSortByNumber" = "번호순 정렬";
+"GiftSortByPrice" = "가격순 정렬";
+"GramModalHint" = "Fragment를 이용해 Gram을 충전할 수 있습니다.";
+"MenuGram" = "내 Gram";

@@ -5177,5 +5177,439 @@
  "lng_usernames_subtitle": {
   "plural": false,
   "tokens": []
+ },
+ "ActionGiftPremiumSubtitle": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "BoostGift.Stars.Info": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostGift.Stars.PerUser": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "BoostingGiveawayCanceledByPayment": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingGiveawayHowItWorksIncludeText": {
+  "plural": false,
+  "tokens": [
+   "%2$s",
+   "%1$d",
+   "%3$s"
+  ]
+ },
+ "BoostingGiveawayNotEligible": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "BoostingGiveawayNotEligibleAdmin": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "BoostingGiveawayNotEligibleCountry": {
+  "plural": false,
+  "tokens": []
+ },
+ "BoostingSelectUpToWarningCountries": {
+  "plural": false,
+  "tokens": [
+   "%1$d"
+  ]
+ },
+ "BoostingSelectUpToWarningUsers": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelBoost.Error.BoostTooOftenText": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "ChannelBoost.Error.BoostTooOftenTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "ChannelBoost.MoreBoosts": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "ChannelBoost.MoreBoostsNeeded.Text": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@"
+  ]
+ },
+ "ChannelBoost.ReplaceBoost": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@"
+  ]
+ },
+ "ChannelBoost.YouBoostedChannelText": {
+  "plural": false,
+  "tokens": [
+   "%1$@"
+  ]
+ },
+ "Chat.Giveaway.Info.Months": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "Chat.Giveaway.Info.NotQualified": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@"
+  ]
+ },
+ "Chat.Giveaway.Info.NotQualifiedMany": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@",
+   "%3$@"
+  ]
+ },
+ "Chat.Giveaway.Info.OtherChannels": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "Chat.Giveaway.Info.Participating": {
+  "plural": false,
+  "tokens": [
+   "%1$@"
+  ]
+ },
+ "Chat.Giveaway.Info.ParticipatingMany": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@"
+  ]
+ },
+ "Chat.Giveaway.Info.Subscriptions": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "Chat.Giveaway.Message.CountriesFrom": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "Chat.Giveaway.Message.Stars.PrizeText": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@"
+  ]
+ },
+ "Chat.MessagingRestrictedPlaceholder": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "Chat.MessagingRestrictedPlaceholderAction": {
+  "plural": false,
+  "tokens": []
+ },
+ "Chat.PaidMedia.Purchased": {
+  "plural": false,
+  "tokens": []
+ },
+ "Checkout.PasswordEntry.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "Conversation.ContextMenuSendGiftTo": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "GiftPremiumListFeaturesAndTerms": {
+  "plural": false,
+  "tokens": []
+ },
+ "Giveaway.ReceiverType.Countries": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "Giveaway.Stars.Prepaid.Desc": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "Giveaway.Stars.Prepaid.Title": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "GroupBoost.BoostToUnrestrict": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@"
+  ]
+ },
+ "GroupBoost.BoostToUnrestrict.Times": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "MessageScheduledRepeatPremium": {
+  "plural": false,
+  "tokens": []
+ },
+ "Monetization.Intro.Split.Text": {
+  "plural": false,
+  "tokens": [
+   "%@"
+  ]
+ },
+ "Monetization.Withdraw.Error.Text": {
+  "plural": false,
+  "tokens": []
+ },
+ "MonetizationOverview": {
+  "plural": false,
+  "tokens": []
+ },
+ "MonetizationWithdraw": {
+  "plural": false,
+  "tokens": []
+ },
+ "PaymentCheckoutMethodNewCard": {
+  "plural": false,
+  "tokens": []
+ },
+ "PremiumNeeded": {
+  "plural": false,
+  "tokens": []
+ },
+ "RequestPeer.ChooseChannelTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsInfo1Subtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "RevenueSharingAdsInfo4Subtitle2": {
+  "plural": false,
+  "tokens": [
+   "%1$s"
+  ]
+ },
+ "SponsoredMessageInfoScreen.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "Star.List.BuyMoreStars": {
+  "plural": false,
+  "tokens": []
+ },
+ "Star.List.GetStars": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stars.Purchase.GetStarsInfo": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stars.Purchase.ShowMore": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stars.Transaction.GiftFrom": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stars.Transaction.Id": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stars.Transaction.Reaction.Post": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stars.Transfer.Info": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@",
+   "%3$@"
+  ]
+ },
+ "Stars.Transfer.Photos": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "Stars.Transfer.UnlockInfo": {
+  "plural": false,
+  "tokens": [
+   "%1$@",
+   "%2$@",
+   "%3$@"
+  ]
+ },
+ "Stars.Transfer.Videos": {
+  "plural": false,
+  "tokens": [
+   "%d"
+  ]
+ },
+ "StarsNeededText": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsReactionText": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsReactionTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsSubscriptionRefulfillInfo": {
+  "plural": false,
+  "tokens": [
+   "%s"
+  ]
+ },
+ "StarsTransaction.StarRefReason.Miniapp": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsTransaction.StarRefReason.Title": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsTransaction.StarRefReason.Program": {
+  "plural": false,
+  "tokens": []
+ },
+ "StarsTransactionIDCopied": {
+  "plural": false,
+  "tokens": []
+ },
+ "Stats.StoryTitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "TelegramPremiumUserStatusDialogSubtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_balance_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_learn_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_learn_in_subtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_learn_in_about": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_learn_split_subtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_learn_out_subtitle": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_learn_out_about": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_channel_earn_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_credits_summary_options_about": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_credits_summary_options_about_link": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_emoji_premium_restore": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_gift_link_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_gift_link_about": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_messages_privacy_premium_about": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_premium_emoji_status_title": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_premium_stories_about_mobile": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_report_sponsored_reported_learn": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_report_sponsored_reported_link": {
+  "plural": false,
+  "tokens": []
+ },
+ "lng_username_purchase_available": {
+  "plural": false,
+  "tokens": []
  }
 }
