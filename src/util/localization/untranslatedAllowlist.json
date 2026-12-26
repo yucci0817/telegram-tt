@@ -1062,7 +1062,7 @@
       "occurrences": 1,
       "missingLanguages": "bn,hi,id,ja,kk,km,ko,ky,lo,mn,ms,my,ne,pt,si,ta,tet,th,tl,ur,uz,vi,zh-hans,zh-hant",
       "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
+      "reason": "Missing in 14 languages (old dictionary: bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur; 11 official languages covered via plural suffix _any/_1/_3_10/_many)"
     },
     {
       "id": "key:old:Chat.Giveaway.Info.Months",
@@ -1285,19 +1285,6 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:ChatListFilter.LinkLabelChatCount",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/settings/folders/SettingsFoldersEdit.tsx",
-      "line": 565,
-      "textOrKey": "ChatListFilter.LinkLabelChatCount",
-      "occurrences": 1,
-      "missingLanguages": "id,ja,kk,ko,ms,ta,uz,vi,zh-hans,zh-hant",
-      "officialLanguages": [],
-      "reason": "Missing in 11 languages (old dictionary)"
-    },
-    {
       "id": "key:old:Checkout.PasswordEntry.Title",
       "kind": "missing_key",
       "dict": "old",
@@ -1335,19 +1322,6 @@
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
       "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Conversation.ContextViewReplies",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/middle/message/MessageContextMenu.tsx",
-      "line": 475,
-      "textOrKey": "Conversation.ContextViewReplies",
-      "occurrences": 1,
-      "missingLanguages": "id,ja,kk,ko,ms,ta,uz,vi,zh-hans,zh-hant",
-      "officialLanguages": [],
-      "reason": "Missing in 11 languages (old dictionary)"
     },
     {
       "id": "key:old:Conversation.StoryForwardTooltip.SavedMessages.One",
@@ -1424,9 +1398,9 @@
       "reason": "Missing in 16 languages (old dictionary)"
     },
     {
-      "id": "key:old:DaysAgo",
+      "id": "key:new:DaysAgo",
       "kind": "missing_key",
-      "dict": "old",
+      "dict": "new",
       "category": 2,
       "file": "src/util/dates/oldDateFormat.ts",
       "line": 219,
@@ -1434,7 +1408,7 @@
       "occurrences": 1,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
+      "reason": "Missing in 9 languages (new dictionary: id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant)"
     },
     {
       "id": "key:old:DiscussionLinkGroup",
@@ -1710,19 +1684,6 @@
       "reason": "Missing in 14 languages (old dictionary)"
     },
     {
-      "id": "key:old:GroupInfo.ParticipantCount",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/newChat/NewChatStep2.tsx",
-      "line": 192,
-      "textOrKey": "GroupInfo.ParticipantCount",
-      "occurrences": 1,
-      "missingLanguages": "id,ja,kk,ko,ms,ta,uz,vi,zh-hans,zh-hant",
-      "officialLanguages": [],
-      "reason": "Missing in 11 languages (old dictionary)"
-    },
-    {
       "id": "key:old:GroupInfo.Title",
       "kind": "missing_key",
       "dict": "old",
@@ -1761,9 +1722,9 @@
       "reason": "Missing in 14 languages (old dictionary)"
     },
     {
-      "id": "key:old:HoursAgo",
+      "id": "key:new:HoursAgo",
       "kind": "missing_key",
-      "dict": "old",
+      "dict": "new",
       "category": 2,
       "file": "src/util/dates/oldDateFormat.ts",
       "line": 215,
@@ -1771,7 +1732,7 @@
       "occurrences": 1,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
+      "reason": "Missing in 9 languages (new dictionary: id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant)"
     },
     {
       "id": "key:old:JustNowAgo",
@@ -1860,34 +1821,9 @@
       "reason": "Missing in 25 languages (old dictionary)"
     },
     {
-      "id": "key:old:Minutes",
+      "id": "key:new:MinutesAgo",
       "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 501,
-      "textOrKey": "Minutes",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "id",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hans",
-        "zh-hant"
-      ],
-      "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:MinutesAgo",
-      "kind": "missing_key",
-      "dict": "old",
+      "dict": "new",
       "category": 2,
       "file": "src/util/dates/oldDateFormat.ts",
       "line": 211,
@@ -1895,7 +1831,7 @@
       "occurrences": 1,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
-      "reason": "Missing in 25 languages (old dictionary)"
+      "reason": "Missing in 9 languages (new dictionary: id,kk,ko,ms,pt,ru,tet,zh-hans,zh-hant)"
     },
     {
       "id": "key:old:Monetization.Intro.Split.Text",
@@ -2001,32 +1937,6 @@
         "zh-hant"
       ],
       "reason": "Missing in 17 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:MuteFor.Days",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/MuteChatModal.tsx",
-      "line": 48,
-      "textOrKey": "MuteFor.Days",
-      "occurrences": 2,
-      "missingLanguages": "id,ja,kk,ko,ms,ta,uz,vi,zh-hans,zh-hant",
-      "officialLanguages": [],
-      "reason": "Missing in 11 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:MuteFor.Hours",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/components/left/MuteChatModal.tsx",
-      "line": 45,
-      "textOrKey": "MuteFor.Hours",
-      "occurrences": 3,
-      "missingLanguages": "id,ja,kk,ko,ms,ta,uz,vi,zh-hans,zh-hant",
-      "officialLanguages": [],
-      "reason": "Missing in 11 languages (old dictionary)"
     },
     {
       "id": "key:old:Online",
@@ -2321,31 +2231,6 @@
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [],
       "reason": "Missing in 25 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Seconds",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 496,
-      "textOrKey": "Seconds",
-      "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "id",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hans",
-        "zh-hant"
-      ],
-      "reason": "Missing in 14 languages (old dictionary)"
     },
     {
       "id": "key:old:ServiceNotifications",
@@ -3192,31 +3077,6 @@
       "line": 101,
       "textOrKey": "WithinAWeek",
       "occurrences": 1,
-      "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
-      "officialLanguages": [
-        "id",
-        "ja",
-        "kk",
-        "ko",
-        "ms",
-        "ru",
-        "ta",
-        "uz",
-        "vi",
-        "zh-hans",
-        "zh-hant"
-      ],
-      "reason": "Missing in 14 languages (old dictionary)"
-    },
-    {
-      "id": "key:old:Years",
-      "kind": "missing_key",
-      "dict": "old",
-      "category": 2,
-      "file": "src/util/dates/oldDateFormat.ts",
-      "line": 129,
-      "textOrKey": "Years",
-      "occurrences": 2,
       "missingLanguages": "bn,hi,km,ky,lo,mn,my,ne,pt,si,tet,th,tl,ur",
       "officialLanguages": [
         "id",

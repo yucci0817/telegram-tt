@@ -18,6 +18,7 @@ export const LANGS_25 = LANGS_26.filter((code) => code !== 'en');
 
 const PLURAL_SUFFIXES = [
   '_zero', '_one', '_two', '_few', '_many', '_other',
+  '_any', '_0', '_1', '_2', '_3_10',
   '#zero', '#one', '#two', '#few', '#many', '#other',
 ];
 const SKIP_DIRS = new Set(['node_modules', '__fixtures__', '__mocks__', '__tests__', 'dist', 'build']);
@@ -220,7 +221,7 @@ export function loadLocalizationPacks(repoRoot: string, officialPacksDir?: strin
   for (const code of LANGS_25) {
     const file = path.join(locDir, 'bcgram-old', `${code}.json`);
     oldKeys[code] = fs.existsSync(file)
-      ? new Set(Object.keys(JSON.parse(fs.readFileSync(file, 'utf8')) as Record<string, unknown>))
+      ? toBaseKeySet(JSON.parse(fs.readFileSync(file, 'utf8')) as Record<string, unknown>)
       : new Set();
   }
 
