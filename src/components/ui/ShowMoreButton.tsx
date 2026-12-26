@@ -8,16 +8,12 @@ import './ShowMoreButton.scss';
 
 type OwnProps = {
   count: number;
-  itemName: string;
-  itemPluralName?: string;
   isLoading?: boolean;
   onClick: () => void;
 };
 
 const ShowMoreButton: FC<OwnProps> = ({
   count,
-  itemName,
-  itemPluralName,
   isLoading,
   onClick,
 }) => {
@@ -33,13 +29,7 @@ const ShowMoreButton: FC<OwnProps> = ({
       onClick={onClick}
       iconName="down"
     >
-      Show
-      {' '}
-      {count}
-      {' '}
-      more
-      {' '}
-      {count > 1 ? itemPluralName || `${itemName}s` : itemName}
+      {`${lang('ChatListSearchShowMore')} (${count})`}
     </Button>
   );
 };

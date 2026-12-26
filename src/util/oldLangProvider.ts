@@ -349,7 +349,7 @@ function pickPluralTemplate(
   option: (typeof PLURAL_OPTIONS)[number],
   amount: number | undefined,
 ) {
-  const picked = langString[option];
+  const picked = (langString as Record<string, string | undefined>)[option];
   if (
     option === 'oneValue' && amount !== 1
     && picked && !HAS_SUBSTITUTION_REGEX.test(picked) && langString.otherValue

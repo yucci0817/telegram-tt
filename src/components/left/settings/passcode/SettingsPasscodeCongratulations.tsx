@@ -38,10 +38,7 @@ const SettingsPasscodeCongratulations: FC<OwnProps> = ({
         />
 
         <p className="settings-item-description mb-3" dir="auto">
-          {newLang('ActionGiveawayResultTitle')}
-        </p>
-        <p className="settings-item-description mb-3" dir="auto">
-          Now you can lock the app with a passcode so that others can&apos;t open it.
+          {newLang('SettingsPasscodeSuccess')}
         </p>
       </div>
 

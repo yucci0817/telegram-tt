@@ -50,6 +50,7 @@ function mockServer(codes: string[]) {
 describe('BCGram localization', () => {
   beforeEach(() => {
     vi.resetModules();
+    vi.doUnmock('../../assets/localization/bcgram');
     callApi.mockReset();
   });
 
@@ -171,13 +172,22 @@ describe('BCGram localization', () => {
     counts,
     forms,
   ) => {
+    vi.doMock('../../assets/localization/bcgram', async () => {
+      const actual = await vi.importActual<typeof import('../../assets/localization/bcgram')>(
+        '../../assets/localization/bcgram',
+      );
+      return {
+        ...actual,
+        loadBcgramLangData: vi.fn((code: string) => Promise.resolve(code === langCode ? {
+          langPack: { langCode, version: 1, strings: { TestMinutesAgo: forms } },
+          language: {
+            ...koreanLanguage, langCode, pluralCode: langCode,
+          },
+        } : undefined)),
+      };
+    });
     vi.doMock('../../assets/localization/bcgram-fill', () => ({
-      loadBcgramFillData: vi.fn((code: string) => Promise.resolve(code === langCode ? {
-        langPack: { langCode, version: 1, strings: { TestMinutesAgo: forms } },
-        language: {
-          ...koreanLanguage, langCode, pluralCode: langCode,
-        },
-      } : undefined)),
+      loadBcgramFillData: vi.fn(() => Promise.resolve(undefined)),
     }));
     callApi.mockImplementation((method: string, { langCode: code }: { langCode: string }) => {
       if (method === 'fetchLanguage') return Promise.resolve({ ...koreanLanguage, langCode: code, pluralCode: code });
@@ -187,10 +197,12 @@ describe('BCGram localization', () => {
     const localization = await import('./index');
     await localization.initLocalization(langCode, true);
     const lang = localization.getTranslationFn();
+    const pluralRules = new Intl.PluralRules(langCode);
 
     counts.forEach((count) => {
       const rendered = lang('TestMinutesAgo' as never, { count } as never, { pluralValue: count });
-      expect(rendered).toBe(count === 1 ? 'one-fixed' : `${count} other`);
+      const expected = (count === 1 && pluralRules.select(1) === 'one') ? 'one-fixed' : `${count} other`;
+      expect(rendered).toBe(expected);
     });
   });
 

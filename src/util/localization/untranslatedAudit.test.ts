@@ -35,11 +35,13 @@ describe('untranslated UI and missing-key audit', () => {
       sources: string[];
       common: string[];
       langs: Record<string, string[]>;
+      weba?: Record<string, string[]>;
     };
     expect(parsed.schemaVersion).toBe(1);
-    expect(parsed.sources).toEqual(['android', 'ios', 'tdesktop', 'macos']);
+    expect(parsed.sources).toEqual(['android', 'ios', 'tdesktop', 'macos', 'weba']);
     expect(parsed.common.length).toBeGreaterThan(0);
     expect(Object.keys(parsed.langs).length).toBeGreaterThan(0);
+    expect(Object.keys(parsed.weba ?? {}).length).toBeGreaterThan(0);
   });
 
   it('has code evidence on every hidden/developer allowlist entry', () => {

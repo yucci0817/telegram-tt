@@ -3,7 +3,7 @@
   "description": "Known untranslated UI strings and localization key gaps. Remove entries once translated or migrated.",
   "category2_missing_translation": [
     {
-      "id": "hc:src/components/common/Composer.tsx:2683:Open bot command keyboard",
+      "id": "hc:src/components/common/Composer.tsx:Open bot command keyboard",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/components/common/Composer.tsx",
@@ -14,7 +14,7 @@
       "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
     },
     {
-      "id": "hc:src/components/main/DownloadManager.tsx:65:Downloading files bigger than 2GB is not supported in your browser.",
+      "id": "hc:src/components/main/DownloadManager.tsx:Downloading files bigger than 2GB is not supported in your browser.",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/components/main/DownloadManager.tsx",
@@ -25,7 +25,7 @@
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
     },
     {
-      "id": "hc:src/components/middle/composer/BotMenuButton.tsx:51:Open bot command keyboard",
+      "id": "hc:src/components/middle/composer/BotMenuButton.tsx:Open bot command keyboard",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/components/middle/composer/BotMenuButton.tsx",
@@ -36,7 +36,7 @@
       "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
     },
     {
-      "id": "hc:src/components/modals/browser/hooks/useWebAppFrame.ts:236:Scanning QR code is not supported in this client yet",
+      "id": "hc:src/components/modals/browser/hooks/useWebAppFrame.ts:Scanning QR code is not supported in this client yet",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/components/modals/browser/hooks/useWebAppFrame.ts",
@@ -47,7 +47,7 @@
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
     },
     {
-      "id": "hc:src/components/modals/gift/info/GiftInfoModal.tsx:770:Delete original details",
+      "id": "hc:src/components/modals/gift/info/GiftInfoModal.tsx:Delete original details",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/components/modals/gift/info/GiftInfoModal.tsx",
@@ -58,40 +58,7 @@
       "reason": "Hardcoded English UI string (ariaLabel); needs localization key and translations"
     },
     {
-      "id": "hc:src/components/modals/map/MapModal.tsx:84:Google Maps",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/modals/map/MapModal.tsx",
-      "line": 84,
-      "textOrKey": "Google Maps",
-      "suggestedKey": "Todo_GoogleMaps",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (jsx-text); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/components/modals/map/MapModal.tsx:87:Apple Maps",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/modals/map/MapModal.tsx",
-      "line": 87,
-      "textOrKey": "Apple Maps",
-      "suggestedKey": "Todo_AppleMaps",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (jsx-text); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/components/modals/map/MapModal.tsx:90:Bing Maps",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/components/modals/map/MapModal.tsx",
-      "line": 90,
-      "textOrKey": "Bing Maps",
-      "suggestedKey": "Todo_BingMaps",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (jsx-text); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/global/actions/api/calls.async.ts:202:This voice chat is not active",
+      "id": "hc:src/global/actions/api/calls.async.ts:This voice chat is not active",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/global/actions/api/calls.async.ts",
@@ -102,7 +69,7 @@
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
     },
     {
-      "id": "hc:src/global/actions/api/calls.async.ts:223:Failed to join voice chat",
+      "id": "hc:src/global/actions/api/calls.async.ts:Failed to join voice chat",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/global/actions/api/calls.async.ts",
@@ -110,21 +77,11 @@
       "textOrKey": "Failed to join voice chat",
       "suggestedKey": "Todo_FailedToJoinVoiceChat",
       "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
+      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations",
+      "occurrences": 2
     },
     {
-      "id": "hc:src/global/actions/api/calls.async.ts:242:Failed to join voice chat",
-      "kind": "hardcoded",
-      "category": 2,
-      "file": "src/global/actions/api/calls.async.ts",
-      "line": 242,
-      "textOrKey": "Failed to join voice chat",
-      "suggestedKey": "Todo_FailedToJoinVoiceChat",
-      "missingLanguages": "all (26)",
-      "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
-    },
-    {
-      "id": "hc:src/global/actions/api/chats.ts:4058:User does not exist",
+      "id": "hc:src/global/actions/api/chats.ts:User does not exist",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/global/actions/api/chats.ts",
@@ -135,7 +92,7 @@
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
     },
     {
-      "id": "hc:src/global/actions/apiUpdaters/calls.async.ts:84:Big live streams are not yet supported",
+      "id": "hc:src/global/actions/apiUpdaters/calls.async.ts:Big live streams are not yet supported",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/global/actions/apiUpdaters/calls.async.ts",
@@ -146,7 +103,7 @@
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
     },
     {
-      "id": "hc:src/global/actions/ui/calls.ts:239:Sorry, your browser doesn\\'t support group calls",
+      "id": "hc:src/global/actions/ui/calls.ts:Sorry, your browser doesn\\'t support group calls",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/global/actions/ui/calls.ts",
@@ -157,7 +114,7 @@
       "reason": "Hardcoded English UI string (showNotification.message); needs localization key and translations"
     },
     {
-      "id": "hc:src/global/actions/ui/passcode.ts:67:Failed to set passcode",
+      "id": "hc:src/global/actions/ui/passcode.ts:Failed to set passcode",
       "kind": "hardcoded",
       "category": 2,
       "file": "src/global/actions/ui/passcode.ts",
@@ -3540,7 +3497,7 @@
   ],
   "category3_hidden_or_dev": [
     {
-      "id": "hc:src/components/App.tsx:271:Test server",
+      "id": "hc:src/components/App.tsx:Test server",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/App.tsx",
@@ -3550,7 +3507,7 @@
       "evidence": "src/components/App.tsx:271 (guarded by isTestServer)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:148:Allow HTTP Transport",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Allow HTTP Transport",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3560,7 +3517,7 @@
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:153:Force HTTP Transport",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Force HTTP Transport",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3570,7 +3527,7 @@
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:166:Enable exported senders debug",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Enable exported senders debug",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3580,7 +3537,7 @@
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:119:Login on Test Server",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Login on Test Server",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3590,7 +3547,7 @@
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:127:Launch some confetti!",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Launch some confetti!",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3600,7 +3557,7 @@
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:134:Start wave",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Start wave",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3610,7 +3567,7 @@
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:143:Vaporize this button",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Vaporize this button",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3620,7 +3577,7 @@
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
     },
     {
-      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:174:Download log",
+      "id": "hc:src/components/left/settings/SettingsExperimental.tsx:Download log",
       "kind": "hardcoded",
       "category": 3,
       "file": "src/components/left/settings/SettingsExperimental.tsx",
@@ -3628,1326 +3585,6 @@
       "textOrKey": "Download log",
       "reason": "Developer/test/hidden UI not shown in normal user flow",
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:104 (experimental/debug settings screen)"
-    },
-    {
-      "id": "hc:src/components/test/Test.tsx:34:Test page",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/Test.tsx",
-      "line": 34,
-      "textOrKey": "Test page",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/Test.tsx:34 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestCleanupOrder.tsx:63:Leaf",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestCleanupOrder.tsx",
-      "line": 63,
-      "textOrKey": "Leaf",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestCleanupOrder.tsx:63 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestContext.tsx:46:Change context value",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestContext.tsx",
-      "line": 46,
-      "textOrKey": "Change context value",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestContext.tsx:46 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestContext.tsx:47:Swap context wrapper",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestContext.tsx",
-      "line": 47,
-      "textOrKey": "Swap context wrapper",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestContext.tsx:47 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestContext.tsx:70:Fast list item",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestContext.tsx",
-      "line": 70,
-      "textOrKey": "Fast list item",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestContext.tsx:70 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestDateFormatPerf.tsx:283:Date Format Perf",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestDateFormatPerf.tsx",
-      "line": 283,
-      "textOrKey": "Date Format Perf",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestDateFormatPerf.tsx:283 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestDateFormatPerf.tsx:284:Generates 10,000 random dates, benchmarks old and new formatting paths, and prints results to the console.",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestDateFormatPerf.tsx",
-      "line": 284,
-      "textOrKey": "Generates 10,000 random dates, benchmarks old and new formatting paths, and prints results to the console.",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestDateFormatPerf.tsx:284 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestDateFormatPerf.tsx:297:date short",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestDateFormatPerf.tsx",
-      "line": 297,
-      "textOrKey": "date short",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestDateFormatPerf.tsx:297 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestDateFormatPerf.tsx:299:date + time short",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestDateFormatPerf.tsx",
-      "line": 299,
-      "textOrKey": "date + time short",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestDateFormatPerf.tsx:299 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestDateFormatPerf.tsx:308:Run benchmark again",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestDateFormatPerf.tsx",
-      "line": 308,
-      "textOrKey": "Run benchmark again",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestDateFormatPerf.tsx:308 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestFragment.tsx:14:Click to update",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestFragment.tsx",
-      "line": 14,
-      "textOrKey": "Click to update",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestFragment.tsx:14 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestFragment.tsx:17:fragment",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestFragment.tsx",
-      "line": 17,
-      "textOrKey": "fragment",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestFragment.tsx:17 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestFragment.tsx:18:content",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestFragment.tsx",
-      "line": 18,
-      "textOrKey": "content",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestFragment.tsx:18 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestFragment2.tsx:13:Click to update",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestFragment2.tsx",
-      "line": 13,
-      "textOrKey": "Click to update",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestFragment2.tsx:13 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestFragment2.tsx:15:This should always go last.",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestFragment2.tsx",
-      "line": 15,
-      "textOrKey": "This should always go last.",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestFragment2.tsx:15 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestJsxVariableReuse.tsx:12:Increment",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestJsxVariableReuse.tsx",
-      "line": 12,
-      "textOrKey": "Increment",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestJsxVariableReuse.tsx:12 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestJsxVariableReuse.tsx:31:Toggle first reuse",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestJsxVariableReuse.tsx",
-      "line": 31,
-      "textOrKey": "Toggle first reuse",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestJsxVariableReuse.tsx:31 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestNoRedundancy.tsx:53:Hello",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestNoRedundancy.tsx",
-      "line": 53,
-      "textOrKey": "Hello",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestNoRedundancy.tsx:53 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestNoRedundancy.tsx:55:World",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestNoRedundancy.tsx",
-      "line": 55,
-      "textOrKey": "World",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestNoRedundancy.tsx:55 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestPortal.tsx:26:Test normal",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestPortal.tsx",
-      "line": 26,
-      "textOrKey": "Test normal",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestPortal.tsx:26 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestPortal.tsx:38:Test portal",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestPortal.tsx",
-      "line": 38,
-      "textOrKey": "Test portal",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestPortal.tsx:38 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestSetContent.tsx:17:Last line",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestSetContent.tsx",
-      "line": 17,
-      "textOrKey": "Last line",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestSetContent.tsx:17 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestUpdateRef.tsx:30:Shown",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestUpdateRef.tsx",
-      "line": 30,
-      "textOrKey": "Shown",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestUpdateRef.tsx:30 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/TestUpdateRef.tsx:32:Hidden",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/TestUpdateRef.tsx",
-      "line": 32,
-      "textOrKey": "Hidden",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/TestUpdateRef.tsx:32 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/testTick.tsx:6:Hello, world!",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/testTick.tsx",
-      "line": 6,
-      "textOrKey": "Hello, world!",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/testTick.tsx:6 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:118:Bare Primitives (no Control)",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 118,
-      "textOrKey": "Bare Primitives (no Control)",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:118 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:137:Templates",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 137,
-      "textOrKey": "Templates",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:137 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:141:Archive muted chats",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 141,
-      "textOrKey": "Archive muted chats",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:141 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:148:Delete messages",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 148,
-      "textOrKey": "Delete messages",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:148 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:154:Translate messages",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 154,
-      "textOrKey": "Translate messages",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:154 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:161:Pin messages",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 161,
-      "textOrKey": "Pin messages",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:161 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:167:Interactive + Control + ControlLabel",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 167,
-      "textOrKey": "Interactive + Control + ControlLabel",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:167 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:183:Radio in Control",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 183,
-      "textOrKey": "Radio in Control",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:183 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:208:Control + Label + Description",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 208,
-      "textOrKey": "Control + Label + Description",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:208 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:226:Round Checkboxes",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 226,
-      "textOrKey": "Round Checkboxes",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:226 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:243:Indeterminate State",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 243,
-      "textOrKey": "Indeterminate State",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:243 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:282:Radio Group",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 282,
-      "textOrKey": "Radio Group",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:282 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:307:Switch",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 307,
-      "textOrKey": "Switch",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:307 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:352:Disabled",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 352,
-      "textOrKey": "Disabled",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:352 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:375:Input at End (inputEnd)",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 375,
-      "textOrKey": "Input at End (inputEnd)",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:375 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:399:ControlAfter Helper",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 399,
-      "textOrKey": "ControlAfter Helper",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:399 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:424:ControlBefore Helper",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 424,
-      "textOrKey": "ControlBefore Helper",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:424 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:452:ControlBefore + ControlAfter Combined",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 452,
-      "textOrKey": "ControlBefore + ControlAfter Combined",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:452 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:471:Long Content (centering test)",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 471,
-      "textOrKey": "Long Content (centering test)",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:471 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:497:Loading State",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 497,
-      "textOrKey": "Loading State",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:497 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:528:Control without Interactive (no padding/hover)",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 528,
-      "textOrKey": "Control without Interactive (no padding/hover)",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:528 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:78:Control Component Test",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 78,
-      "textOrKey": "Control Component Test",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:78 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:83:Surface + Islands",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 83,
-      "textOrKey": "Surface + Islands",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:83 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:85:Island",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 85,
-      "textOrKey": "Island",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:85 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:86:Regular background, island radius, and 0.5rem padding.",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 86,
-      "textOrKey": "Regular background, island radius, and 0.5rem padding.",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:86 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:92:IslandDescription stays attached to the island above it, and the next island starts 1rem lower.",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 92,
-      "textOrKey": "IslandDescription stays attached to the island above it, and the next island starts 1rem lower.",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:92 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:98:Island After Description",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 98,
-      "textOrKey": "Island After Description",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:98 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:99:This island verifies the description-to-island spacing rule.",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 99,
-      "textOrKey": "This island verifies the description-to-island spacing rule.",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:99 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:108:Island After Island",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 108,
-      "textOrKey": "Island After Island",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:108 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:109:This island verifies the direct island-to-island 1rem gap.",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 109,
-      "textOrKey": "This island verifies the direct island-to-island 1rem gap.",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:109 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:171:Accept terms and conditions",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 171,
-      "textOrKey": "Accept terms and conditions",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:171 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:177:Remember me on this device",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 177,
-      "textOrKey": "Remember me on this device",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:177 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:187:Click description to toggle",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 187,
-      "textOrKey": "Click description to toggle",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:187 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:188:Clicking anywhere toggles the checkbox",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 188,
-      "textOrKey": "Clicking anywhere toggles the checkbox",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:188 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:194:Option A",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 194,
-      "textOrKey": "Option A",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:194 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:195:Click anywhere on this field",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 195,
-      "textOrKey": "Click anywhere on this field",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:195 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:201:Option B",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 201,
-      "textOrKey": "Option B",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:201 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:202:Including the description text",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 202,
-      "textOrKey": "Including the description text",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:202 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:212:Keep signed in",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 212,
-      "textOrKey": "Keep signed in",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:212 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:213:Your session will persist across browser restarts and device reboots",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 213,
-      "textOrKey": "Your session will persist across browser restarts and device reboots",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:213 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:219:Enable two-factor authentication",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 219,
-      "textOrKey": "Enable two-factor authentication",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:219 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:220:Adds an extra layer of security",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 220,
-      "textOrKey": "Adds an extra layer of security",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:220 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:230:Round checkbox",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 230,
-      "textOrKey": "Round checkbox",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:230 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:236:Round pre-checked",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 236,
-      "textOrKey": "Round pre-checked",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:236 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:237:This one started checked",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 237,
-      "textOrKey": "This one started checked",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:237 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:255:Select all",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 255,
-      "textOrKey": "Select all",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:255 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:264:Item A",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 264,
-      "textOrKey": "Item A",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:264 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:270:Item B",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 270,
-      "textOrKey": "Item B",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:270 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:276:Item C",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 276,
-      "textOrKey": "Item C",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:276 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:286:Default spacing",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 286,
-      "textOrKey": "Default spacing",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:286 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:287:Standard spacing for most use cases",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 287,
-      "textOrKey": "Standard spacing for most use cases",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:287 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:293:Comfortable",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 293,
-      "textOrKey": "Comfortable",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:293 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:294:More space between elements",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 294,
-      "textOrKey": "More space between elements",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:294 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:300:Compact",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 300,
-      "textOrKey": "Compact",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:300 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:301:Minimal spacing for dense layouts",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 301,
-      "textOrKey": "Minimal spacing for dense layouts",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:301 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:311:Only Accept Gram",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 311,
-      "textOrKey": "Only Accept Gram",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:311 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:317:Enable notifications",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 317,
-      "textOrKey": "Enable notifications",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:317 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:318:Receive push notifications for new messages",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 318,
-      "textOrKey": "Receive push notifications for new messages",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:318 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:324:Auto-download media",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 324,
-      "textOrKey": "Auto-download media",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:324 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:330:This is a long label that wraps to multiple lines to verify vertical centering with the switch",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 330,
-      "textOrKey": "This is a long label that wraps to multiple lines to verify vertical centering with the switch",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:330 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:333:And a description underneath for good measure",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 333,
-      "textOrKey": "And a description underneath for good measure",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:333 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:339:Disabled switch (on)",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 339,
-      "textOrKey": "Disabled switch (on)",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:339 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:345:Loading switch",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 345,
-      "textOrKey": "Loading switch",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:345 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:346:Spinner replaces the switch",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 346,
-      "textOrKey": "Spinner replaces the switch",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:346 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:356:Disabled unchecked",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 356,
-      "textOrKey": "Disabled unchecked",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:356 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:362:Disabled checked",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 362,
-      "textOrKey": "Disabled checked",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:362 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:363:This option is currently unavailable",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 363,
-      "textOrKey": "This option is currently unavailable",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:363 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:369:Disabled radio",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 369,
-      "textOrKey": "Disabled radio",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:369 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:379:Enable notifications",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 379,
-      "textOrKey": "Enable notifications",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:379 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:380:Receive alerts for new messages",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 380,
-      "textOrKey": "Receive alerts for new messages",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:380 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:386:Auto-download media",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 386,
-      "textOrKey": "Auto-download media",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:386 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:392:Disabled at end",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 392,
-      "textOrKey": "Disabled at end",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:392 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:393:Cannot toggle this",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 393,
-      "textOrKey": "Cannot toggle this",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:393 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:403:Notifications",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 403,
-      "textOrKey": "Notifications",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:403 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:404:Get notified about updates",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 404,
-      "textOrKey": "Get notified about updates",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:404 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:415:inputEnd + after",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 415,
-      "textOrKey": "inputEnd + after",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:415 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:429:AB",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 429,
-      "textOrKey": "AB",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:429 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:433:Alice Brown",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 433,
-      "textOrKey": "Alice Brown",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:433 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:434:Online",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 434,
-      "textOrKey": "Online",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:434 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:441:CD",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 441,
-      "textOrKey": "CD",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:441 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:445:Charlie Davis",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 445,
-      "textOrKey": "Charlie Davis",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:445 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:446:Last seen recently",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 446,
-      "textOrKey": "Last seen recently",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:446 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:457:JD",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 457,
-      "textOrKey": "JD",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:457 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:461:John Doe",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 461,
-      "textOrKey": "John Doe",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:461 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:462:Admin",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 462,
-      "textOrKey": "Admin",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:462 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:464:Owner",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 464,
-      "textOrKey": "Owner",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:464 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:475:This is a very long label text that should wrap to multiple lines to verify the checkbox stays vertically centered",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 475,
-      "textOrKey": "This is a very long label text that should wrap to multiple lines to verify the checkbox stays vertically centered",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:475 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:486:Another long label to test inputEnd centering with wrapping text content",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 486,
-      "textOrKey": "Another long label to test inputEnd centering with wrapping text content",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:486 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:489:Description wrapping for the inputEnd variant showing the checkbox on the right side",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 489,
-      "textOrKey": "Description wrapping for the inputEnd variant showing the checkbox on the right side",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:489 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:501:Loading (label only)",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 501,
-      "textOrKey": "Loading (label only)",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:501 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:507:Loading with description",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 507,
-      "textOrKey": "Loading with description",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:507 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:508:Spinner replaces the checkbox",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 508,
-      "textOrKey": "Spinner replaces the checkbox",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:508 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:514:Loading at end",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 514,
-      "textOrKey": "Loading at end",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:514 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:515:inputEnd + loading",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 515,
-      "textOrKey": "inputEnd + loading",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:515 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:521:Loading radio",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 521,
-      "textOrKey": "Loading radio",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:521 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:522:Spinner replaces the radio button",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 522,
-      "textOrKey": "Spinner replaces the radio button",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:522 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:532:Bare field, custom container",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 532,
-      "textOrKey": "Bare field, custom container",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:532 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:533:Control only handles grid layout",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 533,
-      "textOrKey": "Control only handles grid layout",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:533 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/FieldDemo.tsx:535:Description is clickable too",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/FieldDemo.tsx",
-      "line": 535,
-      "textOrKey": "Description is clickable too",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/FieldDemo.tsx:535 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:89:Case",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 89,
-      "textOrKey": "Case",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:89 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:90:Output",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 90,
-      "textOrKey": "Output",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:90 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:147:Date Format Test",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 147,
-      "textOrKey": "Date Format Test",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:147 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:148:Formats one fixed date through the new localized date formatter in as many useful combinations as possible.",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 148,
-      "textOrKey": "Formats one fixed date through the new localized date formatter in as many useful combinations as possible.",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:148 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:150:Context",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 150,
-      "textOrKey": "Context",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:150 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:153:Absolute Options",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 153,
-      "textOrKey": "Absolute Options",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:153 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:156:Relative Formatting",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 156,
-      "textOrKey": "Relative Formatting",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:156 (internal test/demo component under src/components/test/)"
-    },
-    {
-      "id": "hc:src/components/test/demo/TestDateFormat.tsx:159:Message List Date Formatting",
-      "kind": "hardcoded",
-      "category": 3,
-      "file": "src/components/test/demo/TestDateFormat.tsx",
-      "line": 159,
-      "textOrKey": "Message List Date Formatting",
-      "reason": "Developer/test/hidden UI not shown in normal user flow",
-      "evidence": "src/components/test/demo/TestDateFormat.tsx:159 (internal test/demo component under src/components/test/)"
     },
     {
       "id": "key:old:lng_settings_experimental_about",
@@ -4959,11 +3596,21 @@
       "textOrKey": "lng_settings_experimental_about",
       "reason": "Key referenced only in developer/test component",
       "evidence": "src/components/left/settings/SettingsExperimental.tsx:112"
+    },
+    {
+      "id": "hc:src/components/common/pickers/PeerPicker.tsx:No peer or category with ID",
+      "kind": "hardcoded",
+      "category": 3,
+      "file": "src/components/common/pickers/PeerPicker.tsx",
+      "line": 283,
+      "textOrKey": "No peer or category with ID",
+      "reason": "DEBUG-only diagnostic message",
+      "evidence": "Guarded by if (DEBUG) at src/components/common/pickers/PeerPicker.tsx:280"
     }
   ],
   "category4_non_translatable": [
     {
-      "id": "hc:src/components/common/paidMessage/PaidMessageSlider.tsx:106:value",
+      "id": "hc:src/components/common/paidMessage/PaidMessageSlider.tsx:value",
       "kind": "hardcoded",
       "category": 4,
       "file": "src/components/common/paidMessage/PaidMessageSlider.tsx",
@@ -4972,7 +3619,7 @@
       "reason": "Non-translatable token / code fragment (jsx-text)"
     },
     {
-      "id": "hc:src/components/middle/composer/MessageInput.async.tsx:24:${editableInputId || EDITABLE_INPUT_ID}-placeholder",
+      "id": "hc:src/components/middle/composer/MessageInput.async.tsx:${editableInputId || EDITABLE_INPUT_ID}-placeholder",
       "kind": "hardcoded",
       "category": 4,
       "file": "src/components/middle/composer/MessageInput.async.tsx",
@@ -4981,7 +3628,7 @@
       "reason": "Non-translatable token / code fragment (var:placeholderId)"
     },
     {
-      "id": "hc:src/components/middle/composer/VoiceRecordBar.tsx:30:Promise",
+      "id": "hc:src/components/middle/composer/VoiceRecordBar.tsx:Promise",
       "kind": "hardcoded",
       "category": 4,
       "file": "src/components/middle/composer/VoiceRecordBar.tsx",
@@ -4990,7 +3637,7 @@
       "reason": "Non-translatable token / code fragment (jsx-text)"
     },
     {
-      "id": "hc:src/components/modals/paidReaction/StarSlider.tsx:354:value",
+      "id": "hc:src/components/modals/paidReaction/StarSlider.tsx:value",
       "kind": "hardcoded",
       "category": 4,
       "file": "src/components/modals/paidReaction/StarSlider.tsx",
@@ -4999,7 +3646,7 @@
       "reason": "Non-translatable token / code fragment (jsx-text)"
     },
     {
-      "id": "hc:src/components/story/Story.tsx:587:story?.id : id",
+      "id": "hc:src/components/story/Story.tsx:story?.id : id",
       "kind": "hardcoded",
       "category": 4,
       "file": "src/components/story/Story.tsx",
@@ -5008,7 +3655,7 @@
       "reason": "Non-translatable token / code fragment (jsx-text)"
     },
     {
-      "id": "hc:src/components/ui/TabList.tsx:125:containerRef.current?.querySelector",
+      "id": "hc:src/components/ui/TabList.tsx:containerRef.current?.querySelector",
       "kind": "hardcoded",
       "category": 4,
       "file": "src/components/ui/TabList.tsx",
@@ -5017,13 +3664,58 @@
       "reason": "Non-translatable token / code fragment (jsx-text)"
     },
     {
-      "id": "hc:src/lib/teact/teactn.tsx:364:FC",
+      "id": "hc:src/lib/teact/teactn.tsx:FC",
       "kind": "hardcoded",
       "category": 4,
       "file": "src/lib/teact/teactn.tsx",
       "line": 364,
       "textOrKey": "FC",
       "reason": "Non-translatable token / code fragment (jsx-text)"
+    },
+    {
+      "id": "hc:src/components/modals/map/MapModal.tsx:Google Maps",
+      "kind": "hardcoded",
+      "category": 4,
+      "file": "src/components/modals/map/MapModal.tsx",
+      "line": 84,
+      "textOrKey": "Google Maps",
+      "reason": "Proper map service brand name (not translated)"
+    },
+    {
+      "id": "hc:src/components/modals/map/MapModal.tsx:Apple Maps",
+      "kind": "hardcoded",
+      "category": 4,
+      "file": "src/components/modals/map/MapModal.tsx",
+      "line": 87,
+      "textOrKey": "Apple Maps",
+      "reason": "Proper map service brand name (not translated)"
+    },
+    {
+      "id": "hc:src/components/modals/map/MapModal.tsx:Bing Maps",
+      "kind": "hardcoded",
+      "category": 4,
+      "file": "src/components/modals/map/MapModal.tsx",
+      "line": 90,
+      "textOrKey": "Bing Maps",
+      "reason": "Proper map service brand name (not translated)"
+    },
+    {
+      "id": "hc:src/components/auth/AuthPhoneNumber.tsx:Unofficial Telegram client based on Telegram Web A",
+      "kind": "hardcoded",
+      "category": 4,
+      "file": "src/components/auth/AuthPhoneNumber.tsx",
+      "line": 328,
+      "textOrKey": "Unofficial Telegram client based on Telegram Web A",
+      "reason": "Attribution/license notice (not translated)"
+    },
+    {
+      "id": "hc:src/components/auth/AuthQrCode.tsx:Unofficial Telegram client based on Telegram Web A",
+      "kind": "hardcoded",
+      "category": 4,
+      "file": "src/components/auth/AuthQrCode.tsx",
+      "line": 194,
+      "textOrKey": "Unofficial Telegram client based on Telegram Web A",
+      "reason": "Attribution/license notice (not translated)"
     }
   ]
 }

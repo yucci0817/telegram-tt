@@ -103,7 +103,6 @@ const PollAnswerResults: FC<OwnProps & StateProps> = ({
     return answerVote.votersCount > INITIAL_LIMIT && leftVotersCount > 0 && (
       <ShowMoreButton
         count={leftVotersCount}
-        itemName="voter"
         isLoading={isLoading}
         onClick={handleViewMoreClick}
       />

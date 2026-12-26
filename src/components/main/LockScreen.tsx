@@ -19,7 +19,6 @@ import AnimatedIconWithPreview from '../common/AnimatedIconWithPreview';
 import PasswordForm from '../common/PasswordForm';
 import Button from '../ui/Button';
 import ConfirmDialog from '../ui/ConfirmDialog';
-import Link from '../ui/Link';
 
 import styles from './LockScreen.module.scss';
 
@@ -104,9 +103,7 @@ const LockScreen: FC<OwnProps & StateProps> = ({
     return (
       <div className={styles.help}>
         <p>
-          <Link onClick={openSignOutConfirmation}>{newLang('AccountSettingsLogout')}</Link>
-          {' '}
-          if you don&apos;t remember your passcode.
+          {newLang('SettingsPasscodeStart2')}
         </p>
         <p>
           <Button color="translucent" size="tiny" isText onClick={openSignOutConfirmation}>

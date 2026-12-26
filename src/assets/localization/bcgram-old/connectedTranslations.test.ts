@@ -155,6 +155,10 @@ const ALLOWED_SAME_AS_ENGLISH: Record<string, Set<string>> = {
   lng_payments_card_cvc: new Set(LANGUAGES),
   // "Total" is the standard Portuguese spelling as well
   'Checkout.TotalAmount': new Set(['pt']),
+  // "via" is the same spelling in Portuguese
+  'Stars.Transaction.Via': new Set(['pt']),
+  // "spam" is the same spelling in Tetum
+  lng_report_reason_spam: new Set(['tet']),
 };
 const ALL_SUBSTITUTE = {
   ...ENGLISH_SUBSTITUTE,

@@ -22,6 +22,8 @@ const PLURAL_SUFFIXES = [
   '#zero', '#one', '#two', '#few', '#many', '#other',
 ];
 const SKIP_DIRS = new Set(['node_modules', '__fixtures__', '__mocks__', '__tests__', 'dist', 'build']);
+// Dev/test screens are not shipped to end users
+const SKIP_REL_PREFIXES = ['src/components/test/'];
 const SKIP_FILE_RE = /(\.test|\.spec|\.d)\.(ts|tsx)$/;
 
 const UI_ATTRS = new Set(['ariaLabel', 'aria-label', 'title', 'placeholder', 'label', 'alt']);
@@ -57,6 +59,7 @@ export interface HardcodedFinding {
   file: string;
   line: number;
   text: string;
+  occurrences?: number;
 }
 
 export interface MissingKeyFinding {
@@ -99,6 +102,7 @@ export interface OfficialKeyIndexFile {
   sources: string[];
   common: string[];
   langs: Record<string, string[]>;
+  weba?: Record<string, string[]>;
 }
 
 export interface LocalizationPacks {
@@ -184,20 +188,33 @@ function toBaseKeySet(record: Record<string, unknown>): Set<string> {
   return toBaseKeySetFromIterable(Object.keys(record));
 }
 
-function loadOfficialKeyIndex(repoRoot: string): Record<string, Set<string>> {
+function loadOfficialKeyIndex(repoRoot: string): {
+  officialKeyIndex: Record<string, Set<string>>;
+  officialWebaIndex: Record<string, Set<string>>;
+} {
   const indexPath = path.join(repoRoot, 'src', 'util', 'localization', 'officialKeyIndex.json');
-  if (!fs.existsSync(indexPath)) return {};
+  if (!fs.existsSync(indexPath)) return { officialKeyIndex: {}, officialWebaIndex: {} };
   const raw = JSON.parse(fs.readFileSync(indexPath, 'utf8')) as OfficialKeyIndexFile;
   const commonBase = toBaseKeySetFromIterable(raw.common ?? []);
-  const result: Record<string, Set<string>> = {};
+  const officialKeyIndex: Record<string, Set<string>> = {};
   for (const [lang, extra] of Object.entries(raw.langs ?? {})) {
     const langSet = new Set<string>(commonBase);
     for (const key of toBaseKeySetFromIterable(extra)) {
       langSet.add(key);
     }
-    result[lang] = langSet;
+    officialKeyIndex[lang] = langSet;
   }
-  return result;
+  const officialWebaIndex: Record<string, Set<string>> = {};
+  for (const [lang, keys] of Object.entries(raw.weba ?? {})) {
+    const baseKeys = toBaseKeySetFromIterable(keys);
+    officialWebaIndex[lang] = baseKeys;
+    const merged = officialKeyIndex[lang] ?? new Set<string>(commonBase);
+    for (const key of baseKeys) {
+      merged.add(key);
+    }
+    officialKeyIndex[lang] = merged;
+  }
+  return { officialKeyIndex, officialWebaIndex };
 }
 
 export function loadLocalizationPacks(repoRoot: string, officialPacksDir?: string): LocalizationPacks {
@@ -225,7 +242,8 @@ export function loadLocalizationPacks(repoRoot: string, officialPacksDir?: strin
       : new Set();
   }
 
-  const officialWebaKeys: Record<string, Set<string>> = {};
+  const { officialKeyIndex, officialWebaIndex } = loadOfficialKeyIndex(repoRoot);
+  const officialWebaKeys: Record<string, Set<string>> = { ...officialWebaIndex };
   if (officialPacksDir && fs.existsSync(officialPacksDir)) {
     for (const code of LANGS_26) {
       const file = path.join(officialPacksDir, `weba_${code}.json`);
@@ -234,8 +252,6 @@ export function loadLocalizationPacks(repoRoot: string, officialPacksDir?: strin
       }
     }
   }
-
-  const officialKeyIndex = loadOfficialKeyIndex(repoRoot);
 
   return {
     fallbackRaw, fallbackKeys, bcgramKeys, fillKeys, oldKeys, officialWebaKeys, officialKeyIndex,
@@ -276,28 +292,32 @@ function checkOldKey(key: string, packs: LocalizationPacks): { missing: string[]
 function looksLikeEnglishUi(raw: string): boolean {
   const s = raw.trim();
   if (s.length < 2 || BRAND_EXACT.has(s)) return false;
-  if (!ENGLISH_WORD_RE.test(s) || NON_UI_RE.test(s)) return false;
+  // Ignore symbol-only HTML entities such as &bull; and &minus;
+  const withoutEntities = s.replace(/&[a-zA-Z]+;|&#\d+;|&#x[0-9a-fA-F]+;/g, '').trim();
+  if (!ENGLISH_WORD_RE.test(withoutEntities) || NON_UI_RE.test(s)) return false;
   if (s.includes('${') && !s.includes(' ')) return false;
   if (!s.includes(' ') && /^[a-z]+[A-Z][A-Za-z0-9]*$/.test(s)) return false;
   if (/\bas\s+[A-Z]\w*/.test(s)) return false;
-  const cleaned = s.replace(/\$\{[^}]*\}|\{[^}]*\}|%\d?\$?[sdf@]/g, '').trim();
+  const cleaned = withoutEntities.replace(/\$\{[^}]*\}|\{[^}]*\}|%\d?\$?[sdf@]/g, '').trim();
   if (!ENGLISH_WORD_RE.test(cleaned)) return false;
   if (/^[A-Z][A-Za-z0-9]+(\.[A-Za-z0-9_]+)+$/.test(s)) return false;
   if (/^[A-Z][a-z]+[A-Z][A-Za-z0-9]*$/.test(s) && !s.includes(' ')) return false;
   return true;
 }
 
-function walkSourceFiles(dir: string, out: string[] = []): string[] {
+function walkSourceFiles(dir: string, repoRoot: string, out: string[] = []): string[] {
   for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const fullPath = path.join(dir, entry.name);
     if (entry.isDirectory()) {
-      if (!SKIP_DIRS.has(entry.name)) {
-        walkSourceFiles(path.join(dir, entry.name), out);
+      const rel = `${path.relative(repoRoot, fullPath).split(path.sep).join('/')}/`;
+      if (!SKIP_DIRS.has(entry.name) && !SKIP_REL_PREFIXES.some((prefix) => rel.startsWith(prefix))) {
+        walkSourceFiles(fullPath, repoRoot, out);
       }
     } else if (
       (entry.name.endsWith('.ts') || entry.name.endsWith('.tsx'))
       && !SKIP_FILE_RE.test(entry.name)
     ) {
-      out.push(path.join(dir, entry.name));
+      out.push(fullPath);
     }
   }
   return out;
@@ -399,9 +419,9 @@ export function scanUntranslated(options: ScanOptions): ScanResult {
   const { repoRoot, officialPacksDir } = options;
   const srcDir = options.srcDir ?? path.join(repoRoot, 'src');
   const packs = loadLocalizationPacks(repoRoot, officialPacksDir);
-  const files = walkSourceFiles(srcDir).sort();
+  const files = walkSourceFiles(srcDir, repoRoot).sort();
 
-  const hardcoded: HardcodedFinding[] = [];
+  const hardcodedMap = new Map<string, HardcodedFinding>();
   const missingKeysMap = new Map<string, MissingKeyFinding>();
 
   for (const filePath of files) {
@@ -410,7 +430,6 @@ export function scanUntranslated(options: ScanOptions): ScanResult {
     const scriptKind = filePath.endsWith('.tsx') ? ts.ScriptKind.TSX : ts.ScriptKind.TS;
     const sf = ts.createSourceFile(filePath, code, ts.ScriptTarget.Latest, true, scriptKind);
     const locals = new Map<string, ts.Expression>();
-    const seenHardcoded = new Set<string>();
 
     const collectLocals = (node: ts.Node) => {
       if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.initializer) {
@@ -424,16 +443,20 @@ export function scanUntranslated(options: ScanOptions): ScanResult {
       const trimmed = text.trim();
       if (!looksLikeEnglishUi(trimmed)) return;
       const line = getLine(sf, node);
-      const id = `hc:${rel}:${line}:${trimmed}`;
-      if (seenHardcoded.has(id)) return;
-      seenHardcoded.add(id);
-      hardcoded.push({
+      const id = `hc:${rel}:${trimmed}`;
+      const existing = hardcodedMap.get(id);
+      if (existing) {
+        existing.occurrences = (existing.occurrences ?? 1) + 1;
+        return;
+      }
+      hardcodedMap.set(id, {
         id,
         kind: 'hardcoded',
         detail,
         file: rel,
         line,
         text: trimmed,
+        occurrences: 1,
       });
     };
 
@@ -527,7 +550,7 @@ export function scanUntranslated(options: ScanOptions): ScanResult {
 
   return {
     filesScanned: files.length,
-    hardcoded,
+    hardcoded: Array.from(hardcodedMap.values()),
     missingKeys: Array.from(missingKeysMap.values()),
   };
 }
